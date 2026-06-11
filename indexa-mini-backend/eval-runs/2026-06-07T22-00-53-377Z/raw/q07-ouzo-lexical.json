@@ -1,0 +1,53 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-00-53-377Z",
+		"traceId": "eval-2026-06-07T22-00-53-377Z-q07-ouzo-lexical",
+		"queryId": "q07-ouzo",
+		"mode": "lexical",
+		"startedAt": "2026-06-07T22:01:06.334Z",
+		"latencyMs": 13,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["OUZO CONSTRUCCION.pdf"],
+	"request": {
+		"query": "OUZO construccion constancia",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "lexical"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-00-53-377Z-q07-ouzo-lexical",
+		"query": "OUZO construccion constancia",
+		"mode": "lexical",
+		"results": [],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 0,
+			"hasMore": false
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 2,
+			"mergeLatencyMs": 0,
+			"authorizationLatencyMs": 1,
+			"totalLatencyMs": 6,
+			"auditLatencyMs": 3
+		}
+	},
+	"metrics": {
+		"expectedRank": null,
+		"foundInTopK": false,
+		"precisionAtK": 0,
+		"recallAtK": 0,
+		"mrr": 0
+	}
+}

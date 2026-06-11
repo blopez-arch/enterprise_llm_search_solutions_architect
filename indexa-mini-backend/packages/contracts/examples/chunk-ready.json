@@ -1,0 +1,22 @@
+{
+"id": "chk_01READY000000000000",
+"documentId": "doc_01HXYZ1234567890ABCDEF",
+"chunkIndex": 0,
+"content": "FACTURA: Concepto de servicios profesionales de asesoría fiscal correspondiente al mes de noviembre 2025. RFC emisor: ACM950101XY1. Monto: $45,000.00 MXN más IVA.",
+"contentHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+"location": {
+"page": 1,
+"section": "Conceptos",
+"startOffset": 0,
+"endOffset": 165
+},
+"metadata": {
+"language": "es",
+"relevanceWeight": 0.85,
+"keyTerms": ["factura", "servicios profesionales", "asesoría fiscal", "noviembre 2025"]
+},
+"embeddingRef": null,
+"tokenCount": 42,
+"createdAt": "2025-11-15T09:10:00.000Z",
+"updatedAt": "2025-11-15T09:10:00.000Z"
+}

@@ -1,0 +1,50 @@
+{
+	"$schema": "https://json.schemastore.org/nest-cli",
+	"collection": "@nestjs/schematics",
+	"sourceRoot": "apps/api/src",
+	"monorepo": true,
+	"root": "apps/api",
+	"compilerOptions": {
+		"deleteOutDir": true,
+		"webpack": false,
+		"tsConfigPath": "apps/api/tsconfig.app.json"
+	},
+	"projects": {
+		"api": {
+			"type": "application",
+			"root": "apps/api",
+			"entryFile": "main",
+			"sourceRoot": "apps/api/src",
+			"compilerOptions": {
+				"tsConfigPath": "apps/api/tsconfig.app.json"
+			}
+		},
+		"indexing-worker": {
+			"type": "application",
+			"root": "apps/indexing-worker",
+			"entryFile": "main",
+			"sourceRoot": "apps/indexing-worker/src",
+			"compilerOptions": {
+				"tsConfigPath": "apps/indexing-worker/tsconfig.app.json"
+			}
+		},
+		"ingestion-worker": {
+			"type": "application",
+			"root": "apps/ingestion-worker",
+			"entryFile": "main",
+			"sourceRoot": "apps/ingestion-worker/src",
+			"compilerOptions": {
+				"tsConfigPath": "apps/ingestion-worker/tsconfig.app.json"
+			}
+		},
+		"processing-worker": {
+			"type": "application",
+			"root": "apps/processing-worker",
+			"entryFile": "main",
+			"sourceRoot": "apps/processing-worker/src",
+			"compilerOptions": {
+				"tsConfigPath": "apps/processing-worker/tsconfig.app.json"
+			}
+		}
+	}
+}

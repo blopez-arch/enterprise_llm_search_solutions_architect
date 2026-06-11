@@ -1,0 +1,53 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-00-53-377Z",
+		"traceId": "eval-2026-06-07T22-00-53-377Z-q11-roi-pollitos-lexical",
+		"queryId": "q11-roi-pollitos",
+		"mode": "lexical",
+		"startedAt": "2026-06-07T22:01:12.697Z",
+		"latencyMs": 21,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["Modelo de ROI Granja de Pollitos.pdf"],
+	"request": {
+		"query": "modelo de ROI granja de pollitos",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "lexical"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-00-53-377Z-q11-roi-pollitos-lexical",
+		"query": "modelo de ROI granja de pollitos",
+		"mode": "lexical",
+		"results": [],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 0,
+			"hasMore": false
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 3,
+			"mergeLatencyMs": 0,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 11,
+			"auditLatencyMs": 8
+		}
+	},
+	"metrics": {
+		"expectedRank": null,
+		"foundInTopK": false,
+		"precisionAtK": 0,
+		"recallAtK": 0,
+		"mrr": 0
+	}
+}

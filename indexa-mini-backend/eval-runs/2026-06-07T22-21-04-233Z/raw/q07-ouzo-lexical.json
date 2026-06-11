@@ -1,0 +1,82 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-21-04-233Z",
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q07-ouzo-lexical",
+		"queryId": "q07-ouzo",
+		"mode": "lexical",
+		"startedAt": "2026-06-07T22:21:16.496Z",
+		"latencyMs": 44,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["OUZO CONSTRUCCION.pdf"],
+	"request": {
+		"query": "OUZO construccion constancia",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "lexical"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q07-ouzo-lexical",
+		"query": "OUZO construccion constancia",
+		"mode": "lexical",
+		"results": [
+			{
+				"chunkId": "23a8c62e-3e52-412c-acc2-d0dffe2cf375",
+				"documentId": "8774fb1e-399a-4ac6-a704-260c2cb7d668",
+				"driveFileId": "1sB2ehSLJn3ZzLsBoC7CIXRBatm8ojw3o",
+				"title": "OUZO CONSTRUCCION.pdf",
+				"snippet": "OCO171108S39\nRegistro Federal de Contribuyentes\n<b>OUZO</b> <b>CONSTRUCCION</b>\nNombre, denominación o razón\nsocial\nidCIF: 17120216982\nVALIDA TU INFORMACIÓN\nFISCAL\n<b>CONSTANCIA</b> DE SITUACIÓN FISCAL\nLugar ... Estatus en el padrón:\nFecha de último cambio de estado:\nOCO171108S39\n<b>OUZO</b> <b>CONSTRUCCION</b>\nSOCIEDAD DE RESPONSABILIDAD LIMITADA DE CAPITAL VARIABLE\n<b>OUZO</b> <b>CONSTRUCCION</b>",
+				"score": 0.38,
+				"scoreBreakdown": {
+					"lexicalScore": 0.012185131199657917,
+					"lexicalScoreNorm": 1,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.38,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "OUZO CONSTRUCCION.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/OUZO CONSTRUCCION.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1sB2ehSLJn3ZzLsBoC7CIXRBatm8ojw3o/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q07-ouzo-lexical"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 1,
+			"hasMore": false
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 27,
+			"mergeLatencyMs": 4,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 37,
+			"auditLatencyMs": 6
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.2,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

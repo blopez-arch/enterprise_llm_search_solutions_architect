@@ -1,0 +1,190 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-21-04-233Z",
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q09-playbook-hybrid",
+		"queryId": "q09-playbook",
+		"mode": "hybrid",
+		"startedAt": "2026-06-07T22:21:21.424Z",
+		"latencyMs": 807,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": [
+		"Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx"
+	],
+	"request": {
+		"query": "playbook operativo shared drives lastpass",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "hybrid"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q09-playbook-hybrid",
+		"query": "playbook operativo shared drives lastpass",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "0940abc8-6e8b-4a95-8f06-4640ddc5e962",
+				"documentId": "0c6268b7-a4e0-42da-a74d-0354552d932a",
+				"driveFileId": "1W0jE0JKxkUjlLlFPjbqUNYoaRsCWwGH-",
+				"title": "Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+				"snippet": "VIRTTUM · <b>PLAYBOOK</b> <b>OPERATIVO</b> DE GESTIÓN DOCUMENTAL\n\nCómo <b>operar</b> <b>Shared</b> <b>Drives</b> + LastPassGuía práctica para colaboradores\n\nObjetivo: que cualquier persona del equipo sepa dónde guardar, cómo ... trabajo vive en <b>Shared</b> <b>Drives</b>, no en Mi <b>Drive</b> ni en la computadora.\n\nLos secretos se guardan en <b>LastPass</b>; <b>Drive</b> guarda evidencia y documentos",
+				"score": 0.78,
+				"scoreBreakdown": {
+					"lexicalScore": 0.001818181830458343,
+					"lexicalScoreNorm": 1,
+					"semanticScore": 0.8087543845176697,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.78,
+					"sources": ["lexical", "semantic"]
+				},
+				"metadata": {
+					"documentType": "Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1W0jE0JKxkUjlLlFPjbqUNYoaRsCWwGH-/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q09-playbook-hybrid"
+			},
+			{
+				"chunkId": "6eb12b13-672e-4e38-afb6-25fa522b2a49",
+				"documentId": "0c6268b7-a4e0-42da-a74d-0354552d932a",
+				"driveFileId": "1w0je0jkxkujlllfpjbqunyoarscwwgh-",
+				"title": "Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+				"snippet": "ontratos, estados de cuenta, declaraciones y XML. Recibos firmados, pólizas o reportes operativos. Archivos que son evidencia documental y deben conservarse en Drive. Reglas prácticas de LastPass Nunca copies una contraseña a un documento de Drive para “dejársela fácil” a alguien",
+				"score": 0.31,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.780957818031311,
+					"semanticScoreNorm": 0.46,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.31,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1W0jE0JKxkUjlLlFPjbqUNYoaRsCWwGH-/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q09-playbook-hybrid"
+			},
+			{
+				"chunkId": "cd586e24-0ef6-42c2-a400-5bddc6774aaf",
+				"documentId": "0c6268b7-a4e0-42da-a74d-0354552d932a",
+				"driveFileId": "1w0je0jkxkujlllfpjbqunyoarscwwgh-",
+				"title": "Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+				"snippet": "IOS Interno Playbooks, checklists, formatos, SOPs y material de operación por servicio. No guarda evidencia de clientes; guarda la forma correcta de operar. SD_04_TESORERIA_Y_BANCOS Restringido Operación bancaria interna de Virttum, conciliaciones, pagos a terceros y controles. N",
+				"score": 0.17,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7633945941925049,
+					"semanticScoreNorm": 0.12,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.17,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+					"sectionTitle": "IOS"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1W0jE0JKxkUjlLlFPjbqUNYoaRsCWwGH-/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q09-playbook-hybrid"
+			},
+			{
+				"chunkId": "5e5c04e8-529e-4741-adbb-2ba0281e9a85",
+				"documentId": "91bafc75-c703-4001-ae38-35748d026ce7",
+				"driveFileId": "1_qroto6n9zi4f-brydzw_aeit7rzyqqn",
+				"title": "Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+				"snippet": "ncarias, accesos SAT, tokens, claves privadas, e.firma, usuarios de plataformas y cuentas de servicio. Google Drive NO debe contener secretos. 5.1 Carpetas (Shared Folders) recomendadas en LastPass 01_CLIENTES RFC_CLIENTE_A RFC_CLIENTE_B02_BANCOS_CORPORATIVOS03_PLATAFORMAS (AppSh",
+				"score": 0.14,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7602788209915161,
+					"semanticScoreNorm": 0.05,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.14,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1_QROtO6N9ZI4F-BryDZw_aEIT7RzYqqn/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q09-playbook-hybrid"
+			},
+			{
+				"chunkId": "7cd12ab2-758e-44dd-ac4b-7927a0032bf0",
+				"documentId": "91bafc75-c703-4001-ae38-35748d026ce7",
+				"driveFileId": "1_qroto6n9zi4f-brydzw_aeit7rzyqqn",
+				"title": "Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+				"snippet": "SD_07_VAULT_REFERENCIAS g_it, g_dir g_it - g_dir, g_legal (según necesidad) 7.3 Matriz de accesos (LastPass) Shared Folder (LastPass) Acceso típico Grupo(s) Notas 01_CLIENTES/RFC_CLIENTE Admin: IT / Dir; Uso: área asignada g_it, g_dir + (g_tes/g_conta/g_ops según servicio) Prefer",
+				"score": 0.13,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.758904218673706,
+					"semanticScoreNorm": 0.03,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.13,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1_QROtO6N9ZI4F-BryDZw_aEIT7RzYqqn/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q09-playbook-hybrid"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 5,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 33,
+			"semanticLatencyMs": 792,
+			"mergeLatencyMs": 3,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 799,
+			"auditLatencyMs": 4
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.6,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

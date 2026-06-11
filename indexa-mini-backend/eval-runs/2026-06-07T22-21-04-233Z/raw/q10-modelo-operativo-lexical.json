@@ -1,0 +1,162 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-21-04-233Z",
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q10-modelo-operativo-lexical",
+		"queryId": "q10-modelo-operativo",
+		"mode": "lexical",
+		"startedAt": "2026-06-07T22:21:21.470Z",
+		"latencyMs": 46,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["Modelo operativo Granja de Pollitos v1.pdf"],
+	"request": {
+		"query": "modelo operativo granja de pollitos",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "lexical"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q10-modelo-operativo-lexical",
+		"query": "modelo operativo granja de pollitos",
+		"mode": "lexical",
+		"results": [
+			{
+				"chunkId": "7e4f45da-2554-4525-8588-88424f0f4c72",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "<b>Modelo</b> <b>operativo</b> del programa <b>Granja</b> de\n<b>Pollitos</b> v1\n1. Principio rector del <b>modelo</b>\nEl programa <b>Granja</b> de <b>Pollitos</b> debe <b>operar</b> como un sistema ... negocio.\n2. Niveles <b>operativos</b> del practicante\nLa matriz actual considera niveles de dominio del 0 al 3. Para el <b>modelo</b> <b>operativo</b> se propone extender",
+				"score": 0.38,
+				"scoreBreakdown": {
+					"lexicalScore": 0.05691756308078766,
+					"lexicalScoreNorm": 1,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.38,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "Modelo operativo Granja de Pollitos v1.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q10-modelo-operativo-lexical"
+			},
+			{
+				"chunkId": "45ed9709-7c2a-4518-b02a-fdf56f80fb66",
+				"documentId": "8376eb22-0164-49dd-8c9a-a7195c271c7b",
+				"driveFileId": "1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw",
+				"title": "Modelo de ROI Granja de Pollitos.pdf",
+				"snippet": "supera el valor <b>operativo</b>, estratégico o de talento generado.\n21. Conclusión\nEl <b>Modelo</b> de ROI de <b>Granja</b> de <b>Pollitos</b> debe permitir que el programa",
+				"score": 0.15,
+				"scoreBreakdown": {
+					"lexicalScore": 0.007692307699471712,
+					"lexicalScoreNorm": 0.12,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.15,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "Modelo de ROI Granja de Pollitos.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo de ROI Granja de Pollitos.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q10-modelo-operativo-lexical"
+			},
+			{
+				"chunkId": "5b3a3663-9e60-42e0-8471-8d34a5350778",
+				"documentId": "8376eb22-0164-49dd-8c9a-a7195c271c7b",
+				"driveFileId": "1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw",
+				"title": "Modelo de ROI Granja de Pollitos.pdf",
+				"snippet": "Propósito del <b>modelo</b>\nEl <b>Modelo</b> de ROI del programa <b>Granja</b> de <b>Pollitos</b> tiene como objetivo definir cómo se medirá,\njustificará y comunicará el valor ... potencialmente contratable;\n3. generación de activos reutilizables para el negocio.\nEl <b>modelo</b> busca responder una pregunta central para dirección:\n¿Qué valor real o potencial",
+				"score": 0.12,
+				"scoreBreakdown": {
+					"lexicalScore": 0.0008333333535119891,
+					"lexicalScoreNorm": 0,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.12,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "Modelo de ROI Granja de Pollitos.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo de ROI Granja de Pollitos.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q10-modelo-operativo-lexical"
+			},
+			{
+				"chunkId": "cb9e768f-904c-4e4c-998c-198abeb722c2",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "Programa <b>Granja</b> de <b>Pollitos</b>\nContexto del programa\nEl programa <b>Granja</b> de <b>Pollitos</b> está diseñado para formar practicantes de ingeniería de software\ndurante un semestre ... evolución hacia un perfil junior.\nLa matriz considera un <b>modelo</b> de mentoría dual:\n• Benjamin: mentor técnico. Responsable de guiar competencias relacionadas con desarrollo",
+				"score": 0.12,
+				"scoreBreakdown": {
+					"lexicalScore": 0.0007751937955617905,
+					"lexicalScoreNorm": 0,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.12,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "Matriz de Competencias Productivas v1.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q10-modelo-operativo-lexical"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 4,
+			"hasMore": false
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 30,
+			"mergeLatencyMs": 3,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 38,
+			"auditLatencyMs": 5
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.2,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

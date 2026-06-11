@@ -1,0 +1,552 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T21-11-15-880Z",
+		"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid",
+		"queryId": "q01-dania",
+		"mode": "hybrid",
+		"startedAt": "2026-06-07T21:11:21.138Z",
+		"latencyMs": 1118,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["CV_Dania_Montserrat (2).pdf"],
+	"request": {
+		"query": "Dania Montserrat",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"mode": "hybrid",
+		"limit": 20,
+		"offset": 0
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid",
+		"query": "Dania Montserrat",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "aedd4477-da3d-4c6b-bd52-fc01f3a12e5a",
+				"documentId": "db4fbadf-8724-4c12-9ea7-17020761c422",
+				"driveFileId": "1tz_by9c6skosfscirgrrg6ia58sfhjcz",
+				"title": "CV_Dania_Montserrat (2).pdf",
+				"snippet": "DANIA MONTSERRAT PÉREZ ORTIZ Ingeniería en Tecnologías de Software 8vo Semestre Apodaca, Nuevo León 811 860 9094 dania_2003@live.com.mx linkedin.com/in/daniamontserrat0410 github.com/dakeiyuu PERFIL PROFESIONAL Desarrolladora de software de 8vo semestre con enfoque en backend y d",
+				"score": 0.53,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7399394512176514,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.53,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/CV_Dania_Montserrat (2).pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "DANIA MONTSERRAT PÉREZ ORTIZ"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1tZ_bY9c6sKOsFScIRGRrG6IA58sfhjcz/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "04299e8d-f67e-4c13-a492-aedff99cd88f",
+				"documentId": "db4fbadf-8724-4c12-9ea7-17020761c422",
+				"driveFileId": "1tz_by9c6skosfscirgrrg6ia58sfhjcz",
+				"title": "CV_Dania_Montserrat (2).pdf",
+				"snippet": "ación Web TECNOLOCHICAS Formación intensiva en desarrollo web frontend: HTML5, CSS3 y JavaScript. Proyecto final: sitio web con diseño responsivo y estándares de accesibilidad web. 2020 - Actualidad EXPERIENCIA PROFESIONAL Practicante de Sistemas | DIFRENOSA | Freightliner | Apod",
+				"score": 0.24,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6600736975669861,
+					"semanticScoreNorm": 0.29,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.24,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/CV_Dania_Montserrat (2).pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1tZ_bY9c6sKOsFScIRGRrG6IA58sfhjcz/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "e2540c4f-1796-403e-98c4-6357f27affe1",
+				"documentId": "48795167-228c-4b7e-9568-1f821c54dafc",
+				"driveFileId": "1nfpslhlettieysybohfzanahel_zkcut",
+				"title": "cv 2025 akrg.png",
+				"snippet": "ra toma de decisiones • Automatizaciones por medio de powerautomate • • Creación de aplicaciones de powerapps Brindar soporte a aplicaciones usadas en el área • Automatización en cuanto a creación de documentos. • Uso de plataforma Jira ITAnalitycs | Abril 2024 - JUNIO 2025 Desar",
+				"score": 0.22,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6546688079833984,
+					"semanticScoreNorm": 0.24,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.22,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/cv 2025 akrg.png",
+					"mimeType": "image/png"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1NfPsLhleTtieYsYbohFZaNAheL_zKCuT/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "a1607580-d6ae-40cc-9c52-0c627c7665f6",
+				"documentId": "8774fb1e-399a-4ac6-a704-260c2cb7d668",
+				"driveFileId": "1sb2ehsljn3zzlsboc7cixrbatm8ojw3o",
+				"title": "OUZO CONSTRUCCION.pdf",
+				"snippet": "S Nombre del Municipio o Demarcación Territorial: QUERETARO Entre Calle: LIBRAMIENTO NORTE DE QUERETARO Actividades Económicas: Página [1] de [3] Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA Contacto Av. Hidalgo 77, col. Guerrero, C.",
+				"score": 0.17,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6403518915176392,
+					"semanticScoreNorm": 0.12,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.17,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/OUZO CONSTRUCCION.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1sB2ehSLJn3ZzLsBoC7CIXRBatm8ojw3o/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "dcd257e5-935d-4451-a912-ce6483d31b85",
+				"documentId": "428011b6-bab5-4dc4-baca-88bae383bc26",
+				"driveFileId": "1l31zxwlf6tht2kvelarb50whnmqjljmr",
+				"title": "Constancia inyector.pdf",
+				"snippet": "de corrupción o delito presenta una queja o denuncia a través de: www.sat.gob.mx, denuncias@sat.gob.mx, desde México: (55) 8852 2222, desde el extranjero: + 55 8852 2222, SAT móvil o www.gob.mx/sfp\". Cadena Original Sello: Sello Digital: 2026/02/10 09:42:00|INY920116185|CONSTANCI",
+				"score": 0.16,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6374713182449341,
+					"semanticScoreNorm": 0.09,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.16,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Constancia inyector.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1l31ZxwLF6tht2kveLarB50WHNMQjlJMR/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "72ccbe3c-6a0f-401a-8dd5-462fcc0de4d8",
+				"documentId": "a104821d-6374-4b78-b550-f346bc317ec0",
+				"driveFileId": "1clncuxcnkobln0cqcmiee7aapm2ysmee",
+				"title": "RIEU RECURSOS DE CAPACITACION.pdf",
+				"snippet": "de corrupción o delito presenta una queja o denuncia a través de: www.sat.gob.mx, denuncias@sat.gob.mx, desde México: (55) 8852 2222, desde el extranjero: + 55 8852 2222, SAT móvil o www.gob.mx/sfp\". Cadena Original Sello: Sello Digital: 2025/07/09|RRC141216TW6|CONSTANCIA DE SITU",
+				"score": 0.15,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6346445083618164,
+					"semanticScoreNorm": 0.07,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.92,
+					"finalScore": 0.15,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/RIEU RECURSOS DE CAPACITACION.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1ClNcUxCnKoBln0CQcmieE7Aapm2ySMee/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "e8960d50-29a4-4cb9-9674-cdd1b8833361",
+				"documentId": "1f8444e4-0e7f-4575-9a6a-b48d4cb16a95",
+				"driveFileId": "1eir_9ft7vhzjeb0s-nk8gnjbln4c4psg",
+				"title": "SERVICIOS MERIDIUS.pdf",
+				"snippet": "S Nombre del Municipio o Demarcación Territorial: QUERETARO Entre Calle: LIBRAMIENTO NORTE DE QUERETARO Actividades Económicas: Página [1] de [3] Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA Contacto Av. Hidalgo 77, col. Guerrero, C.",
+				"score": 0.14,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6342511177062988,
+					"semanticScoreNorm": 0.06,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.91,
+					"finalScore": 0.14,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/SERVICIOS MERIDIUS.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1EIR_9FT7vhZjeB0s-NK8GNJBlN4c4PsG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "6183e552-26bb-488d-b2d6-174ed196d8e8",
+				"documentId": "c8a22c29-c106-4bde-a1f1-ed5ad1ce00b6",
+				"driveFileId": "1af2wiv0j_tv-5krolw15jdhwhizluks4",
+				"title": "QUINTANILLA ASOCIADOS CSF OCTUBRE 16 2025.pdf",
+				"snippet": "de corrupción o delito presenta una queja o denuncia a través de: www.sat.gob.mx, denuncias@sat.gob.mx, desde México: (55) 8852 2222, desde el extranjero: + 55 8852 2222, SAT móvil o www.gob.mx/sfp\". Cadena Original Sello: 2025/10/16 13:44:16|QAS070503G37|CONSTANCIA DE SITUACIÓN ",
+				"score": 0.14,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6335353851318359,
+					"semanticScoreNorm": 0.06,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.9,
+					"finalScore": 0.14,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/QUINTANILLA ASOCIADOS CSF OCTUBRE 16 2025.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1aF2WIV0j_Tv-5KRoLw15jDhWHizLUKs4/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "e4c62d2d-4368-4015-8853-9d8839417baa",
+				"documentId": "5604cad4-eb16-4108-95f8-6b8009476008",
+				"driveFileId": "1bmdg2mfdbpckzuceeduzy9z5-_t6t_ni",
+				"title": "CONSTANCIA 2025.pdf",
+				"snippet": "al mensual de ISR. Régimen Simplificado de Confianza. Pago definitivo mensual de IVA. Régimen Simplificado de Confianza. A más tardar el día 17 del mes inmediato posterior al periodo que corresponda. 01/01/2022 Sus datos personales son incorporados y protegidos en los sistemas de",
+				"score": 0.13,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6327459216117859,
+					"semanticScoreNorm": 0.05,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.88,
+					"finalScore": 0.13,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CONSTANCIA 2025.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1bmdG2mfDbpckZUCeeDuzy9z5-_T6t_Ni/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "3a0886fc-bfaf-4f7a-a8cd-e0278682fc5f",
+				"documentId": "1f8444e4-0e7f-4575-9a6a-b48d4cb16a95",
+				"driveFileId": "1eir_9ft7vhzjeb0s-nk8gnjbln4c4psg",
+				"title": "SERVICIOS MERIDIUS.pdf",
+				"snippet": "de corrupción o delito presenta una queja o denuncia a través de: www.sat.gob.mx, denuncias@sat.gob.mx, desde México: (55) 88522222, desde el extranjero: + 55 8852 2222, SAT móvil o www.gob.mx/sfp\". Cadena Original Sello: Sello Digital: 2025/07/09|SME171108TT3|CONSTANCIA DE SITUA",
+				"score": 0.13,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6324810981750488,
+					"semanticScoreNorm": 0.05,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.87,
+					"finalScore": 0.13,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/SERVICIOS MERIDIUS.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1EIR_9FT7vhZjeB0s-NK8GNJBlN4c4PsG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "d6cda2e8-b42f-4815-87a2-ff647819a67c",
+				"documentId": "8774fb1e-399a-4ac6-a704-260c2cb7d668",
+				"driveFileId": "1sb2ehsljn3zzlsboc7cixrbatm8ojw3o",
+				"title": "OUZO CONSTRUCCION.pdf",
+				"snippet": "de corrupción o delito presenta una queja o denuncia a través de: www.sat.gob.mx, denuncias@sat.gob.mx, desde México: (55) 8852 2222, desde el extranjero: + 55 8852 2222, SAT móvil o www.gob.mx/sfp\". Cadena Original Sello: Sello Digital: 2025/07/09|OCO171108S39|CONSTANCIA DE SITU",
+				"score": 0.13,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6315895318984985,
+					"semanticScoreNorm": 0.04,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.86,
+					"finalScore": 0.13,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/OUZO CONSTRUCCION.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1sB2ehSLJn3ZzLsBoC7CIXRBatm8ojw3o/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "322fa2d7-f420-4de0-ada9-85b3a2dbffd6",
+				"documentId": "5604cad4-eb16-4108-95f8-6b8009476008",
+				"driveFileId": "1bmdg2mfdbpckzuceeduzy9z5-_t6t_ni",
+				"title": "CONSTANCIA 2025.pdf",
+				"snippet": "quCd7kTjSK3dtP/Fo0rw0U1XII/+Apo6QfbxlxshJgrOXkjMKCwOgt58inqBmQ9g 43W2V2mhwr3hM3ZFkMQkDJ2RVSq/UWfa+ScRMYRrJFzj/o1cskNIY5lf7fAagHW9FbBK+q6CkJwjRJA= Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA Página [2] de [3] Contacto Av. Hidalgo 77,",
+				"score": 0.13,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.63127601146698,
+					"semanticScoreNorm": 0.04,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.85,
+					"finalScore": 0.13,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CONSTANCIA 2025.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1bmdG2mfDbpckZUCeeDuzy9z5-_T6t_Ni/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "51e3ae4c-86f5-4c46-adf1-09fb51e32505",
+				"documentId": "a104821d-6374-4b78-b550-f346bc317ec0",
+				"driveFileId": "1clncuxcnkobln0cqcmiee7aapm2ysmee",
+				"title": "RIEU RECURSOS DE CAPACITACION.pdf",
+				"snippet": "Colonia: JARDINES DEL MORAL Nombre del Municipio o Demarcación Territorial: LEON Entre Calle: AGUA AZUL Actividades Económicas: Página [1] de [3] Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA Contacto Av. Hidalgo 77, col. Guerrero, C.",
+				"score": 0.12,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6308071613311768,
+					"semanticScoreNorm": 0.03,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.84,
+					"finalScore": 0.12,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/RIEU RECURSOS DE CAPACITACION.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1ClNcUxCnKoBln0CQcmieE7Aapm2ySMee/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "8ca9a9c4-6d3d-4ceb-beeb-7553b84a40e1",
+				"documentId": "123d13c2-da61-4781-9471-c10bd7aae692",
+				"driveFileId": "1jgixzaizoisphw1k24dizkflgtuxwaxt",
+				"title": "Curriculum Eduardo Decuir.pdf",
+				"snippet": "go para fomentar un entorno dinámico y orientado al cliente. FORMACIÓN INGENIERÍA EN DESARROLLO DE SOFTWARE (EN CURSO) [FACULTAD DE INGENIERIA MECANICA Y ELECTRICA] - [2028] CERTIFICACIONES Y CURSOS: APTITUDES • • • • • • • Programación en C++ Programación en Python Conocimiento ",
+				"score": 0.12,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6300054788589478,
+					"semanticScoreNorm": 0.03,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.82,
+					"finalScore": 0.12,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Curriculum Eduardo Decuir.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1jgIXzaizoiSphw1k24DiZKfLGTuxwAxt/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "57d86b5b-e80b-4b29-ab5e-2e8be08c1c41",
+				"documentId": "428011b6-bab5-4dc4-baca-88bae383bc26",
+				"driveFileId": "1l31zxwlf6tht2kvelarb50whnmqjljmr",
+				"title": "Constancia inyector.pdf",
+				"snippet": "udad de México. Atención telefónica desde cualquier parte del país: MarcaSAT 55 627 22 728 y para el exterior del país (+52) 55 627 22 728 Orden Actividad Económica Porcentaje Fecha Inicio Fecha Fin Fabricación de otros productos de plástico 16/01/1992 Regímenes: Régimen Régimen ",
+				"score": 0.11,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6297675371170044,
+					"semanticScoreNorm": 0.02,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.81,
+					"finalScore": 0.11,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Constancia inyector.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1l31ZxwLF6tht2kveLarB50WHNMQjlJMR/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "1fbbede0-74f7-43f8-9ff5-513a7e6fed67",
+				"documentId": "b4ffde08-af89-42c7-b9c4-b532c1ba61a6",
+				"driveFileId": "1kc2zfew0nxlb3rdbjni6wvys7ok2zckr",
+				"title": "ComprobanteA15611.pdf",
+				"snippet": "Emisor: RFC: mobiltel Régimen fiscal: MBT MOVIL MMO181113G33 601 General de Ley Personas Morales Factura Serie: A Folio: Folio SAT: Fecha: E1661D83-0F1A-4180-8BFE-7FE4C9926A4F 10/04/2026 4:28:05 PM Código Postal: 55712 Exportación: No aplica Receptor: DO SOCIAL RFC: PIN980325958 ",
+				"score": 0.11,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6297420263290405,
+					"semanticScoreNorm": 0.02,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.8,
+					"finalScore": 0.11,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/ComprobanteA15611.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1kC2zfEw0Nxlb3RdbjNI6Wvys7OK2ZCKr/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "5f18898d-f0da-4915-9d7c-7ca76c088170",
+				"documentId": "323005ee-fe17-4e70-8a65-e6432f8282d5",
+				"driveFileId": "1e8ju4eg4nqtzdg3vuszoc_d5glmvxzu3",
+				"title": "Cv_Uriel_ITS 1.pdf",
+				"snippet": "currently in a team developing a system that helps a repair shop to manage the inventory it has in a more optimal way since the owner tells us that he has had many data losses or has incorrect data. CERTIFICATIONS • CCNA_Introducción to the networks • Python Fundamentals • Networ",
+				"score": 0.11,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6291974186897278,
+					"semanticScoreNorm": 0.02,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.79,
+					"finalScore": 0.11,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Cv_Uriel_ITS 1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1e8Ju4eG4nqTZDg3VUSzoc_D5GlMVXzu3/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "2f03c4f3-0c3c-4dfe-a6f1-0b40bd5d6d65",
+				"documentId": "b88f8aaf-542c-4a77-a58f-d66f6a2d025d",
+				"driveFileId": "1kdz8lcqrz3wqebycvsv2tjeoitbvac-w",
+				"title": "CONSTANCIA SOLUCIONES.pdf",
+				"snippet": "entos de Protección de Datos Personales y con diversas disposiciones fiscales y legales sobre confidencialidad y protección de datos, a fin de ejercer las facultades conferidas a la autoridad fiscal. Si desea modificar o corregir sus datos personales, puede acudir a cualquier Mód",
+				"score": 0.11,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6291321516036987,
+					"semanticScoreNorm": 0.02,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.78,
+					"finalScore": 0.11,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CONSTANCIA SOLUCIONES.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1KDZ8lcQRZ3wQebyCvSV2tJeOitbVAC-W/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "d94a5cd3-fa68-43b6-a471-8929208eae8b",
+				"documentId": "52eb5bfa-8f1d-4e3c-9426-cd8b3c14f9c2",
+				"driveFileId": "1e-iu-o2nie4ozwf9hawqrncryxqd_po2",
+				"title": "Currículum Vitae Cv Yonathan Castillo Resendiz.pdf",
+				"snippet": "servicios son tanto para publico general como especializado en el uso de paginas web, actualmente busco un puesto para desarrollarme como desarrollador Fullstack. PRODUCTOS 50% 80% MICROSOFT POWER • MICROSOFT OFICCE Habilidades Tecnicas Lenguajes de programación: Java, JavaScript",
+				"score": 0.11,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6288493871688843,
+					"semanticScoreNorm": 0.01,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.77,
+					"finalScore": 0.11,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Currículum Vitae Cv Yonathan Castillo Resendiz.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1e-Iu-O2nie4ozWF9HaWQrNcRyxqd_PO2/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "79b5be85-ee95-460d-901f-0c8259bb983e",
+				"documentId": "5604cad4-eb16-4108-95f8-6b8009476008",
+				"driveFileId": "1bmdg2mfdbpckzuceeduzy9z5-_t6t_ni",
+				"title": "CONSTANCIA 2025.pdf",
+				"snippet": "alquier parte del país: MarcaSAT 55 627 22 728 y para el exterior del país (+52) 55 627 22 728 Orden Actividad Económica Porcentaje Fecha Inicio Fecha Fin Alquiler de Oficinas y locales comerciales 01/01/2022 Regímenes: Régimen Régimen Simplificado de Confianza Obligaciones: Desc",
+				"score": 0.1,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6272809505462646,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.76,
+					"finalScore": 0.1,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CONSTANCIA 2025.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1bmdG2mfDbpckZUCeeDuzy9z5-_T6t_Ni/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q01-dania-hybrid"
+			}
+		],
+		"pagination": {
+			"limit": 20,
+			"offset": 0,
+			"returned": 20,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 14,
+			"semanticLatencyMs": 1082,
+			"mergeLatencyMs": 6,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 1097,
+			"auditLatencyMs": 8
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.1,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

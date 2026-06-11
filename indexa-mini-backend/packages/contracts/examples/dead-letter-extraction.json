@@ -1,0 +1,22 @@
+{
+"deadLetterId": "dl_01EXTRACT_FAIL_00000",
+"entityType": "DOCUMENT",
+"entityId": "doc_01HXYZ1234567890ABCDEF",
+"documentId": "doc_01HXYZ1234567890ABCDEF",
+"driveFileId": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgVE2upms",
+"jobRunId": "job_02DEADLETTER000000",
+"correlationId": "corr_02EXTRACT000000000",
+"pipelineStage": "extraction",
+"integration": "document_ai",
+"statusAtFailure": "EXTRACTING",
+"errorCode": "DOCUMENT_AI_ERROR",
+"safeErrorMessage": "Document AI returned 503 Service Unavailable. PDF may be corrupt or exceed size limits.",
+"rawErrorRef": "log:projects/indexa-mini/logs/ingestion/2025-11-15/extraction-err-02",
+"attemptCount": 3,
+"lastRetryAction": "dead_letter",
+"firstSeenAt": "2025-11-15T09:00:02.000Z",
+"lastSeenAt": "2025-11-15T09:01:45.000Z",
+"nextAction": "MANUAL_REVIEW",
+"severity": "HIGH",
+"ownerArea": "backend"
+}

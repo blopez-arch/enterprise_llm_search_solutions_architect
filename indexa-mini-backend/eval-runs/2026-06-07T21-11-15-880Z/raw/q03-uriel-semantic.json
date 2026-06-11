@@ -1,0 +1,558 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T21-11-15-880Z",
+		"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic",
+		"queryId": "q03-uriel",
+		"mode": "semantic",
+		"startedAt": "2026-06-07T21:11:26.042Z",
+		"latencyMs": 944,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["Cv_Uriel_ITS 1.pdf"],
+	"request": {
+		"query": "curriculum de Uriel",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"mode": "semantic",
+		"limit": 20,
+		"offset": 0
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic",
+		"query": "curriculum de Uriel",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "ccd749d5-d405-49a9-98b1-f1f9d1a094f0",
+				"documentId": "323005ee-fe17-4e70-8a65-e6432f8282d5",
+				"driveFileId": "1e8ju4eg4nqtzdg3vuszoc_d5glmvxzu3",
+				"title": "Cv_Uriel_ITS 1.pdf",
+				"snippet": "Uriel Ramiro De La Fuente Del Ángel Estudiante en Ingeniería en Tecnología de Software uriu58320@gmail.com • +528112481029 • N.L. México. www.linkedin.com/in/uriel-de-la-fuente https://github.com/Halo12309 EDUCACIÓN Ingeniería en Tecnología de Software Facultad de Ingeniería Mecá",
+				"score": 0.53,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7676257491111755,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.53,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Cv_Uriel_ITS 1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1e8Ju4eG4nqTZDg3VUSzoc_D5GlMVXzu3/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "86cc292c-c02e-4eb1-a208-679fdae1441d",
+				"documentId": "323005ee-fe17-4e70-8a65-e6432f8282d5",
+				"driveFileId": "1e8ju4eg4nqtzdg3vuszoc_d5glmvxzu3",
+				"title": "Cv_Uriel_ITS 1.pdf",
+				"snippet": "ones se mostraran en rojo que era un indicador de que la señal era muy inestable, nos permitiera poner Access point en los salones para saber con cuantos Access point la señal se volvería estable, yo trabaje en parte con html, Css y java script. Sistema de inventario • Actualment",
+				"score": 0.5,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7613651156425476,
+					"semanticScoreNorm": 0.94,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.5,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Cv_Uriel_ITS 1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1e8Ju4eG4nqTZDg3VUSzoc_D5GlMVXzu3/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "8ca9a9c4-6d3d-4ceb-beeb-7553b84a40e1",
+				"documentId": "123d13c2-da61-4781-9471-c10bd7aae692",
+				"driveFileId": "1jgixzaizoisphw1k24dizkflgtuxwaxt",
+				"title": "Curriculum Eduardo Decuir.pdf",
+				"snippet": "go para fomentar un entorno dinámico y orientado al cliente. FORMACIÓN INGENIERÍA EN DESARROLLO DE SOFTWARE (EN CURSO) [FACULTAD DE INGENIERIA MECANICA Y ELECTRICA] - [2028] CERTIFICACIONES Y CURSOS: APTITUDES • • • • • • • Programación en C++ Programación en Python Conocimiento ",
+				"score": 0.3,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.706501305103302,
+					"semanticScoreNorm": 0.45,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.3,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Curriculum Eduardo Decuir.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1jgIXzaizoiSphw1k24DiZKfLGTuxwAxt/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "915583ed-22cb-4e95-8447-79d84074b4f1",
+				"documentId": "db4fbadf-8724-4c12-9ea7-17020761c422",
+				"driveFileId": "1tz_by9c6skosfscirgrrg6ia58sfhjcz",
+				"title": "CV_Dania_Montserrat (2).pdf",
+				"snippet": "integral de proyectos: presupuesto, cronograma, entrega y comunicación directa con clientes. Creación de ilustraciones y personajes digitales por encargo; portafolio activo con clientes recurrentes. PROYECTOS ACADÉMICOS DESTACADOS Tsukiji Análisis de Rentabilidad para Negocios | ",
+				"score": 0.26,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6965713500976562,
+					"semanticScoreNorm": 0.36,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.26,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/CV_Dania_Montserrat (2).pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1tZ_bY9c6sKOsFScIRGRrG6IA58sfhjcz/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "d94a5cd3-fa68-43b6-a471-8929208eae8b",
+				"documentId": "52eb5bfa-8f1d-4e3c-9426-cd8b3c14f9c2",
+				"driveFileId": "1e-iu-o2nie4ozwf9hawqrncryxqd_po2",
+				"title": "Currículum Vitae Cv Yonathan Castillo Resendiz.pdf",
+				"snippet": "servicios son tanto para publico general como especializado en el uso de paginas web, actualmente busco un puesto para desarrollarme como desarrollador Fullstack. PRODUCTOS 50% 80% MICROSOFT POWER • MICROSOFT OFICCE Habilidades Tecnicas Lenguajes de programación: Java, JavaScript",
+				"score": 0.25,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6930047273635864,
+					"semanticScoreNorm": 0.32,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.25,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Currículum Vitae Cv Yonathan Castillo Resendiz.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1e-Iu-O2nie4ozWF9HaWQrNcRyxqd_PO2/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "04299e8d-f67e-4c13-a492-aedff99cd88f",
+				"documentId": "db4fbadf-8724-4c12-9ea7-17020761c422",
+				"driveFileId": "1tz_by9c6skosfscirgrrg6ia58sfhjcz",
+				"title": "CV_Dania_Montserrat (2).pdf",
+				"snippet": "ación Web TECNOLOCHICAS Formación intensiva en desarrollo web frontend: HTML5, CSS3 y JavaScript. Proyecto final: sitio web con diseño responsivo y estándares de accesibilidad web. 2020 - Actualidad EXPERIENCIA PROFESIONAL Practicante de Sistemas | DIFRENOSA | Freightliner | Apod",
+				"score": 0.24,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6918479204177856,
+					"semanticScoreNorm": 0.31,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.92,
+					"finalScore": 0.24,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/CV_Dania_Montserrat (2).pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1tZ_bY9c6sKOsFScIRGRrG6IA58sfhjcz/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "24a88911-0ca4-43b1-9737-37c499fd23fe",
+				"documentId": "42ed127d-694a-4b0b-99b2-fd4bbf62c9e6",
+				"driveFileId": "1fqyfosyde4dee2igiqns-lgx3-hpfuz3",
+				"title": "Juan_Mendoza_CV.pdf",
+				"snippet": "ctos de ingenieria, bombas centrifugas. Costeo de piezas y elaboracion de BOM's para el proceso de cotizacion Continua comunicacion con vendedores internos y externos para clarificación de proyectos. (Ingles y español) Solución de problemas en el área, para encontrar la solucion ",
+				"score": 0.22,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6859954595565796,
+					"semanticScoreNorm": 0.26,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.91,
+					"finalScore": 0.22,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Juan_Mendoza_CV.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1fQyFoSydE4DEE2igIqNS-Lgx3-hPFuz3/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "bbad05c0-6f4f-4e58-bc59-576b6075dbc3",
+				"documentId": "123d13c2-da61-4781-9471-c10bd7aae692",
+				"driveFileId": "1jgixzaizoisphw1k24dizkflgtuxwaxt",
+				"title": "Curriculum Eduardo Decuir.pdf",
+				"snippet": "ED BRYAN EDUARDO DECUIR TRUJILLO ING. DESARROLLADOR DE SOFTWARE OBJETIVO Estudiante de Ingeniería en Desarrollo de Software con conocimientos en programación C++, desarrollo web (HTML, CSS, JavaScript) y bases de datos. Apasionado por la tecnología y en constante búsqueda de nuev",
+				"score": 0.2,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6807165145874023,
+					"semanticScoreNorm": 0.21,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.9,
+					"finalScore": 0.2,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Curriculum Eduardo Decuir.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1jgIXzaizoiSphw1k24DiZKfLGTuxwAxt/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "5f18898d-f0da-4915-9d7c-7ca76c088170",
+				"documentId": "323005ee-fe17-4e70-8a65-e6432f8282d5",
+				"driveFileId": "1e8ju4eg4nqtzdg3vuszoc_d5glmvxzu3",
+				"title": "Cv_Uriel_ITS 1.pdf",
+				"snippet": "currently in a team developing a system that helps a repair shop to manage the inventory it has in a more optimal way since the owner tells us that he has had many data losses or has incorrect data. CERTIFICATIONS • CCNA_Introducción to the networks • Python Fundamentals • Networ",
+				"score": 0.19,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6775456070899963,
+					"semanticScoreNorm": 0.18,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.88,
+					"finalScore": 0.19,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Cv_Uriel_ITS 1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1e8Ju4eG4nqTZDg3VUSzoc_D5GlMVXzu3/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "6c0e5fb2-2267-4cd2-951c-1a0205363a8e",
+				"documentId": "9a07b5b8-16d4-4903-8a77-84fe60f4b0c8",
+				"driveFileId": "1tpwhpsauj_k8rgaui2lswvqo8v6wv7hd",
+				"title": "CV-SMLM.pdf",
+				"snippet": "SAMUEL LARA ING. DE SOFTWARE EXPERIENCIA LABORAL Estudiante de 8vo semestre de Ingeniería en tecnología de software en FIME con experiencia comprobable en gestión de logística, análisis de datos y desarrollo de aplicaciones. Enfoque analítico orientado a la resolución de problema",
+				"score": 0.18,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6772762537002563,
+					"semanticScoreNorm": 0.18,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.87,
+					"finalScore": 0.18,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/CV-SMLM.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "SAMUEL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1tpWHPsauJ_K8rGAUI2LswvqO8V6wV7hD/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "aedd4477-da3d-4c6b-bd52-fc01f3a12e5a",
+				"documentId": "db4fbadf-8724-4c12-9ea7-17020761c422",
+				"driveFileId": "1tz_by9c6skosfscirgrrg6ia58sfhjcz",
+				"title": "CV_Dania_Montserrat (2).pdf",
+				"snippet": "DANIA MONTSERRAT PÉREZ ORTIZ Ingeniería en Tecnologías de Software 8vo Semestre Apodaca, Nuevo León 811 860 9094 dania_2003@live.com.mx linkedin.com/in/daniamontserrat0410 github.com/dakeiyuu PERFIL PROFESIONAL Desarrolladora de software de 8vo semestre con enfoque en backend y d",
+				"score": 0.18,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6762454509735107,
+					"semanticScoreNorm": 0.17,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.86,
+					"finalScore": 0.18,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/CV_Dania_Montserrat (2).pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "DANIA MONTSERRAT PÉREZ ORTIZ"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1tZ_bY9c6sKOsFScIRGRrG6IA58sfhjcz/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "7d543ae5-94fc-4bd6-a06a-c4fe65f6b6f2",
+				"documentId": "48795167-228c-4b7e-9568-1f821c54dafc",
+				"driveFileId": "1nfpslhlettieysybohfzanahel_zkcut",
+				"title": "cv 2025 akrg.png",
+				"snippet": "CONTACTO ANA KARINA RIVERA GUTIÉRREZ ING. TECNOLOGÍAS DEL SOFTWARE PERFIL PERSONAL Durante mi experiencia laboral he desarrollado respeto hacia las personas que me rodean, he logrado resolver de manera rápida y eficiente problemas o situaciones por medio de una comunicación clara",
+				"score": 0.17,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6751919388771057,
+					"semanticScoreNorm": 0.16,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.85,
+					"finalScore": 0.17,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/cv 2025 akrg.png",
+					"mimeType": "image/png",
+					"sectionTitle": "CONTACTO"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1NfPsLhleTtieYsYbohFZaNAheL_zKCuT/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "607ee7cc-264e-486f-9914-e6e8977f2b63",
+				"documentId": "52eb5bfa-8f1d-4e3c-9426-cd8b3c14f9c2",
+				"driveFileId": "1e-iu-o2nie4ozwf9hawqrncryxqd_po2",
+				"title": "Currículum Vitae Cv Yonathan Castillo Resendiz.pdf",
+				"snippet": "YONATHAN CASTILLO RESENDIZ SOFTWARE ENGINER PERFIL PROFESIONAL y Estudiante de septimo semestre de Ingeniería en Software con sólidos conocimientos en programación basica, desarrollo de aplicaciones gestión de proyectos tecnológicos. Proactivo, con habilidades para trabajar en eq",
+				"score": 0.17,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6741611957550049,
+					"semanticScoreNorm": 0.15,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.84,
+					"finalScore": 0.17,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Currículum Vitae Cv Yonathan Castillo Resendiz.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "YONATHAN"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1e-Iu-O2nie4ozWF9HaWQrNcRyxqd_PO2/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "d6d63f31-235e-44e4-a145-669568383a34",
+				"documentId": "17f3da57-865f-49c8-92bd-e374445f6a77",
+				"driveFileId": "1j_jng-lceqbshvz-ef1x9ey9_dy_c7e1",
+				"title": "Miriam_Guadalupe_Jeronimo_Avalos_Practicante Sistemas.pdf",
+				"snippet": "l área tecnológica. EDUCACIÓN Facultad de Ingeniería Mecánica y Eléctrica (FIME) – UANL Ingeniería en Tecnología de Software 2022- Actualidad. Preparatoria No. 1 – UANL Bachillerato General 2019-2021 PROYECTOS ACADÉMICOS Prototipos de Sistema de Gestión de Ventas - Diario Diseño ",
+				"score": 0.16,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.673105001449585,
+					"semanticScoreNorm": 0.14,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.82,
+					"finalScore": 0.16,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Miriam_Guadalupe_Jeronimo_Avalos_Practicante Sistemas.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1j_jNg-LceQBSHvz-eF1X9eY9_DY_c7E1/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "5ccb432e-40c6-4346-967c-213e9032b2d6",
+				"documentId": "17f3da57-865f-49c8-92bd-e374445f6a77",
+				"driveFileId": "1j_jng-lceqbshvz-ef1x9ey9_dy_c7e1",
+				"title": "Miriam_Guadalupe_Jeronimo_Avalos_Practicante Sistemas.pdf",
+				"snippet": "PERFIL MIRIAM GUADALUPE JERONIMO AVALOS CONTACTO TELÉFONO: 81 22109396 CORREO ELECTRÓNICO: mjeronimoavalos47@gmail.com HABILIDADES Y TECNOLOGIAS Programación y desarrollo web • HTML CSS JavaScript Python Herramientas • • Microsoft Office Excel (Intermedio) Figma Control de versio",
+				"score": 0.15,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6700316667556763,
+					"semanticScoreNorm": 0.12,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.81,
+					"finalScore": 0.15,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Miriam_Guadalupe_Jeronimo_Avalos_Practicante Sistemas.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "PERFIL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1j_jNg-LceQBSHvz-eF1X9eY9_DY_c7E1/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "e2540c4f-1796-403e-98c4-6357f27affe1",
+				"documentId": "48795167-228c-4b7e-9568-1f821c54dafc",
+				"driveFileId": "1nfpslhlettieysybohfzanahel_zkcut",
+				"title": "cv 2025 akrg.png",
+				"snippet": "ra toma de decisiones • Automatizaciones por medio de powerautomate • • Creación de aplicaciones de powerapps Brindar soporte a aplicaciones usadas en el área • Automatización en cuanto a creación de documentos. • Uso de plataforma Jira ITAnalitycs | Abril 2024 - JUNIO 2025 Desar",
+				"score": 0.15,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6697263717651367,
+					"semanticScoreNorm": 0.11,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.8,
+					"finalScore": 0.15,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/cv 2025 akrg.png",
+					"mimeType": "image/png"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1NfPsLhleTtieYsYbohFZaNAheL_zKCuT/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "98b4d96c-f354-44be-b83a-04b750b4a771",
+				"documentId": "28f57da1-39ce-4383-b5da-1ef040255a01",
+				"driveFileId": "1r5kwiljnigk0ohak9h0ia3-9sxjmu9n9",
+				"title": "Luis_Millán_Practicante_TI.pdf",
+				"snippet": "LUIS ÁNGEL MILLÁN HDZ. ESTUDIANTE DE INGENIERÍA EN TECNOLOGÍA DE SOFTWARE PERFIL Estudiante de Ingeniería en Tecnología de Software con interés en desarrollo de software y áreas de sistemas. Cuento con conocimientos en Python, C++ y bases de datos. Busco desarrollar experiencia p",
+				"score": 0.14,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6682507991790771,
+					"semanticScoreNorm": 0.1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.79,
+					"finalScore": 0.14,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Luis_Millán_Practicante_TI.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "LUIS ÁNGEL MILLÁN HDZ."
+				},
+				"driveUrl": "https://drive.google.com/file/d/1R5KwILjNIgK0OhaK9H0Ia3-9SxJMu9n9/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "5a9d2141-60f9-4975-b797-9820cbdc78d3",
+				"documentId": "323005ee-fe17-4e70-8a65-e6432f8282d5",
+				"driveFileId": "1e8ju4eg4nqtzdg3vuszoc_d5glmvxzu3",
+				"title": "Cv_Uriel_ITS 1.pdf",
+				"snippet": "PROJECTS Cybersecurity Architecture for MedCare • https://github.com/Halo12309 2022 - Present 2019-2022 I participated in the design of a security architecture for a cloud-based medical application. My contributions included infrastructure analysis, identification of vulnerabilit",
+				"score": 0.14,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6681426763534546,
+					"semanticScoreNorm": 0.1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.78,
+					"finalScore": 0.14,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Cv_Uriel_ITS 1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1e8Ju4eG4nqTZDg3VUSzoc_D5GlMVXzu3/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "841f1242-204b-486a-ab61-075468b32310",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "structura, despliegue guiado o checklist de configuración. Nivel esperado al cierre Benjamin Jorge Nivel 2 Benjamin Jorge Nivel 1-2 Historia de usuario, criterios de negocio, de aceptación, Análisis identificar el flujo funcional o Jorge Benjamin Nivel 3 funcional problema raíz y",
+				"score": 0.11,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6605829000473022,
+					"semanticScoreNorm": 0.03,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.77,
+					"finalScore": 0.11,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			},
+			{
+				"chunkId": "e4154483-517c-48b2-9a66-46b1836e3530",
+				"documentId": "42ed127d-694a-4b0b-99b2-fd4bbf62c9e6",
+				"driveFileId": "1fqyfosyde4dee2igiqns-lgx3-hpfuz3",
+				"title": "Juan_Mendoza_CV.pdf",
+				"snippet": "CONTACT +52 8123314045 juanjmendoza@outlook.com Arcos de napoles #360, Arcos del Sol Sect. Elite. Actual EDUCATION Facultad de Ingenieria Mecanica y Electrica Ingeniero Mecanico Administrador 2016-2026 SKILLS JUAN JOSÉ MENDOZA Ingeniero Mecanico Administrador PROFILE Actualmente ",
+				"score": 0.11,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6600909233093262,
+					"semanticScoreNorm": 0.03,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.76,
+					"finalScore": 0.11,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Juan_Mendoza_CV.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CONTACT"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1fQyFoSydE4DEE2igIqNS-Lgx3-hPFuz3/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q03-uriel-semantic"
+			}
+		],
+		"pagination": {
+			"limit": 20,
+			"offset": 0,
+			"returned": 20,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 10,
+			"semanticLatencyMs": 921,
+			"mergeLatencyMs": 5,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 935,
+			"auditLatencyMs": 8
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.2,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

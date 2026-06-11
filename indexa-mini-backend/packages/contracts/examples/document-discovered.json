@@ -1,0 +1,47 @@
+{
+"id": "doc_01HXYZ1234567890ABCDEF",
+"source": {
+"driveFileId": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgVE2upms",
+"webViewLink": "https://drive.google.com/file/d/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgVE2upms/view",
+"mimeType": "application/pdf",
+"drivePath": "/Clientes/Acme Corp/Fiscal 2025/Facturas",
+"fileName": "FACTURA-001-2025.pdf",
+"sizeBytes": 245760,
+"checksum": "a3f2b8c4d5e6f7a8b9c0d1e2f3a4b5c6",
+"checksumAlgorithm": "md5",
+"driveModifiedTime": "2025-11-15T08:30:00.000Z"
+},
+"processingStatus": "DISCOVERED",
+"metadata": {
+"category": "factura",
+"fiscalPeriod": {
+"year": 2025,
+"month": 11,
+"quarter": 4,
+"periodLabel": "Noviembre 2025"
+},
+"client": {
+"rfc": "ACM950101XY1",
+"razonSocial": "Acme Corporation S.A. de C.V.",
+"nombreComercial": "Acme Corp"
+},
+"areaResponsable": "contabilidad_fiscal",
+"carpeta": "/Clientes/Acme Corp/Fiscal 2025/Facturas",
+"mimeType": "application/pdf",
+"tags": ["factura", "cfdi", "2025"]
+},
+"accessPolicy": {
+"accessRoleTags": ["contabilidad_fiscal", "direccion"],
+"grants": [
+{ "role": "contabilidad_fiscal", "level": "full" },
+{ "role": "direccion", "level": "full" },
+{ "role": "operacion", "level": "metadata_only" }
+],
+"isPublicInternal": false
+},
+"chunkCount": 0,
+"versions": [],
+"currentVersion": 1,
+"createdAt": "2025-11-15T09:00:00.000Z",
+"updatedAt": "2025-11-15T09:00:00.000Z"
+}

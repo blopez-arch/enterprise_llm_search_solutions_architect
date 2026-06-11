@@ -1,0 +1,551 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T21-11-15-880Z",
+		"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic",
+		"queryId": "q12-competencias",
+		"mode": "semantic",
+		"startedAt": "2026-06-07T21:11:53.629Z",
+		"latencyMs": 1069,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["Matriz de Competencias Productivas v1.pdf"],
+	"request": {
+		"query": "matriz de competencias productivas",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"mode": "semantic",
+		"limit": 20,
+		"offset": 0
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic",
+		"query": "matriz de competencias productivas",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "cb9e768f-904c-4e4c-998c-198abeb722c2",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "Matriz de Competencias Productivas v1 Programa Granja de Pollitos Contexto del programa El programa Granja de Pollitos está diseñado para formar practicantes de ingeniería de software durante un semestre, con una duración aproximada de 130 días hábiles y una dedicación promedio d",
+				"score": 0.53,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7890623211860657,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.53,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "40cf506f-d56d-4f9f-8c4b-589bb05ca822",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "e negocio y solución técnica. Niveles de dominio Nivel Nombre Definición Pollito inicial Conoce el concepto de forma superficial o no ha tenido experiencia práctica. Requiere explicación constante. Pollito guiado Puede ejecutar tareas simples con instrucciones claras, ejemplos y ",
+				"score": 0.44,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7672896385192871,
+					"semanticScoreNorm": 0.78,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.44,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "66c35361-77d5-4342-9828-21eb5e98c2bf",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "con criterios de aceptación claros. Explicación de procesos, flujos, reglas de negocio o comportamiento esperado. Explicación de componentes, configuración, endpoints, modelos o decisiones técnicas. Presentación de una solución, mejora o entregable ante mentores o usuarios intern",
+				"score": 0.38,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7546895146369934,
+					"semanticScoreNorm": 0.65,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.38,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "12e33113-c4ed-4155-a419-5dfacbac5e84",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "dominio profundo para el cierre. Análisis funcional 45 h Es crítica para que el practicante entienda problemas reales antes de construir Gestión de tiempos y actividades 40 h 5 Programación 80 h soluciones. Es una competencia transversal diaria; impacta directamente la productivi",
+				"score": 0.34,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7440139055252075,
+					"semanticScoreNorm": 0.54,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.34,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "d0beee9e-67a9-44d5-8216-7094bb0fb646",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "ocolo de Jorge Benjamin Nivel 2 comunicación, demo validada o mejora documentada. Diagrama de componentes, explicación de flujo técnico, justificación de patrón simple o documentación de integración. Benjamin Jorge Nivel 2 Matriz por tipo de mentoría Tipo de Responsable competenc",
+				"score": 0.3,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7344297170639038,
+					"semanticScoreNorm": 0.45,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.3,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "09fcc600-0129-48e0-b770-f070db47e5b2",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "undamentos mínimos, comunicación, disciplina de trabajo y potencial de desarrollo. Corte Día 80 Confirmar productividad controlada, capacidad de entregar tareas reales y respuesta a feedback. Corte Día 130 Evaluar portafolio final, madurez profesional, valor generado y recomendac",
+				"score": 0.29,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7332682609558105,
+					"semanticScoreNorm": 0.43,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.92,
+					"finalScore": 0.29,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "a26e71c7-0a8f-4676-a09a-1881427b45d9",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "struir o evaluar pantallas simples conectadas a flujos reales. Ayuda a validar adopción, comunicación con usuarios y utilidad real de los entregables. Debe entender componentes, 14 Arquitectura 25 h integraciones y decisiones básicas, sin exigir dominio avanzado. Subtotal por com",
+				"score": 0.26,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7257928848266602,
+					"semanticScoreNorm": 0.36,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.91,
+					"finalScore": 0.26,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "841f1242-204b-486a-ab61-075468b32310",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "structura, despliegue guiado o checklist de configuración. Nivel esperado al cierre Benjamin Jorge Nivel 2 Benjamin Jorge Nivel 1-2 Historia de usuario, criterios de negocio, de aceptación, Análisis identificar el flujo funcional o Jorge Benjamin Nivel 3 funcional problema raíz y",
+				"score": 0.26,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7256505489349365,
+					"semanticScoreNorm": 0.36,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.9,
+					"finalScore": 0.26,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "bf02218d-fccf-4038-bfde-55ea8180b666",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "Funcional, con apoyo funcional fuerte de Jorge Mentoría principal de Jorge / Jochis Competencia Enfoque Análisis funcional Funcional Gestión de tiempos y actividades Funcional Metodología de gestión de software Funcional Resolución de problemas Funcional Pensamiento crítico Funci",
+				"score": 0.23,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7202059626579285,
+					"semanticScoreNorm": 0.3,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.88,
+					"finalScore": 0.23,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "8ded31de-709b-4f9e-99d6-eb98918bd57c",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "ompetencia debe conectarse con una métrica observable. Métrica Qué mide Competencias relacionadas PRs aprobados Capacidad de entregar código revisable y funcional. Programación, lógica, arquitectura. Tareas cerradas Historias bien definidas Capacidad de avanzar trabajo dentro de ",
+				"score": 0.23,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7191290855407715,
+					"semanticScoreNorm": 0.29,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.87,
+					"finalScore": 0.23,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "b2dda38c-dcad-46c5-ad45-724f99c5d982",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "de IA para mejorar productividad, calidad o velocidad en tareas técnicas y funcionales. Evidencia mínima Pull request funcional, código comentado cuando aplique, pruebas básicas y revisión aprobada. Algoritmo explicado, Mentor principal Mentor secundario Nivel esperado al cierre ",
+				"score": 0.23,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7186727523803711,
+					"semanticScoreNorm": 0.29,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.86,
+					"finalScore": 0.23,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "7e4f45da-2554-4525-8588-88424f0f4c72",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "Modelo operativo del programa Granja de Pollitos v1 1. Principio rector del modelo El programa Granja de Pollitos debe operar como un sistema de formación productiva, no como un curso académico. El practicante inicia en nivel 0, sin experiencia práctica suficiente, y avanza progr",
+				"score": 0.21,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7139933109283447,
+					"semanticScoreNorm": 0.24,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.85,
+					"finalScore": 0.21,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "1f500180-f58e-4151-b41f-b651f23dab54",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "por competencias Duración: 30 días hábiles Horas: 120 h Nivel esperado al cierre: de nivel 2 bajo a nivel 2 sólido Objetivo Convertir el aprendizaje en entregables pequeños, repetibles y revisables. En esta fase el practicante debe empezar a trabajar con tareas reales de bajo rie",
+				"score": 0.21,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7137618660926819,
+					"semanticScoreNorm": 0.24,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.84,
+					"finalScore": 0.21,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "315a4944-d364-47ae-ace0-a8902de306c9",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "tico y 40 h 8% hábitos de trabajo Fundamentos técnicos y 100 h 19% funcionales Preparar al practicante para operar dentro del programa. Construir la base mínima para entender problemas y soluciones. % del Bloque operativo Horas Propósito programa Práctica guiada por 120 h 23% com",
+				"score": 0.18,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.709402322769165,
+					"semanticScoreNorm": 0.19,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.82,
+					"finalScore": 0.18,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "3bd38d14-6234-44dd-b53e-67f0eec5c178",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "tación, definición de terminado y seguimiento de entregables. Registro de problema, análisis causa- raíz, alternativas evaluadas, solución aplicada y resultado medido. Pensamiento crítico Interfaces gráficas El practicante cuestiona Mentor secundario Nivel esperado al cierre Jorg",
+				"score": 0.18,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7093461751937866,
+					"semanticScoreNorm": 0.19,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.81,
+					"finalScore": 0.18,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "da697765-1438-4fde-b46e-3710a091da40",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "ejecutarlas, pedir apoyo con contexto, recibir revisión e incorporar feedback. Fase 4: Productividad controlada Duración: 30 días hábiles Horas: 120 h Nivel esperado al cierre: de nivel 2 a nivel 3 Objetivo Generar valor operativo medible mediante tareas reales de bajo riesgo, co",
+				"score": 0.15,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7011848092079163,
+					"semanticScoreNorm": 0.11,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.8,
+					"finalScore": 0.15,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "d94a5cd3-fa68-43b6-a471-8929208eae8b",
+				"documentId": "52eb5bfa-8f1d-4e3c-9426-cd8b3c14f9c2",
+				"driveFileId": "1e-iu-o2nie4ozwf9hawqrncryxqd_po2",
+				"title": "Currículum Vitae Cv Yonathan Castillo Resendiz.pdf",
+				"snippet": "servicios son tanto para publico general como especializado en el uso de paginas web, actualmente busco un puesto para desarrollarme como desarrollador Fullstack. PRODUCTOS 50% 80% MICROSOFT POWER • MICROSOFT OFICCE Habilidades Tecnicas Lenguajes de programación: Java, JavaScript",
+				"score": 0.14,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6996526122093201,
+					"semanticScoreNorm": 0.09,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.79,
+					"finalScore": 0.14,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Currículum Vitae Cv Yonathan Castillo Resendiz.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1e-Iu-O2nie4ozWF9HaWQrNcRyxqd_PO2/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "7cd12ab2-758e-44dd-ac4b-7927a0032bf0",
+				"documentId": "91bafc75-c703-4001-ae38-35748d026ce7",
+				"driveFileId": "1_qroto6n9zi4f-brydzw_aeit7rzyqqn",
+				"title": "Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+				"snippet": "SD_07_VAULT_REFERENCIAS g_it, g_dir g_it - g_dir, g_legal (según necesidad) 7.3 Matriz de accesos (LastPass) Shared Folder (LastPass) Acceso típico Grupo(s) Notas 01_CLIENTES/RFC_CLIENTE Admin: IT / Dir; Uso: área asignada g_it, g_dir + (g_tes/g_conta/g_ops según servicio) Prefer",
+				"score": 0.12,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6933214664459229,
+					"semanticScoreNorm": 0.03,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.78,
+					"finalScore": 0.12,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1_QROtO6N9ZI4F-BryDZw_aEIT7RzYqqn/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "c7e59c4e-6969-4baf-9ce2-6e35d8ee34e7",
+				"documentId": "91bafc75-c703-4001-ae38-35748d026ce7",
+				"driveFileId": "1_qroto6n9zi4f-brydzw_aeit7rzyqqn",
+				"title": "Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+				"snippet": "(IDSE/SIPARE/SUA) I I C C R I I I Venta de efectivo: recibo firmado + contrato inversión/préstamo A C R C I C I I Gestión de documentos físicos (inventario) A C R R R C C I Clasificación en 24h (inbox) A C R R R R R I Retención y eliminación (disposición) A C C C C C C I Revisión",
+				"score": 0.11,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6931557655334473,
+					"semanticScoreNorm": 0.03,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.77,
+					"finalScore": 0.11,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1_QROtO6N9ZI4F-BryDZw_aEIT7RzYqqn/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			},
+			{
+				"chunkId": "24a88911-0ca4-43b1-9737-37c499fd23fe",
+				"documentId": "42ed127d-694a-4b0b-99b2-fd4bbf62c9e6",
+				"driveFileId": "1fqyfosyde4dee2igiqns-lgx3-hpfuz3",
+				"title": "Juan_Mendoza_CV.pdf",
+				"snippet": "ctos de ingenieria, bombas centrifugas. Costeo de piezas y elaboracion de BOM's para el proceso de cotizacion Continua comunicacion con vendedores internos y externos para clarificación de proyectos. (Ingles y español) Solución de problemas en el área, para encontrar la solucion ",
+				"score": 0.1,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6910345554351807,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.76,
+					"finalScore": 0.1,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Juan_Mendoza_CV.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1fQyFoSydE4DEE2igIqNS-Lgx3-hPFuz3/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q12-competencias-semantic"
+			}
+		],
+		"pagination": {
+			"limit": 20,
+			"offset": 0,
+			"returned": 20,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 16,
+			"semanticLatencyMs": 1043,
+			"mergeLatencyMs": 4,
+			"authorizationLatencyMs": 1,
+			"totalLatencyMs": 1056,
+			"auditLatencyMs": 8
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.5,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

@@ -1,0 +1,108 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-21-04-233Z",
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q11-roi-pollitos-lexical",
+		"queryId": "q11-roi-pollitos",
+		"mode": "lexical",
+		"startedAt": "2026-06-07T22:21:23.216Z",
+		"latencyMs": 43,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["Modelo de ROI Granja de Pollitos.pdf"],
+	"request": {
+		"query": "modelo de ROI granja de pollitos",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "lexical"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q11-roi-pollitos-lexical",
+		"query": "modelo de ROI granja de pollitos",
+		"mode": "lexical",
+		"results": [
+			{
+				"chunkId": "5b3a3663-9e60-42e0-8471-8d34a5350778",
+				"documentId": "8376eb22-0164-49dd-8c9a-a7195c271c7b",
+				"driveFileId": "1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw",
+				"title": "Modelo de ROI Granja de Pollitos.pdf",
+				"snippet": "<b>Modelo</b> de <b>ROI</b> del programa <b>Granja</b> de <b>Pollitos</b>\nv1\n1. Propósito del <b>modelo</b>\nEl <b>Modelo</b> de <b>ROI</b> del programa <b>Granja</b> de <b>Pollitos</b> tiene como ... potencialmente contratable;\n3. generación de activos reutilizables para el negocio.\nEl <b>modelo</b> busca responder una pregunta central para dirección:\n¿Qué valor real o potencial",
+				"score": 0.38,
+				"scoreBreakdown": {
+					"lexicalScore": 0.07863457500934601,
+					"lexicalScoreNorm": 1,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.38,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "Modelo de ROI Granja de Pollitos.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo de ROI Granja de Pollitos.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q11-roi-pollitos-lexical"
+			},
+			{
+				"chunkId": "45ed9709-7c2a-4518-b02a-fdf56f80fb66",
+				"documentId": "8376eb22-0164-49dd-8c9a-a7195c271c7b",
+				"driveFileId": "1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw",
+				"title": "Modelo de ROI Granja de Pollitos.pdf",
+				"snippet": "estratégico o de talento generado.\n21. Conclusión\nEl <b>Modelo</b> de <b>ROI</b> de <b>Granja</b> de <b>Pollitos</b> debe permitir que el programa se defienda con evidencia",
+				"score": 0.12,
+				"scoreBreakdown": {
+					"lexicalScore": 0.02500000037252903,
+					"lexicalScoreNorm": 0,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.12,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "Modelo de ROI Granja de Pollitos.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo de ROI Granja de Pollitos.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q11-roi-pollitos-lexical"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 2,
+			"hasMore": false
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 27,
+			"mergeLatencyMs": 3,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 35,
+			"auditLatencyMs": 5
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.4,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

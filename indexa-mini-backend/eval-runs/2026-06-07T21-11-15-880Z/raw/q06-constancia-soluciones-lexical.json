@@ -1,0 +1,560 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T21-11-15-880Z",
+		"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical",
+		"queryId": "q06-constancia-soluciones",
+		"mode": "lexical",
+		"startedAt": "2026-06-07T21:11:33.912Z",
+		"latencyMs": 984,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["CONSTANCIA SOLUCIONES.pdf"],
+	"request": {
+		"query": "constancia fiscal soluciones",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"mode": "lexical",
+		"limit": 20,
+		"offset": 0
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical",
+		"query": "constancia fiscal soluciones",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "e4c62d2d-4368-4015-8853-9d8839417baa",
+				"documentId": "5604cad4-eb16-4108-95f8-6b8009476008",
+				"driveFileId": "1bmdg2mfdbpckzuceeduzy9z5-_t6t_ni",
+				"title": "CONSTANCIA 2025.pdf",
+				"snippet": "al mensual de ISR. Régimen Simplificado de Confianza. Pago definitivo mensual de IVA. Régimen Simplificado de Confianza. A más tardar el día 17 del mes inmediato posterior al periodo que corresponda. 01/01/2022 Sus datos personales son incorporados y protegidos en los sistemas de",
+				"score": 0.53,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7744516134262085,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.53,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CONSTANCIA 2025.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1bmdG2mfDbpckZUCeeDuzy9z5-_T6t_Ni/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "3a0886fc-bfaf-4f7a-a8cd-e0278682fc5f",
+				"documentId": "1f8444e4-0e7f-4575-9a6a-b48d4cb16a95",
+				"driveFileId": "1eir_9ft7vhzjeb0s-nk8gnjbln4c4psg",
+				"title": "SERVICIOS MERIDIUS.pdf",
+				"snippet": "de corrupción o delito presenta una queja o denuncia a través de: www.sat.gob.mx, denuncias@sat.gob.mx, desde México: (55) 88522222, desde el extranjero: + 55 8852 2222, SAT móvil o www.gob.mx/sfp\". Cadena Original Sello: Sello Digital: 2025/07/09|SME171108TT3|CONSTANCIA DE SITUA",
+				"score": 0.46,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7648583650588989,
+					"semanticScoreNorm": 0.84,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.46,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/SERVICIOS MERIDIUS.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1EIR_9FT7vhZjeB0s-NK8GNJBlN4c4PsG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "d6cda2e8-b42f-4815-87a2-ff647819a67c",
+				"documentId": "8774fb1e-399a-4ac6-a704-260c2cb7d668",
+				"driveFileId": "1sb2ehsljn3zzlsboc7cixrbatm8ojw3o",
+				"title": "OUZO CONSTRUCCION.pdf",
+				"snippet": "de corrupción o delito presenta una queja o denuncia a través de: www.sat.gob.mx, denuncias@sat.gob.mx, desde México: (55) 8852 2222, desde el extranjero: + 55 8852 2222, SAT móvil o www.gob.mx/sfp\". Cadena Original Sello: Sello Digital: 2025/07/09|OCO171108S39|CONSTANCIA DE SITU",
+				"score": 0.46,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7645301222801208,
+					"semanticScoreNorm": 0.84,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.46,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/OUZO CONSTRUCCION.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1sB2ehSLJn3ZzLsBoC7CIXRBatm8ojw3o/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "6183e552-26bb-488d-b2d6-174ed196d8e8",
+				"documentId": "c8a22c29-c106-4bde-a1f1-ed5ad1ce00b6",
+				"driveFileId": "1af2wiv0j_tv-5krolw15jdhwhizluks4",
+				"title": "QUINTANILLA ASOCIADOS CSF OCTUBRE 16 2025.pdf",
+				"snippet": "de corrupción o delito presenta una queja o denuncia a través de: www.sat.gob.mx, denuncias@sat.gob.mx, desde México: (55) 8852 2222, desde el extranjero: + 55 8852 2222, SAT móvil o www.gob.mx/sfp\". Cadena Original Sello: 2025/10/16 13:44:16|QAS070503G37|CONSTANCIA DE SITUACIÓN ",
+				"score": 0.45,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7634001970291138,
+					"semanticScoreNorm": 0.82,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.45,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/QUINTANILLA ASOCIADOS CSF OCTUBRE 16 2025.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1aF2WIV0j_Tv-5KRoLw15jDhWHizLUKs4/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "2f03c4f3-0c3c-4dfe-a6f1-0b40bd5d6d65",
+				"documentId": "b88f8aaf-542c-4a77-a58f-d66f6a2d025d",
+				"driveFileId": "1kdz8lcqrz3wqebycvsv2tjeoitbvac-w",
+				"title": "CONSTANCIA SOLUCIONES.pdf",
+				"snippet": "entos de Protección de Datos Personales y con diversas disposiciones fiscales y legales sobre confidencialidad y protección de datos, a fin de ejercer las facultades conferidas a la autoridad fiscal. Si desea modificar o corregir sus datos personales, puede acudir a cualquier Mód",
+				"score": 0.44,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.761969804763794,
+					"semanticScoreNorm": 0.8,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.44,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CONSTANCIA SOLUCIONES.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1KDZ8lcQRZ3wQebyCvSV2tJeOitbVAC-W/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "f06f59d1-bc53-4206-8158-f0561c9694b1",
+				"documentId": "b88f8aaf-542c-4a77-a58f-d66f6a2d025d",
+				"driveFileId": "1kdz8lcqrz3wqebycvsv2tjeoitbvac-w",
+				"title": "CONSTANCIA SOLUCIONES.pdf",
+				"snippet": "CÉDULA DE IDENTIFICACIÓN FISCAL Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA SPM070208IM7 Registro Federal de Contribuyentes SOLUCIONES PLASTICAS Y DE MOLDEO Nombre, denominación o razón social idCIF: 14110557963 VALIDA TU INFORMACIÓ",
+				"score": 0.43,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.761871337890625,
+					"semanticScoreNorm": 0.79,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.92,
+					"finalScore": 0.43,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CONSTANCIA SOLUCIONES.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1KDZ8lcQRZ3wQebyCvSV2tJeOitbVAC-W/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "dcd257e5-935d-4451-a912-ce6483d31b85",
+				"documentId": "428011b6-bab5-4dc4-baca-88bae383bc26",
+				"driveFileId": "1l31zxwlf6tht2kvelarb50whnmqjljmr",
+				"title": "Constancia inyector.pdf",
+				"snippet": "de corrupción o delito presenta una queja o denuncia a través de: www.sat.gob.mx, denuncias@sat.gob.mx, desde México: (55) 8852 2222, desde el extranjero: + 55 8852 2222, SAT móvil o www.gob.mx/sfp\". Cadena Original Sello: Sello Digital: 2026/02/10 09:42:00|INY920116185|CONSTANCI",
+				"score": 0.42,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7606399059295654,
+					"semanticScoreNorm": 0.77,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.91,
+					"finalScore": 0.42,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Constancia inyector.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1l31ZxwLF6tht2kveLarB50WHNMQjlJMR/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "72ccbe3c-6a0f-401a-8dd5-462fcc0de4d8",
+				"documentId": "a104821d-6374-4b78-b550-f346bc317ec0",
+				"driveFileId": "1clncuxcnkobln0cqcmiee7aapm2ysmee",
+				"title": "RIEU RECURSOS DE CAPACITACION.pdf",
+				"snippet": "de corrupción o delito presenta una queja o denuncia a través de: www.sat.gob.mx, denuncias@sat.gob.mx, desde México: (55) 8852 2222, desde el extranjero: + 55 8852 2222, SAT móvil o www.gob.mx/sfp\". Cadena Original Sello: Sello Digital: 2025/07/09|RRC141216TW6|CONSTANCIA DE SITU",
+				"score": 0.41,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7583712339401245,
+					"semanticScoreNorm": 0.74,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.9,
+					"finalScore": 0.41,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/RIEU RECURSOS DE CAPACITACION.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1ClNcUxCnKoBln0CQcmieE7Aapm2ySMee/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "1607c549-62cb-49ba-8924-db3697ae3484",
+				"documentId": "1f8444e4-0e7f-4575-9a6a-b48d4cb16a95",
+				"driveFileId": "1eir_9ft7vhzjeb0s-nk8gnjbln4c4psg",
+				"title": "SERVICIOS MERIDIUS.pdf",
+				"snippet": "CÉDULA DE IDENTIFICACIÓN FISCAL Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA SME171108TT3 Registro Federal de Contribuyentes SERVICIOS MERIDIUS Nombre, denominación o razón social CONSTANCIA DE SITUACIÓN FISCAL Lugar y Fecha de Emisi",
+				"score": 0.37,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.753230631351471,
+					"semanticScoreNorm": 0.65,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.88,
+					"finalScore": 0.37,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/SERVICIOS MERIDIUS.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1EIR_9FT7vhZjeB0s-NK8GNJBlN4c4PsG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "aa2cd06b-8b80-42a0-87ff-f8373986dec1",
+				"documentId": "4207d179-1179-45ac-9c67-987a8b535d1b",
+				"driveFileId": "1fvh5fltwvxjl49nqflirymtshx6vhljg",
+				"title": "RECURSOS DE CAPACITACION YE.pdf",
+				"snippet": "ediato posterior al periodo que corresponda. 31/05/2013 Pago provisional mensual de ISR personas morales régimen general A más tardar el día 17 del mes inmediato posterior al periodo que corresponda. 01/04/2014 Entero de retenciones mensuales de ISR por sueldos y salarios A más t",
+				"score": 0.37,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7525944709777832,
+					"semanticScoreNorm": 0.64,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.87,
+					"finalScore": 0.37,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/RECURSOS DE CAPACITACION YE.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1FVh5flTwVxJL49NQFLiRYmTSHx6VhlJG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "787df2e3-80bf-430e-86fa-8774761c65bb",
+				"documentId": "4207d179-1179-45ac-9c67-987a8b535d1b",
+				"driveFileId": "1fvh5fltwvxjl49nqflirymtshx6vhljg",
+				"title": "RECURSOS DE CAPACITACION YE.pdf",
+				"snippet": "CÉDULA DE IDENTIFICACIÓN FISCAL Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA RCY130531DMA Registro Federal de Contribuyentes RECURSOS DE CAPACITACION YE Nombre, denominación o razón social idCIF: 14110119791 VALIDA TU INFORMACIÓN FIS",
+				"score": 0.36,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7503858804702759,
+					"semanticScoreNorm": 0.61,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.86,
+					"finalScore": 0.36,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/RECURSOS DE CAPACITACION YE.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1FVh5flTwVxJL49NQFLiRYmTSHx6VhlJG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "5ed3a6a6-fc01-46ad-b299-d0720862063a",
+				"documentId": "5604cad4-eb16-4108-95f8-6b8009476008",
+				"driveFileId": "1bmdg2mfdbpckzuceeduzy9z5-_t6t_ni",
+				"title": "CONSTANCIA 2025.pdf",
+				"snippet": "CÉDULA DE IDENTIFICACIÓN FISCAL Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA CER030618PQA Registro Federal de Contribuyentes CEREGAR Nombre, denominación o razón social idCIF: 14080476264 VALIDA TU INFORMACIÓN FISCAL CONSTANCIA DE SI",
+				"score": 0.34,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.74863201379776,
+					"semanticScoreNorm": 0.58,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.85,
+					"finalScore": 0.34,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CONSTANCIA 2025.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1bmdG2mfDbpckZUCeeDuzy9z5-_T6t_Ni/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "23a8c62e-3e52-412c-acc2-d0dffe2cf375",
+				"documentId": "8774fb1e-399a-4ac6-a704-260c2cb7d668",
+				"driveFileId": "1sb2ehsljn3zzlsboc7cixrbatm8ojw3o",
+				"title": "OUZO CONSTRUCCION.pdf",
+				"snippet": "CÉDULA DE IDENTIFICACIÓN FISCAL Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA OCO171108S39 Registro Federal de Contribuyentes OUZO CONSTRUCCION Nombre, denominación o razón social idCIF: 17120216982 VALIDA TU INFORMACIÓN FISCAL CONSTA",
+				"score": 0.31,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7444177269935608,
+					"semanticScoreNorm": 0.51,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.84,
+					"finalScore": 0.31,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/OUZO CONSTRUCCION.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1sB2ehSLJn3ZzLsBoC7CIXRBatm8ojw3o/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "1321fd9a-5472-433c-9b93-6f1f1803890e",
+				"documentId": "a104821d-6374-4b78-b550-f346bc317ec0",
+				"driveFileId": "1clncuxcnkobln0cqcmiee7aapm2ysmee",
+				"title": "RIEU RECURSOS DE CAPACITACION.pdf",
+				"snippet": "CÉDULA DE IDENTIFICACIÓN FISCAL Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA RRC141216TW6 Registro Federal de Contribuyentes RIEU RECURSOS DE CAPACITACION Nombre, denominación o razón social idCIF: 15010542497 VALIDA TU INFORMACIÓN F",
+				"score": 0.3,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.742870569229126,
+					"semanticScoreNorm": 0.48,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.82,
+					"finalScore": 0.3,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/RIEU RECURSOS DE CAPACITACION.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1ClNcUxCnKoBln0CQcmieE7Aapm2ySMee/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "77a3b3f5-7013-4fe5-97ea-dbe5c854f9e7",
+				"documentId": "428011b6-bab5-4dc4-baca-88bae383bc26",
+				"driveFileId": "1l31zxwlf6tht2kvelarb50whnmqjljmr",
+				"title": "Constancia inyector.pdf",
+				"snippet": "CÉDULA DE IDENTIFICACIÓN FISCAL Hacienda SAT Secretaría de Hacienda y Crédito Público SERVICIO DE ADMINISTRACIÓN TRIBUTARIA INY920116185 Registro Federal de Contribuyentes INYECTOR Nombre, denominación o razón social idCIF: 14110806845 VALIDA TU INFORMACIÓN FISCAL CONSTANCIA DE S",
+				"score": 0.3,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7425252199172974,
+					"semanticScoreNorm": 0.48,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.81,
+					"finalScore": 0.3,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Constancia inyector.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1l31ZxwLF6tht2kveLarB50WHNMQjlJMR/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "d5467427-0917-4de9-9b8c-7c6fca5f6ded",
+				"documentId": "c8a22c29-c106-4bde-a1f1-ed5ad1ce00b6",
+				"driveFileId": "1af2wiv0j_tv-5krolw15jdhwhizluks4",
+				"title": "QUINTANILLA ASOCIADOS CSF OCTUBRE 16 2025.pdf",
+				"snippet": "CÉDULA DE IDENTIFICACIÓN FISCAL Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA QAS070503G37 Registro Federal de Contribuyentes QUINTANILLA ASOCIADOS Nombre, denominación o razón social idCIF: 15030161148 VALIDA TU INFORMACIÓN FISCAL CO",
+				"score": 0.26,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7374897599220276,
+					"semanticScoreNorm": 0.39,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.8,
+					"finalScore": 0.26,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/QUINTANILLA ASOCIADOS CSF OCTUBRE 16 2025.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1aF2WIV0j_Tv-5KRoLw15jDhWHizLUKs4/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "e8960d50-29a4-4cb9-9674-cdd1b8833361",
+				"documentId": "1f8444e4-0e7f-4575-9a6a-b48d4cb16a95",
+				"driveFileId": "1eir_9ft7vhzjeb0s-nk8gnjbln4c4psg",
+				"title": "SERVICIOS MERIDIUS.pdf",
+				"snippet": "S Nombre del Municipio o Demarcación Territorial: QUERETARO Entre Calle: LIBRAMIENTO NORTE DE QUERETARO Actividades Económicas: Página [1] de [3] Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA Contacto Av. Hidalgo 77, col. Guerrero, C.",
+				"score": 0.17,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7232598662376404,
+					"semanticScoreNorm": 0.16,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.79,
+					"finalScore": 0.17,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/SERVICIOS MERIDIUS.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1EIR_9FT7vhZjeB0s-NK8GNJBlN4c4PsG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "883d18e8-d3b0-472b-a463-01dc4ba5fce1",
+				"documentId": "b4ffde08-af89-42c7-b9c4-b532c1ba61a6",
+				"driveFileId": "1kc2zfew0nxlb3rdbjni6wvys7ok2zckr",
+				"title": "ComprobanteA15611.pdf",
+				"snippet": "DE CV Tipo Agradecemos enviar copia de su pago a: administracion@mobiltel.com.mx Cantidad con letra: MIL DOSCIENTOS TREINTA Y CINCO MXN 40/100 https://facture.com.mx/ Subtotal: Traslados: IVA: 16.00% TOTAL: $1,065.00 $170.40 $1,235.40 Sello digital del CFDI: VtiQTkItDoH2c56b1I4YL",
+				"score": 0.17,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7231829166412354,
+					"semanticScoreNorm": 0.16,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.78,
+					"finalScore": 0.17,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/ComprobanteA15611.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "DE CV"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1kC2zfEw0Nxlb3RdbjNI6Wvys7OK2ZCKr/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "a8e8f95e-fb66-4959-b444-87cb4bf1c6d4",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "oda vez que se entenderán aceptados cuando una vez notificados al CLIENTE con anticipación, éste no manifieste su inconformidad por escrito en un término de 7 días naturales y continúe recibiéndolos. RFC: PIN980325958 DIRECCION FISCAL DE EL CLIENTE CALLE: Avenida Lomas del Valle ",
+				"score": 0.13,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7173279523849487,
+					"semanticScoreNorm": 0.06,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.77,
+					"finalScore": 0.13,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			},
+			{
+				"chunkId": "51e3ae4c-86f5-4c46-adf1-09fb51e32505",
+				"documentId": "a104821d-6374-4b78-b550-f346bc317ec0",
+				"driveFileId": "1clncuxcnkobln0cqcmiee7aapm2ysmee",
+				"title": "RIEU RECURSOS DE CAPACITACION.pdf",
+				"snippet": "Colonia: JARDINES DEL MORAL Nombre del Municipio o Demarcación Territorial: LEON Entre Calle: AGUA AZUL Actividades Económicas: Página [1] de [3] Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA Contacto Av. Hidalgo 77, col. Guerrero, C.",
+				"score": 0.1,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.713624119758606,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.76,
+					"finalScore": 0.1,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/RIEU RECURSOS DE CAPACITACION.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1ClNcUxCnKoBln0CQcmieE7Aapm2ySMee/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q06-constancia-soluciones-lexical"
+			}
+		],
+		"pagination": {
+			"limit": 20,
+			"offset": 0,
+			"returned": 20,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 9,
+			"semanticLatencyMs": 963,
+			"mergeLatencyMs": 5,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 976,
+			"auditLatencyMs": 8
+		}
+	},
+	"metrics": {
+		"expectedRank": 5,
+		"foundInTopK": true,
+		"precisionAtK": 0.1,
+		"recallAtK": 1,
+		"mrr": 0.2
+	}
+}

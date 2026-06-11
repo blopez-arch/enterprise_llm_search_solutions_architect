@@ -1,0 +1,41 @@
+flowchart LR
+    user["Usuario contable/fiscal"]
+    admin["Administrador / operador"]
+
+    subgraph indexa["Indexa Mini - Contenedores"]
+        fe["Frontend React/Vite\nUI de búsqueda, filtros, resultados y links Drive"]
+        api["Search API Cloud Run\nAuth, query normalization, retrieval, filtros, scoring, contratos"]
+        pipeline["Pipeline Jobs Cloud Run\nDiscovery, inventory, extraction, chunking, embeddings, indexing"]
+        pg[("PostgreSQL\nMetadata operacional, permisos, estados, chunks, auditoría, analytics")]
+        cache[("Redis opcional\nAceleración de semantic query cache; no source of truth")]
+        contracts["@indexa/contracts\nSchemas compartidos frontend/API"]
+    end
+
+    drive["Google Drive API\nArchivos originales y metadata source"]
+    docai["Document AI\nOCR/layout/tablas"]
+    vertex_embed["Vertex AI Embeddings\nEmbeddings de chunks y queries"]
+    vertex_search["Vertex AI Vector Search\nVector index + metadata indexable"]
+    auth["Google Identity / OAuth\nAutenticación de usuarios"]
+    secret["Secret Manager / IAM\nCredenciales runtime, sin persistir en BD"]
+    ops["Cloud Logging / Monitoring\nLogs, métricas, alertas"]
+
+    user --> fe
+    admin --> fe
+    fe -->|JSON sobre HTTPS| api
+    fe -.->|Valida payloads| contracts
+    api -.->|Valida contratos| contracts
+    api -->|sesiones Google, permisos, filtros, resultados| pg
+    api -->|cache lookup/write opcional| cache
+    api -->|query embedding| vertex_embed
+    api -->|ANN search| vertex_search
+    api -->|identity validation| auth
+    api -->|logs, metrics, audit signals| ops
+    api -->|runtime secrets| secret
+
+    pipeline -->|inventory/state/chunks/metadata/audit| pg
+    pipeline -->|lista y lee documentos| drive
+    pipeline -->|OCR/layout condicional| docai
+    pipeline -->|batch embeddings| vertex_embed
+    pipeline -->|bulk upsert/remove vectors| vertex_search
+    pipeline -->|logs, metrics, dead-letter evidence| ops
+    pipeline -->|runtime secrets| secret

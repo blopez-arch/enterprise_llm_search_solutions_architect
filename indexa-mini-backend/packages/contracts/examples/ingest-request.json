@@ -1,0 +1,14 @@
+{
+	"correlationId": "corr_ingest_req_001_user_xyz",
+	"tenantId": "tenant_virttum_main",
+	"source": {
+		"type": "google_drive_folder",
+		"sourceId": "1ABCdefGHIjklMNOpqrSTUvwxYZ",
+		"label": "Clientes/Acme Corp/Fiscal 2025",
+		"drivePath": "/Clientes/Acme Corp/Fiscal 2025"
+	},
+	"mode": "incremental",
+	"triggeredBy": "user_blopez",
+	"requestedAt": "2025-11-15T08:00:00.000Z",
+	"maxDocuments": 200
+}

@@ -1,0 +1,23 @@
+{
+	"jobRunId": "job_01FAILED0000000000",
+	"correlationId": "corr_01EXTRACT000000000",
+	"tenantId": "tenant_virttum_main",
+	"jobType": "extraction",
+	"status": "FAILED",
+	"queuedAt": "2025-11-15T09:00:00.000Z",
+	"startedAt": "2025-11-15T09:00:03.000Z",
+	"completedAt": "2025-11-15T09:02:45.000Z",
+	"counters": {
+		"total": 25,
+		"processed": 18,
+		"failed": 7,
+		"skipped": 0,
+		"retried": 5
+	},
+	"actor": "indexa-extraction-worker-def456",
+	"integration": "document_ai",
+	"safeErrorMessage": "Document AI quota exceeded. 7 documents could not be processed in this batch.",
+	"rawErrorRef": "log/extraction/2025-11-15/batch-def456-error.json",
+	"attemptNumber": 3,
+	"maxAttempts": 3
+}

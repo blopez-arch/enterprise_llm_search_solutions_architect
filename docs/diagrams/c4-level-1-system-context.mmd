@@ -1,0 +1,25 @@
+flowchart LR
+    user["Persona: Usuario contable/fiscal\nBusca documentos por cliente, ejercicio, tipo y pregunta semántica"]
+    admin["Persona: Administrador / Tech PMO\nConfigura reglas, revisa fallas y audita operación"]
+
+    subgraph indexa["Sistema: Indexa Mini"]
+        app["Buscador semántico documental\nIngesta documentos, genera índice semántico y responde búsquedas trazables"]
+    end
+
+    drive["Sistema externo: Google Drive Shared Drive\nFuente de archivos originales"]
+    google_auth["Sistema externo: Google Identity / OAuth / IAM\nAutenticación, identidad y permisos externos"]
+    vertex_embed["Sistema externo: Vertex AI Embeddings\nGenera embeddings de chunks y queries"]
+    vertex_search["Sistema externo: Vertex AI Vector Search\nÍndice vectorial distribuido"]
+    docai["Sistema externo: Document AI\nOCR, layout y extracción avanzada"]
+    cloud_ops["Sistema externo: Cloud Logging / Monitoring\nLogs, métricas, alertas y trazabilidad"]
+    secret_manager["Sistema externo: Secret Manager / IAM\nSecretos y credenciales fuera de PostgreSQL"]
+
+    user -->|Busca y abre documentos| app
+    admin -->|Configura, monitorea, reprocessa| app
+    app -->|Lee archivos y metadata| drive
+    app -->|Valida identidad/sesión| google_auth
+    app -->|Solicita embeddings| vertex_embed
+    app -->|Indexa y consulta vectores| vertex_search
+    app -->|Procesa OCR/layout cuando aplica| docai
+    app -->|Emite logs, métricas y auditoría técnica| cloud_ops
+    app -->|Obtiene secretos sólo en runtime| secret_manager

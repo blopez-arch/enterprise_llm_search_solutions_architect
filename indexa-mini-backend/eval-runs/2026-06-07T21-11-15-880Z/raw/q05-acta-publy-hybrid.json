@@ -1,0 +1,557 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T21-11-15-880Z",
+		"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid",
+		"queryId": "q05-acta-publy",
+		"mode": "hybrid",
+		"startedAt": "2026-06-07T21:11:32.928Z",
+		"latencyMs": 1000,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["Acta Consititivia Publy Internacional.pdf"],
+	"request": {
+		"query": "acta constitutiva Publy Internacional",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"mode": "hybrid",
+		"limit": 20,
+		"offset": 0
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid",
+		"query": "acta constitutiva Publy Internacional",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "1c408ed3-bf6a-4b44-be89-9c7082298e4e",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "as partes formarán parte integrante del mismo. Que su domicilio para todos los efectos legales del presente contrato es el ubicado en Avenida Lomas del Valle, Ext. 430, #Ext Int. Piso 2-L5 WS11, Col. Lomas del Valle, San Pedro Garza García, Nuevo León CP 66256 y su Registro Feder",
+				"score": 0.53,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.687360405921936,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.53,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "a1607580-d6ae-40cc-9c52-0c627c7665f6",
+				"documentId": "8774fb1e-399a-4ac6-a704-260c2cb7d668",
+				"driveFileId": "1sb2ehsljn3zzlsboc7cixrbatm8ojw3o",
+				"title": "OUZO CONSTRUCCION.pdf",
+				"snippet": "S Nombre del Municipio o Demarcación Territorial: QUERETARO Entre Calle: LIBRAMIENTO NORTE DE QUERETARO Actividades Económicas: Página [1] de [3] Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA Contacto Av. Hidalgo 77, col. Guerrero, C.",
+				"score": 0.4,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.676329493522644,
+					"semanticScoreNorm": 0.7,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.4,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/OUZO CONSTRUCCION.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1sB2ehSLJn3ZzLsBoC7CIXRBatm8ojw3o/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "e8960d50-29a4-4cb9-9674-cdd1b8833361",
+				"documentId": "1f8444e4-0e7f-4575-9a6a-b48d4cb16a95",
+				"driveFileId": "1eir_9ft7vhzjeb0s-nk8gnjbln4c4psg",
+				"title": "SERVICIOS MERIDIUS.pdf",
+				"snippet": "S Nombre del Municipio o Demarcación Territorial: QUERETARO Entre Calle: LIBRAMIENTO NORTE DE QUERETARO Actividades Económicas: Página [1] de [3] Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA Contacto Av. Hidalgo 77, col. Guerrero, C.",
+				"score": 0.39,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6753143072128296,
+					"semanticScoreNorm": 0.68,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.39,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/SERVICIOS MERIDIUS.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1EIR_9FT7vhZjeB0s-NK8GNJBlN4c4PsG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "77a3b3f5-7013-4fe5-97ea-dbe5c854f9e7",
+				"documentId": "428011b6-bab5-4dc4-baca-88bae383bc26",
+				"driveFileId": "1l31zxwlf6tht2kvelarb50whnmqjljmr",
+				"title": "Constancia inyector.pdf",
+				"snippet": "CÉDULA DE IDENTIFICACIÓN FISCAL Hacienda SAT Secretaría de Hacienda y Crédito Público SERVICIO DE ADMINISTRACIÓN TRIBUTARIA INY920116185 Registro Federal de Contribuyentes INYECTOR Nombre, denominación o razón social idCIF: 14110806845 VALIDA TU INFORMACIÓN FISCAL CONSTANCIA DE S",
+				"score": 0.31,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6678375005722046,
+					"semanticScoreNorm": 0.48,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.31,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Constancia inyector.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1l31ZxwLF6tht2kveLarB50WHNMQjlJMR/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "57d86b5b-e80b-4b29-ab5e-2e8be08c1c41",
+				"documentId": "428011b6-bab5-4dc4-baca-88bae383bc26",
+				"driveFileId": "1l31zxwlf6tht2kvelarb50whnmqjljmr",
+				"title": "Constancia inyector.pdf",
+				"snippet": "udad de México. Atención telefónica desde cualquier parte del país: MarcaSAT 55 627 22 728 y para el exterior del país (+52) 55 627 22 728 Orden Actividad Económica Porcentaje Fecha Inicio Fecha Fin Fabricación de otros productos de plástico 16/01/1992 Regímenes: Régimen Régimen ",
+				"score": 0.31,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.667662501335144,
+					"semanticScoreNorm": 0.47,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.31,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Constancia inyector.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1l31ZxwLF6tht2kveLarB50WHNMQjlJMR/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "79b5be85-ee95-460d-901f-0c8259bb983e",
+				"documentId": "5604cad4-eb16-4108-95f8-6b8009476008",
+				"driveFileId": "1bmdg2mfdbpckzuceeduzy9z5-_t6t_ni",
+				"title": "CONSTANCIA 2025.pdf",
+				"snippet": "alquier parte del país: MarcaSAT 55 627 22 728 y para el exterior del país (+52) 55 627 22 728 Orden Actividad Económica Porcentaje Fecha Inicio Fecha Fin Alquiler de Oficinas y locales comerciales 01/01/2022 Regímenes: Régimen Régimen Simplificado de Confianza Obligaciones: Desc",
+				"score": 0.29,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6657786965370178,
+					"semanticScoreNorm": 0.42,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.92,
+					"finalScore": 0.29,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CONSTANCIA 2025.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1bmdG2mfDbpckZUCeeDuzy9z5-_T6t_Ni/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "51e3ae4c-86f5-4c46-adf1-09fb51e32505",
+				"documentId": "a104821d-6374-4b78-b550-f346bc317ec0",
+				"driveFileId": "1clncuxcnkobln0cqcmiee7aapm2ysmee",
+				"title": "RIEU RECURSOS DE CAPACITACION.pdf",
+				"snippet": "Colonia: JARDINES DEL MORAL Nombre del Municipio o Demarcación Territorial: LEON Entre Calle: AGUA AZUL Actividades Económicas: Página [1] de [3] Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA Contacto Av. Hidalgo 77, col. Guerrero, C.",
+				"score": 0.28,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.665575385093689,
+					"semanticScoreNorm": 0.42,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.91,
+					"finalScore": 0.28,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/RIEU RECURSOS DE CAPACITACION.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1ClNcUxCnKoBln0CQcmieE7Aapm2ySMee/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "0c663f83-2933-49af-a3ba-cc62a4eea868",
+				"documentId": "4207d179-1179-45ac-9c67-987a8b535d1b",
+				"driveFileId": "1fvh5fltwvxjl49nqflirymtshx6vhljg",
+				"title": "RECURSOS DE CAPACITACION YE.pdf",
+				"snippet": "ARDINES DEL MORAL Nombre del Municipio o Demarcación Territorial: LEON Entre Calle: BOULEVARD CAMPESTRE Actividades Económicas: Página [1] de [2] Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA Contacto Av. Hidalgo 77, col. Guerrero, C.",
+				"score": 0.28,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6655741333961487,
+					"semanticScoreNorm": 0.42,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.9,
+					"finalScore": 0.28,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/RECURSOS DE CAPACITACION YE.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "ARDINES DEL MORAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1FVh5flTwVxJL49NQFLiRYmTSHx6VhlJG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "1207960e-a4fe-45e1-b162-a37445c19ef5",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "n la ciudad de México el día 10 de Abril de 2026. MBT MÓVIL RICARDO ROMERO JIMÉNEZ Representante Legal DO SOCIAL JUAN CARLOS RUIZ MARTINEZ Representante Legal mobiltel DETALLE DE SERVICIOS TRONCALES NOMBRE DE LOS\"SITIOS\" *Troncal Sip Empresarial con 5 canales de llamadas entrante",
+				"score": 0.27,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6640909910202026,
+					"semanticScoreNorm": 0.38,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.88,
+					"finalScore": 0.27,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "5ed3a6a6-fc01-46ad-b299-d0720862063a",
+				"documentId": "5604cad4-eb16-4108-95f8-6b8009476008",
+				"driveFileId": "1bmdg2mfdbpckzuceeduzy9z5-_t6t_ni",
+				"title": "CONSTANCIA 2025.pdf",
+				"snippet": "CÉDULA DE IDENTIFICACIÓN FISCAL Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA CER030618PQA Registro Federal de Contribuyentes CEREGAR Nombre, denominación o razón social idCIF: 14080476264 VALIDA TU INFORMACIÓN FISCAL CONSTANCIA DE SI",
+				"score": 0.25,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6627901196479797,
+					"semanticScoreNorm": 0.34,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.87,
+					"finalScore": 0.25,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CONSTANCIA 2025.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1bmdG2mfDbpckZUCeeDuzy9z5-_T6t_Ni/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "60719507-e05e-4ab4-917f-2cdba04e92a6",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "lo firman por duplicado en la ciudad de México el día 10 de Abril de 2026. MBT MÓVIL DO SOCIAL RICARDO ROMERO JIMÉNEZ Representante Legal JUAN CARLOS RUIZ MARTINEZ Representante Legal mobilte ANEXO A FACTURACIÓN El presente Anexo forma parte integrante del Contrato Marco de Prest",
+				"score": 0.22,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6601822972297668,
+					"semanticScoreNorm": 0.27,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.86,
+					"finalScore": 0.22,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "44648435-a09e-4c6e-8913-4c88f2b712ee",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "escrito, mediante correo certificado o mensajería privada con acuse de recibo, facsímile o bajo cualquier otro signo inequívoco cuya recepción conste o sea confirmada por escrito por el destinatario. En caso de cambio de domicilio y/o modificación a la denominación social de las ",
+				"score": 0.18,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6563142538070679,
+					"semanticScoreNorm": 0.17,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.85,
+					"finalScore": 0.18,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "172a4a9f-d5b7-4324-ace6-5a8d7969dd9e",
+				"documentId": "ffa525a6-49dc-466e-8114-6ca1052629ff",
+				"driveFileId": "13wdzb3y9e_n7lbq3kb0u2g48q9syexpq",
+				"title": "SCC1806264W7_v8_ADN Hub Qro - Conexos â__â__ï¸_.docx",
+				"snippet": "✅✝️ Empresa Validada por Padre al 100% (excepto branding) Generales de la Empresa Información básica de la empresa Nombre Comercial: SERVICIOS DE COMERCIALIZACION Y CONEXOS DEL PACIFICO Slogan: Structure That Powers Progress RFC: SCC1806264W7 Razón Social: SERVICIOS DE COMERCIALI",
+				"score": 0.17,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6556279063224792,
+					"semanticScoreNorm": 0.15,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.84,
+					"finalScore": 0.17,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/SCC1806264W7_v8_ADN Hub Qro - Conexos â__â__ï¸_.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/13wDzb3y9e_N7lbQ3Kb0U2G48Q9SYExPQ/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "787df2e3-80bf-430e-86fa-8774761c65bb",
+				"documentId": "4207d179-1179-45ac-9c67-987a8b535d1b",
+				"driveFileId": "1fvh5fltwvxjl49nqflirymtshx6vhljg",
+				"title": "RECURSOS DE CAPACITACION YE.pdf",
+				"snippet": "CÉDULA DE IDENTIFICACIÓN FISCAL Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA RCY130531DMA Registro Federal de Contribuyentes RECURSOS DE CAPACITACION YE Nombre, denominación o razón social idCIF: 14110119791 VALIDA TU INFORMACIÓN FIS",
+				"score": 0.17,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6554975509643555,
+					"semanticScoreNorm": 0.15,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.82,
+					"finalScore": 0.17,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/RECURSOS DE CAPACITACION YE.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1FVh5flTwVxJL49NQFLiRYmTSHx6VhlJG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "06d4cfc0-d9d2-4997-a247-7e0da7d6e2e5",
+				"documentId": "b88f8aaf-542c-4a77-a58f-d66f6a2d025d",
+				"driveFileId": "1kdz8lcqrz3wqebycvsv2tjeoitbvac-w",
+				"title": "CONSTANCIA SOLUCIONES.pdf",
+				"snippet": "Nombre del Municipio o Demarcación Territorial: SANTA CATARINA Entre Calle: CALLE EULALIO GUERRA GARZA Actividades Económicas: Página [1] de [3] Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA Contacto Av. Hidalgo 77, col. Guerrero, C.P",
+				"score": 0.16,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6550498008728027,
+					"semanticScoreNorm": 0.13,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.81,
+					"finalScore": 0.16,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CONSTANCIA SOLUCIONES.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1KDZ8lcQRZ3wQebyCvSV2tJeOitbVAC-W/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "f06f59d1-bc53-4206-8158-f0561c9694b1",
+				"documentId": "b88f8aaf-542c-4a77-a58f-d66f6a2d025d",
+				"driveFileId": "1kdz8lcqrz3wqebycvsv2tjeoitbvac-w",
+				"title": "CONSTANCIA SOLUCIONES.pdf",
+				"snippet": "CÉDULA DE IDENTIFICACIÓN FISCAL Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA SPM070208IM7 Registro Federal de Contribuyentes SOLUCIONES PLASTICAS Y DE MOLDEO Nombre, denominación o razón social idCIF: 14110557963 VALIDA TU INFORMACIÓ",
+				"score": 0.15,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6544281244277954,
+					"semanticScoreNorm": 0.12,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.8,
+					"finalScore": 0.15,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CONSTANCIA SOLUCIONES.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1KDZ8lcQRZ3wQebyCvSV2tJeOitbVAC-W/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "92f93bec-400a-4a0d-9ab7-52a115e95cc7",
+				"documentId": "c8a22c29-c106-4bde-a1f1-ed5ad1ce00b6",
+				"driveFileId": "1af2wiv0j_tv-5krolw15jdhwhizluks4",
+				"title": "QUINTANILLA ASOCIADOS CSF OCTUBRE 16 2025.pdf",
+				"snippet": "udad de México. Atención telefónica desde cualquier parte del país: MarcaSAT 55 627 22 728 y para el exterior del país (+52) 55 627 22 728 Orden Actividad Económica Porcentaje Fecha Inicio Fecha Fin Bufetes jurídicos 03/05/2007 Regímenes: Régimen Régimen General de Ley Personas M",
+				"score": 0.14,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.653057336807251,
+					"semanticScoreNorm": 0.08,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.79,
+					"finalScore": 0.14,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/QUINTANILLA ASOCIADOS CSF OCTUBRE 16 2025.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1aF2WIV0j_Tv-5KRoLw15jDhWHizLUKs4/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "9ed39df4-c119-4c03-ad10-13eb7629bb08",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "mobilte CONTRATO MARCO DE PRESTACIÓN DE SERVICIOS DE TELECOMUNICACIONES CELEBRADO ENTRE MBT MÓVIL, S. DE R.L. DE C.V. (“MBT MÓVIL”), REPRESENTADA EN ESTE ACTO POR RICARDO ROMERO JIMÉNEZ, Y DO SOCIAL S.A DE C.V REPRESENTADA EN ESTE ACTO POR JUAN CARLOS RUIZ MARTINEZ (\"CLIENTE\") CO",
+				"score": 0.12,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6511654853820801,
+					"semanticScoreNorm": 0.03,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.78,
+					"finalScore": 0.12,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "dcd257e5-935d-4451-a912-ce6483d31b85",
+				"documentId": "428011b6-bab5-4dc4-baca-88bae383bc26",
+				"driveFileId": "1l31zxwlf6tht2kvelarb50whnmqjljmr",
+				"title": "Constancia inyector.pdf",
+				"snippet": "de corrupción o delito presenta una queja o denuncia a través de: www.sat.gob.mx, denuncias@sat.gob.mx, desde México: (55) 8852 2222, desde el extranjero: + 55 8852 2222, SAT móvil o www.gob.mx/sfp\". Cadena Original Sello: Sello Digital: 2026/02/10 09:42:00|INY920116185|CONSTANCI",
+				"score": 0.11,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6511059999465942,
+					"semanticScoreNorm": 0.03,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.77,
+					"finalScore": 0.11,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Constancia inyector.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1l31ZxwLF6tht2kveLarB50WHNMQjlJMR/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			},
+			{
+				"chunkId": "1321fd9a-5472-433c-9b93-6f1f1803890e",
+				"documentId": "a104821d-6374-4b78-b550-f346bc317ec0",
+				"driveFileId": "1clncuxcnkobln0cqcmiee7aapm2ysmee",
+				"title": "RIEU RECURSOS DE CAPACITACION.pdf",
+				"snippet": "CÉDULA DE IDENTIFICACIÓN FISCAL Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA RRC141216TW6 Registro Federal de Contribuyentes RIEU RECURSOS DE CAPACITACION Nombre, denominación o razón social idCIF: 15010542497 VALIDA TU INFORMACIÓN F",
+				"score": 0.11,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6508335471153259,
+					"semanticScoreNorm": 0.02,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.76,
+					"finalScore": 0.11,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/RIEU RECURSOS DE CAPACITACION.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1ClNcUxCnKoBln0CQcmieE7Aapm2ySMee/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q05-acta-publy-hybrid"
+			}
+		],
+		"pagination": {
+			"limit": 20,
+			"offset": 0,
+			"returned": 20,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 9,
+			"semanticLatencyMs": 979,
+			"mergeLatencyMs": 4,
+			"authorizationLatencyMs": 1,
+			"totalLatencyMs": 993,
+			"auditLatencyMs": 9
+		}
+	},
+	"metrics": {
+		"expectedRank": null,
+		"foundInTopK": false,
+		"precisionAtK": 0,
+		"recallAtK": 0,
+		"mrr": 0
+	}
+}

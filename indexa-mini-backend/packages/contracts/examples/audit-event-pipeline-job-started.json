@@ -1,0 +1,33 @@
+{
+	"eventName": "pipeline.job.started",
+	"traceId": "trace_pipeline_disc_001",
+	"correlationId": "corr_ingest_req_001_user_xyz",
+	"tenantId": "tenant_virttum_main",
+	"timestamp": "2025-11-15T08:00:05.000Z",
+	"actor": {
+		"type": "job",
+		"id": "indexa-ingestion-worker-abc123",
+		"displayName": "Discovery Worker",
+		"role": "pipeline_executor"
+	},
+	"jobRunId": "job_01SUCCESS000000000",
+	"jobType": "discovery",
+	"jobStatus": "RUNNING",
+	"integration": "google_drive",
+	"counters": {
+		"total": 150,
+		"processed": 0,
+		"failed": 0,
+		"skipped": 0,
+		"retried": 0
+	},
+	"durationMs": null,
+	"attemptNumber": 1,
+	"maxAttempts": 3,
+	"metadata": {
+		"sourceFolderLabel": "Clientes/Acme Corp/Fiscal 2025",
+		"ingestMode": "incremental",
+		"maxDocuments": 200
+	},
+	"serviceVersion": "0.1.0"
+}

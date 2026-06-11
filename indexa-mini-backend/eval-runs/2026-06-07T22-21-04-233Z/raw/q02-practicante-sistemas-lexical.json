@@ -1,0 +1,193 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-21-04-233Z",
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q02-practicante-sistemas-lexical",
+		"queryId": "q02-practicante-sistemas",
+		"mode": "lexical",
+		"startedAt": "2026-06-07T22:21:08.273Z",
+		"latencyMs": 62,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": [
+		"Miriam_Guadalupe_Jeronimo_Avalos_Practicante Sistemas.pdf",
+		"Luis_Millán_Practicante_TI.pdf"
+	],
+	"request": {
+		"query": "practicante de sistemas",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "lexical"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q02-practicante-sistemas-lexical",
+		"query": "practicante de sistemas",
+		"mode": "lexical",
+		"results": [
+			{
+				"chunkId": "3bd38d14-6234-44dd-b53e-67f0eec5c178",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "Competencia\nResultado\nMentor\nproductivo\nesperado\nEvidencia mínima\nprincipal\nMentor\nsecundario\nEl <b>practicante</b>\nNivel\nesperado\nal cierre\n\nCustomer\nExperience\n\nArquitectura\ncomprende la\nexperiencia del\nusuario ... propone\nmejoras que\nfaciliten\nadopción,\nclaridad y uso\ndel <b>sistema</b>.\nEl <b>practicante</b>\ncomprende\ndecisiones\nbásicas de\narquitectura y\npuede explicar\ncómo se\nconectan\ncomponentes",
+				"score": 0.38,
+				"scoreBreakdown": {
+					"lexicalScore": 0.05400000140070915,
+					"lexicalScoreNorm": 1,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.38,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "Matriz de Competencias Productivas v1.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q02-practicante-sistemas-lexical"
+			},
+			{
+				"chunkId": "5ccb432e-40c6-4346-967c-213e9032b2d6",
+				"documentId": "17f3da57-865f-49c8-92bd-e374445f6a77",
+				"driveFileId": "1j_jNg-LceQBSHvz-eF1X9eY9_DY_c7E1",
+				"title": "Miriam_Guadalupe_Jeronimo_Avalos_Practicante Sistemas.pdf",
+				"snippet": "fundamentos de redes y Cisco. Busco realizar\n<b>prácticas</b> profesionales como <b>practicante</b> de <b>sistemas</b> para\nadquirir experiencia en un entorno profesional y continuar\ndesarrollando",
+				"score": 0.35,
+				"scoreBreakdown": {
+					"lexicalScore": 0.05000000074505806,
+					"lexicalScoreNorm": 0.91,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.35,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "Miriam_Guadalupe_Jeronimo_Avalos_Practicante Sistemas.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Miriam_Guadalupe_Jeronimo_Avalos_Practicante Sistemas.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "PERFIL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1j_jNg-LceQBSHvz-eF1X9eY9_DY_c7E1/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q02-practicante-sistemas-lexical"
+			},
+			{
+				"chunkId": "04299e8d-f67e-4c13-a492-aedff99cd88f",
+				"documentId": "db4fbadf-8724-4c12-9ea7-17020761c422",
+				"driveFileId": "1tZ_bY9c6sKOsFScIRGRrG6IA58sfhjcz",
+				"title": "CV_Dania_Montserrat (2).pdf",
+				"snippet": "responsivo y estándares de accesibilidad web.\n2020 - Actualidad\n\nEXPERIENCIA PROFESIONAL\n<b>Practicante</b> de\n<b>Sistemas</b>\n| DIFRENOSA | Freightliner | Apodaca, N.L. Dic 2024 - May 2025\nBrindé soporte técnico",
+				"score": 0.35,
+				"scoreBreakdown": {
+					"lexicalScore": 0.05000000074505806,
+					"lexicalScoreNorm": 0.91,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.35,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "CV_Dania_Montserrat (2).pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/CV_Dania_Montserrat (2).pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1tZ_bY9c6sKOsFScIRGRrG6IA58sfhjcz/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q02-practicante-sistemas-lexical"
+			},
+			{
+				"chunkId": "a51cf80d-9167-4ca3-ad0d-23ea7df3d179",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "ilidad del <b>sistema</b>.\nCriterio de salida\nEl <b>practicante</b> puede participar en un sprint real, cerrar tareas de bajo riesgo, entregar evidencia,\nexplicar impacto",
+				"score": 0.18,
+				"scoreBreakdown": {
+					"lexicalScore": 0.019999999552965164,
+					"lexicalScoreNorm": 0.23,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.18,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "Modelo operativo Granja de Pollitos v1.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q02-practicante-sistemas-lexical"
+			},
+			{
+				"chunkId": "da697765-1438-4fde-b46e-3710a091da40",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "Reducción de errores manuales.\nPruebas básicas\nMayor estabilidad del <b>sistema</b>.\nCriterio de salida\nEl <b>practicante</b> puede participar en un sprint real, cerrar tareas",
+				"score": 0.18,
+				"scoreBreakdown": {
+					"lexicalScore": 0.019999999552965164,
+					"lexicalScoreNorm": 0.23,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.18,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "Modelo operativo Granja de Pollitos v1.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q02-practicante-sistemas-lexical"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 5,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 29,
+			"mergeLatencyMs": 5,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 40,
+			"auditLatencyMs": 6
+		}
+	},
+	"metrics": {
+		"expectedRank": 2,
+		"foundInTopK": true,
+		"precisionAtK": 0.2,
+		"recallAtK": 0.5,
+		"mrr": 0.5
+	}
+}

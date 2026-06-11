@@ -1,0 +1,9 @@
+{
+	"correlationId": "string",
+	"errorCode": "string",
+	"message": "string",
+	"severity": "string",
+	"timestamp": "string",
+	"traceId": "string",
+	"validationErrors": "array<[object Object]>"
+}

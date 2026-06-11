@@ -1,0 +1,8 @@
+{
+	"dependencies": "array<[object Object]>",
+	"ready": "boolean",
+	"status": "string",
+	"timestamp": "string",
+	"totalCheckDurationMs": "number",
+	"version": "string"
+}

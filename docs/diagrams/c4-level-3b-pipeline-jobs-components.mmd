@@ -1,0 +1,45 @@
+flowchart LR
+    scheduler["Cloud Scheduler / manual trigger"]
+
+    subgraph jobs["Container: Pipeline Jobs Cloud Run - Componentes"]
+        discovery["DriveDiscoveryWorker\nDetecta nuevos/modificados/eliminados"]
+        inventory["DocumentInventoryService\nUpsert source_files, documents, versions, permissions"]
+        classifier["SupportClassifier\nAplica reglas MIME/tamaño/estrategia OCR"]
+        extraction["ExtractionCoordinator\nSelecciona parser local o Document AI"]
+        ocr["OCRLayoutAdapter\nDocument AI OCR/layout/tablas"]
+        normalizer["TextNormalizationService\nUTF-8, ruido, estructura, hashes"]
+        chunker["SemanticChunker\nChunks semánticos y vínculos multimodales"]
+        cache_validator["EmbeddingCacheValidator\nHash + modelo + reglas + stale/invalidation"]
+        embed_batcher["EmbeddingBatcher\nBatching, quotas, cost tokens"]
+        indexer["VectorIndexPublisher\nBulk upsert/remove en Vector Search"]
+        invalidation["InvalidationService\nSTALE, removed, reprocess desde etapa correcta"]
+        retry_dlq["RetryDeadLetterManager\nBackoff, aislamiento por batch, dead-letter"]
+        audit_metrics["AuditMetricEmitter\nAudit events, costs, metrics, correlation_id"]
+        repos["Repositories Prisma\nPipeline state, chunks, embeddings metadata, errors"]
+    end
+
+    drive["Google Drive API"]
+    docai["Document AI"]
+    vertex_embed["Vertex AI Embeddings"]
+    vertex_search["Vertex AI Vector Search"]
+    pg[("PostgreSQL")]
+    ops["Cloud Logging / Monitoring"]
+
+    scheduler --> discovery --> drive
+    discovery --> inventory --> repos --> pg
+    inventory --> classifier --> extraction
+    extraction -->|text extract| normalizer
+    extraction -->|needs OCR/layout| ocr --> docai --> normalizer
+    normalizer --> chunker --> cache_validator
+    cache_validator -->|cache hit| indexer
+    cache_validator -->|cache miss| embed_batcher --> vertex_embed --> indexer
+    indexer --> vertex_search
+    indexer --> repos
+    discovery --> invalidation --> repos
+    classifier --> retry_dlq
+    extraction --> retry_dlq
+    embed_batcher --> retry_dlq
+    indexer --> retry_dlq
+    retry_dlq --> repos
+    audit_metrics --> repos
+    audit_metrics --> ops

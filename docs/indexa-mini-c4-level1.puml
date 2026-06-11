@@ -1,0 +1,25 @@
+@startuml Indexa_Mini_C4_Level_1
+!include <C4/C4_Context>
+LAYOUT_WITH_LEGEND()
+
+Person(user, "Usuario contable/fiscal", "Busca documentos por cliente, ejercicio, tipo y pregunta semántica")
+Person(admin, "Administrador / Tech PMO", "Configura reglas, revisa fallas y audita operación")
+System(indexa, "Indexa Mini", "Buscador semántico documental contable-fiscal")
+System_Ext(drive, "Google Drive Shared Drive", "Fuente de archivos originales")
+System_Ext(auth, "Google Identity / OAuth / IAM", "Identidad y autenticación")
+System_Ext(vertexEmb, "Vertex AI Embeddings", "Embeddings de chunks y queries")
+System_Ext(vertexSearch, "Vertex AI Vector Search", "Índice vectorial distribuido")
+System_Ext(docai, "Document AI", "OCR/layout/tablas")
+System_Ext(ops, "Cloud Logging / Monitoring", "Logs, métricas y alertas")
+System_Ext(secret, "Secret Manager / IAM", "Secretos sólo runtime")
+
+Rel(user, indexa, "Busca y abre documentos")
+Rel(admin, indexa, "Opera y audita")
+Rel(indexa, drive, "Lee archivos y metadata")
+Rel(indexa, auth, "Valida identidad")
+Rel(indexa, vertexEmb, "Genera embeddings")
+Rel(indexa, vertexSearch, "Indexa y consulta vectores")
+Rel(indexa, docai, "OCR/layout condicional")
+Rel(indexa, ops, "Emite logs/métricas")
+Rel(indexa, secret, "Obtiene secretos en runtime")
+@enduml

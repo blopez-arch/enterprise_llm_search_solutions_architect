@@ -1,0 +1,180 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-00-53-377Z",
+		"traceId": "eval-2026-06-07T22-00-53-377Z-q03-uriel-hybrid",
+		"queryId": "q03-uriel",
+		"mode": "hybrid",
+		"startedAt": "2026-06-07T22:01:01.462Z",
+		"latencyMs": 814,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["Cv_Uriel_ITS 1.pdf"],
+	"request": {
+		"query": "curriculum de Uriel",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "hybrid"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-00-53-377Z-q03-uriel-hybrid",
+		"query": "curriculum de Uriel",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "ccd749d5-d405-49a9-98b1-f1f9d1a094f0",
+				"documentId": "323005ee-fe17-4e70-8a65-e6432f8282d5",
+				"driveFileId": "1e8ju4eg4nqtzdg3vuszoc_d5glmvxzu3",
+				"title": "Cv_Uriel_ITS 1.pdf",
+				"snippet": "Uriel Ramiro De La Fuente Del Ángel Estudiante en Ingeniería en Tecnología de Software uriu58320@gmail.com • +528112481029 • N.L. México. www.linkedin.com/in/uriel-de-la-fuente https://github.com/Halo12309 EDUCACIÓN Ingeniería en Tecnología de Software Facultad de Ingeniería Mecá",
+				"score": 0.53,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7676257491111755,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.53,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Cv_Uriel_ITS 1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1e8Ju4eG4nqTZDg3VUSzoc_D5GlMVXzu3/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q03-uriel-hybrid"
+			},
+			{
+				"chunkId": "86cc292c-c02e-4eb1-a208-679fdae1441d",
+				"documentId": "323005ee-fe17-4e70-8a65-e6432f8282d5",
+				"driveFileId": "1e8ju4eg4nqtzdg3vuszoc_d5glmvxzu3",
+				"title": "Cv_Uriel_ITS 1.pdf",
+				"snippet": "ones se mostraran en rojo que era un indicador de que la señal era muy inestable, nos permitiera poner Access point en los salones para saber con cuantos Access point la señal se volvería estable, yo trabaje en parte con html, Css y java script. Sistema de inventario • Actualment",
+				"score": 0.49,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7613651156425476,
+					"semanticScoreNorm": 0.92,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.49,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Cv_Uriel_ITS 1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1e8Ju4eG4nqTZDg3VUSzoc_D5GlMVXzu3/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q03-uriel-hybrid"
+			},
+			{
+				"chunkId": "8ca9a9c4-6d3d-4ceb-beeb-7553b84a40e1",
+				"documentId": "123d13c2-da61-4781-9471-c10bd7aae692",
+				"driveFileId": "1jgixzaizoisphw1k24dizkflgtuxwaxt",
+				"title": "Curriculum Eduardo Decuir.pdf",
+				"snippet": "go para fomentar un entorno dinámico y orientado al cliente. FORMACIÓN INGENIERÍA EN DESARROLLO DE SOFTWARE (EN CURSO) [FACULTAD DE INGENIERIA MECANICA Y ELECTRICA] - [2028] CERTIFICACIONES Y CURSOS: APTITUDES • • • • • • • Programación en C++ Programación en Python Conocimiento ",
+				"score": 0.2,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.706501305103302,
+					"semanticScoreNorm": 0.19,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.2,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Curriculum Eduardo Decuir.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1jgIXzaizoiSphw1k24DiZKfLGTuxwAxt/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q03-uriel-hybrid"
+			},
+			{
+				"chunkId": "915583ed-22cb-4e95-8447-79d84074b4f1",
+				"documentId": "db4fbadf-8724-4c12-9ea7-17020761c422",
+				"driveFileId": "1tz_by9c6skosfscirgrrg6ia58sfhjcz",
+				"title": "CV_Dania_Montserrat (2).pdf",
+				"snippet": "integral de proyectos: presupuesto, cronograma, entrega y comunicación directa con clientes. Creación de ilustraciones y personajes digitales por encargo; portafolio activo con clientes recurrentes. PROYECTOS ACADÉMICOS DESTACADOS Tsukiji Análisis de Rentabilidad para Negocios | ",
+				"score": 0.14,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6965713500976562,
+					"semanticScoreNorm": 0.06,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.14,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/CV_Dania_Montserrat (2).pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1tZ_bY9c6sKOsFScIRGRrG6IA58sfhjcz/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q03-uriel-hybrid"
+			},
+			{
+				"chunkId": "d94a5cd3-fa68-43b6-a471-8929208eae8b",
+				"documentId": "52eb5bfa-8f1d-4e3c-9426-cd8b3c14f9c2",
+				"driveFileId": "1e-iu-o2nie4ozwf9hawqrncryxqd_po2",
+				"title": "Currículum Vitae Cv Yonathan Castillo Resendiz.pdf",
+				"snippet": "servicios son tanto para publico general como especializado en el uso de paginas web, actualmente busco un puesto para desarrollarme como desarrollador Fullstack. PRODUCTOS 50% 80% MICROSOFT POWER • MICROSOFT OFICCE Habilidades Tecnicas Lenguajes de programación: Java, JavaScript",
+				"score": 0.13,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6930047273635864,
+					"semanticScoreNorm": 0.02,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.13,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Currículum Vitae Cv Yonathan Castillo Resendiz.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1e-Iu-O2nie4ozWF9HaWQrNcRyxqd_PO2/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q03-uriel-hybrid"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 5,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 9,
+			"semanticLatencyMs": 777,
+			"mergeLatencyMs": 5,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 789,
+			"auditLatencyMs": 7
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.4,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

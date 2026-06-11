@@ -1,0 +1,191 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-21-04-233Z",
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q12-competencias-hybrid",
+		"queryId": "q12-competencias",
+		"mode": "hybrid",
+		"startedAt": "2026-06-07T22:21:26.445Z",
+		"latencyMs": 826,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["Matriz de Competencias Productivas v1.pdf"],
+	"request": {
+		"query": "matriz de competencias productivas",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "hybrid"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q12-competencias-hybrid",
+		"query": "matriz de competencias productivas",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "cb9e768f-904c-4e4c-998c-198abeb722c2",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "<b>Matriz</b> de <b>Competencias</b> <b>Productivas</b> v1\nPrograma Granja de Pollitos\nContexto del programa\nEl programa Granja de Pollitos está diseñado para formar practicantes de ingeniería ... hacia un perfil junior.\nLa <b>matriz</b> considera un modelo de mentoría dual:\n• Benjamin: mentor técnico. Responsable de guiar <b>competencias</b> relacionadas con desarrollo de\nsoftware",
+				"score": 0.78,
+				"scoreBreakdown": {
+					"lexicalScore": 0.052113696932792664,
+					"lexicalScoreNorm": 1,
+					"semanticScore": 0.7890623211860657,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.78,
+					"sources": ["lexical", "semantic"]
+				},
+				"metadata": {
+					"documentType": "Matriz de Competencias Productivas v1.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q12-competencias-hybrid"
+			},
+			{
+				"chunkId": "40cf506f-d56d-4f9f-8c4b-589bb05ca822",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "ejecutar tareas simples con instrucciones claras, ejemplos y\nacompañamiento cercano.\nPollito\n\n<b>productivo</b>\nPuede resolver tareas pequeñas de un proyecto real con supervisión,\npedir ayuda ... solución, ejecutarla, probarla, documentarla y presentarla con\nautonomía parcial.\n\n<b>Matriz</b> general de <b>competencias</b> <b>productivas</b>\nNo.\n<b>Competencia</b>\n\nEstructura de\ndatos\nInfraestructura\nCloud\nResultado\n<b>productivo</b>\nesperado",
+				"score": 0.68,
+				"scoreBreakdown": {
+					"lexicalScore": 0.03565891459584236,
+					"lexicalScoreNorm": 0.68,
+					"semanticScore": 0.7672896385192871,
+					"semanticScoreNorm": 0.97,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.68,
+					"sources": ["lexical", "semantic"]
+				},
+				"metadata": {
+					"documentType": "Matriz de Competencias Productivas v1.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q12-competencias-hybrid"
+			},
+			{
+				"chunkId": "66c35361-77d5-4342-9828-21eb5e98c2bf",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "con criterios de aceptación claros. Explicación de procesos, flujos, reglas de negocio o comportamiento esperado. Explicación de componentes, configuración, endpoints, modelos o decisiones técnicas. Presentación de una solución, mejora o entregable ante mentores o usuarios intern",
+				"score": 0.5,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7546895146369934,
+					"semanticScoreNorm": 0.96,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.92,
+					"finalScore": 0.5,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q12-competencias-hybrid"
+			},
+			{
+				"chunkId": "09fcc600-0129-48e0-b770-f070db47e5b2",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "disciplina de trabajo y potencial de desarrollo.\nCorte\n\nDía 80\nConfirmar <b>productividad</b> controlada, capacidad de entregar tareas\nreales y respuesta a feedback.\nCorte\n\nDía ... otro pueda continuar su trabajo.\n\nRegla operativa de la <b>matriz</b>\nCada <b>competencia</b> debe cumplir con tres condiciones para formar parte del programa:\n1. Debe",
+				"score": 0.49,
+				"scoreBreakdown": {
+					"lexicalScore": 0.0007462686626240611,
+					"lexicalScoreNorm": 0.01,
+					"semanticScore": 0.7332682609558105,
+					"semanticScoreNorm": 0.93,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.49,
+					"sources": ["lexical", "semantic"]
+				},
+				"metadata": {
+					"documentType": "Matriz de Competencias Productivas v1.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q12-competencias-hybrid"
+			},
+			{
+				"chunkId": "12e33113-c4ed-4155-a419-5dfacbac5e84",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "dominio profundo para el cierre. Análisis funcional 45 h Es crítica para que el practicante entienda problemas reales antes de construir Gestión de tiempos y actividades 40 h 5 Programación 80 h soluciones. Es una competencia transversal diaria; impacta directamente la productivi",
+				"score": 0.49,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7440139055252075,
+					"semanticScoreNorm": 0.94,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.91,
+					"finalScore": 0.49,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q12-competencias-hybrid"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 5,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 40,
+			"semanticLatencyMs": 812,
+			"mergeLatencyMs": 4,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 820,
+			"auditLatencyMs": 4
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.8,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

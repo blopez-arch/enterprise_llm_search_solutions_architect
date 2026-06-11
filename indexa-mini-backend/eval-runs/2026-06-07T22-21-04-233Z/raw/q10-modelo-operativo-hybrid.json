@@ -1,0 +1,193 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-21-04-233Z",
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q10-modelo-operativo-hybrid",
+		"queryId": "q10-modelo-operativo",
+		"mode": "hybrid",
+		"startedAt": "2026-06-07T22:21:23.173Z",
+		"latencyMs": 848,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["Modelo operativo Granja de Pollitos v1.pdf"],
+	"request": {
+		"query": "modelo operativo granja de pollitos",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "hybrid"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q10-modelo-operativo-hybrid",
+		"query": "modelo operativo granja de pollitos",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "7e4f45da-2554-4525-8588-88424f0f4c72",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "<b>Modelo</b> <b>operativo</b> del programa <b>Granja</b> de\n<b>Pollitos</b> v1\n1. Principio rector del <b>modelo</b>\nEl programa <b>Granja</b> de <b>Pollitos</b> debe <b>operar</b> como un sistema ... negocio.\n2. Niveles <b>operativos</b> del practicante\nLa matriz actual considera niveles de dominio del 0 al 3. Para el <b>modelo</b> <b>operativo</b> se propone extender",
+				"score": 0.78,
+				"scoreBreakdown": {
+					"lexicalScore": 0.05691756308078766,
+					"lexicalScoreNorm": 1,
+					"semanticScore": 0.8360559940338135,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.78,
+					"sources": ["lexical", "semantic"]
+				},
+				"metadata": {
+					"documentType": "Modelo operativo Granja de Pollitos v1.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q10-modelo-operativo-hybrid"
+			},
+			{
+				"chunkId": "5b3a3663-9e60-42e0-8471-8d34a5350778",
+				"documentId": "8376eb22-0164-49dd-8c9a-a7195c271c7b",
+				"driveFileId": "1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw",
+				"title": "Modelo de ROI Granja de Pollitos.pdf",
+				"snippet": "Propósito del <b>modelo</b>\nEl <b>Modelo</b> de ROI del programa <b>Granja</b> de <b>Pollitos</b> tiene como objetivo definir cómo se medirá,\njustificará y comunicará el valor ... potencialmente contratable;\n3. generación de activos reutilizables para el negocio.\nEl <b>modelo</b> busca responder una pregunta central para dirección:\n¿Qué valor real o potencial",
+				"score": 0.34,
+				"scoreBreakdown": {
+					"lexicalScore": 0.0008333333535119891,
+					"lexicalScoreNorm": 0.01,
+					"semanticScore": 0.7845886945724487,
+					"semanticScoreNorm": 0.53,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.34,
+					"sources": ["lexical", "semantic"]
+				},
+				"metadata": {
+					"documentType": "Modelo de ROI Granja de Pollitos.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo de ROI Granja de Pollitos.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q10-modelo-operativo-hybrid"
+			},
+			{
+				"chunkId": "cb9e768f-904c-4e4c-998c-198abeb722c2",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "Programa <b>Granja</b> de <b>Pollitos</b>\nContexto del programa\nEl programa <b>Granja</b> de <b>Pollitos</b> está diseñado para formar practicantes de ingeniería de software\ndurante un semestre ... evolución hacia un perfil junior.\nLa matriz considera un <b>modelo</b> de mentoría dual:\n• Benjamin: mentor técnico. Responsable de guiar competencias relacionadas con desarrollo",
+				"score": 0.24,
+				"scoreBreakdown": {
+					"lexicalScore": 0.0007751937955617905,
+					"lexicalScoreNorm": 0.01,
+					"semanticScore": 0.7592049837112427,
+					"semanticScoreNorm": 0.3,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.24,
+					"sources": ["lexical", "semantic"]
+				},
+				"metadata": {
+					"documentType": "Matriz de Competencias Productivas v1.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q10-modelo-operativo-hybrid"
+			},
+			{
+				"chunkId": "45ed9709-7c2a-4518-b02a-fdf56f80fb66",
+				"documentId": "8376eb22-0164-49dd-8c9a-a7195c271c7b",
+				"driveFileId": "1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw",
+				"title": "Modelo de ROI Granja de Pollitos.pdf",
+				"snippet": "supera el valor <b>operativo</b>, estratégico o de talento generado.\n21. Conclusión\nEl <b>Modelo</b> de ROI de <b>Granja</b> de <b>Pollitos</b> debe permitir que el programa",
+				"score": 0.18,
+				"scoreBreakdown": {
+					"lexicalScore": 0.007692307699471712,
+					"lexicalScoreNorm": 0.14,
+					"semanticScore": 0.7321281433105469,
+					"semanticScoreNorm": 0.05,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.18,
+					"sources": ["lexical", "semantic"]
+				},
+				"metadata": {
+					"documentType": "Modelo de ROI Granja de Pollitos.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo de ROI Granja de Pollitos.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q10-modelo-operativo-hybrid"
+			},
+			{
+				"chunkId": "40cf506f-d56d-4f9f-8c4b-589bb05ca822",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "e negocio y solución técnica. Niveles de dominio Nivel Nombre Definición Pollito inicial Conoce el concepto de forma superficial o no ha tenido experiencia práctica. Requiere explicación constante. Pollito guiado Puede ejecutar tareas simples con instrucciones claras, ejemplos y ",
+				"score": 0.13,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7283766269683838,
+					"semanticScoreNorm": 0.02,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.13,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q10-modelo-operativo-hybrid"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 5,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 30,
+			"semanticLatencyMs": 831,
+			"mergeLatencyMs": 4,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 840,
+			"auditLatencyMs": 5
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.2,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

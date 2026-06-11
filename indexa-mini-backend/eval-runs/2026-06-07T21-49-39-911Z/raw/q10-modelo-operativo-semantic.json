@@ -1,0 +1,551 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T21-49-39-911Z",
+		"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic",
+		"queryId": "q10-modelo-operativo",
+		"mode": "semantic",
+		"startedAt": "2026-06-07T21:50:17.016Z",
+		"latencyMs": 942,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["Modelo operativo Granja de Pollitos v1.pdf"],
+	"request": {
+		"query": "modelo operativo granja de pollitos",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"mode": "semantic",
+		"limit": 5,
+		"offset": 0
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic",
+		"query": "modelo operativo granja de pollitos",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "7e4f45da-2554-4525-8588-88424f0f4c72",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "Modelo operativo del programa Granja de Pollitos v1 1. Principio rector del modelo El programa Granja de Pollitos debe operar como un sistema de formación productiva, no como un curso académico. El practicante inicia en nivel 0, sin experiencia práctica suficiente, y avanza progr",
+				"score": 0.53,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.8360559940338135,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.53,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "5b3a3663-9e60-42e0-8471-8d34a5350778",
+				"documentId": "8376eb22-0164-49dd-8c9a-a7195c271c7b",
+				"driveFileId": "1rqewgl2yykkimhue_v_sdgdo8ap0njhw",
+				"title": "Modelo de ROI Granja de Pollitos.pdf",
+				"snippet": "Modelo de ROI del programa Granja de Pollitos v1 1. Propósito del modelo El Modelo de ROI del programa Granja de Pollitos tiene como objetivo definir cómo se medirá, justificará y comunicará el valor generado por los practicantes durante su estancia semestral en la organización. ",
+				"score": 0.41,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7845886945724487,
+					"semanticScoreNorm": 0.72,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.41,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo de ROI Granja de Pollitos.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "cb9e768f-904c-4e4c-998c-198abeb722c2",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "Matriz de Competencias Productivas v1 Programa Granja de Pollitos Contexto del programa El programa Granja de Pollitos está diseñado para formar practicantes de ingeniería de software durante un semestre, con una duración aproximada de 130 días hábiles y una dedicación promedio d",
+				"score": 0.35,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7592049837112427,
+					"semanticScoreNorm": 0.58,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.35,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "45ed9709-7c2a-4518-b02a-fdf56f80fb66",
+				"documentId": "8376eb22-0164-49dd-8c9a-a7195c271c7b",
+				"driveFileId": "1rqewgl2yykkimhue_v_sdgdo8ap0njhw",
+				"title": "Modelo de ROI Granja de Pollitos.pdf",
+				"snippet": "estimado Cálculo de valor bruto, valor ajustado, inversión total y retorno estimado. 5. Evolución de talento Nivel inicial vs. nivel final, competencias desarrolladas y recomendación de continuidad. 6. Casos destacados Uno o dos ejemplos concretos de proyectos o entregables con i",
+				"score": 0.29,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7321281433105469,
+					"semanticScoreNorm": 0.43,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.29,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo de ROI Granja de Pollitos.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "40cf506f-d56d-4f9f-8c4b-589bb05ca822",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "e negocio y solución técnica. Niveles de dominio Nivel Nombre Definición Pollito inicial Conoce el concepto de forma superficial o no ha tenido experiencia práctica. Requiere explicación constante. Pollito guiado Puede ejecutar tareas simples con instrucciones claras, ejemplos y ",
+				"score": 0.28,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7283766269683838,
+					"semanticScoreNorm": 0.41,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.28,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "e1db6a11-10fc-4ca8-9372-9a1bad0b01a9",
+				"documentId": "8376eb22-0164-49dd-8c9a-a7195c271c7b",
+				"driveFileId": "1rqewgl2yykkimhue_v_sdgdo8ap0njhw",
+				"title": "Modelo de ROI Granja de Pollitos.pdf",
+				"snippet": "a y no solo con intención. La alta dirección no debe recibir únicamente una lista de temas aprendidos. Debe recibir una historia clara de inversión, avance, entregables, valor y talento desarrollado. El programa será más sólido si cada generación puede responder estas preguntas: ",
+				"score": 0.28,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7267055511474609,
+					"semanticScoreNorm": 0.4,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.92,
+					"finalScore": 0.28,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo de ROI Granja de Pollitos.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "2efc1ad5-0ac4-4e81-a14a-654ad6a9d8c6",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "ficial. Requiere explicación constante, ejemplos y acompañamiento cercano. Pollito guiado Puede ejecutar tareas simples con instrucciones claras, ejemplos y supervisión directa. Pollito productivo Junior en formación Junior inicial controlado Puede resolver tareas pequeñas de un ",
+				"score": 0.23,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7073710560798645,
+					"semanticScoreNorm": 0.29,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.91,
+					"finalScore": 0.23,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "df05e867-5b46-4bf1-9266-6fc40b15a227",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "plir tiempo. Sube de nivel cuando deja evidencia. Avance Evidencia requerida Nivel 0 a Ambiente configurado, tarea simple terminada, bitácora inicial y entendimiento del flujo de trabajo. Nivel 1 a PR simple, historia de usuario, modelo o documento funcional/técnico revisado. Niv",
+				"score": 0.2,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6906235218048096,
+					"semanticScoreNorm": 0.2,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.9,
+					"finalScore": 0.2,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "bd8611a9-4441-432f-9676-e2d4708102e6",
+				"documentId": "8376eb22-0164-49dd-8c9a-a7195c271c7b",
+				"driveFileId": "1rqewgl2yykkimhue_v_sdgdo8ap0njhw",
+				"title": "Modelo de ROI Granja de Pollitos.pdf",
+				"snippet": "ocio. Capacidad del practicante para producir trabajo revisable dentro de un flujo real. Potencial de convertir practicantes en perfiles junior o trainee. Mejoras que fortalecen la operación interna. La lógica del modelo es simple: Ejemplos de valor Automatizaciones, dashboards, ",
+				"score": 0.16,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6757751703262329,
+					"semanticScoreNorm": 0.12,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.88,
+					"finalScore": 0.16,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo de ROI Granja de Pollitos.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "994b5dee-b64c-4701-972a-d24fd45bfdac",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "semestre se cumple la mayoría de estas condiciones: 1. El practicante alcanza nivel 4 integrado o nivel 3 alto con potencial claro de continuidad. 2. Existe un portafolio de evidencias revisable. 3. Se entregó al menos un proyecto o mejora útil para el negocio. 4. El sponsor pued",
+				"score": 0.16,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6747113466262817,
+					"semanticScoreNorm": 0.11,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.87,
+					"finalScore": 0.16,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "7bc151ae-a801-431a-aeec-91fefb544379",
+				"documentId": "ffa525a6-49dc-466e-8114-6ca1052629ff",
+				"driveFileId": "13wdzb3y9e_n7lbq3kb0u2g48q9syexpq",
+				"title": "SCC1806264W7_v8_ADN Hub Qro - Conexos â__â__ï¸_.docx",
+				"snippet": "os con campañas y materiales que ayudan a vender mejor dentro del canal. Renta Inteligente de Equipo Operativo 1. Nombre del servicio Renta Inteligente de Equipo Operativo 2. Descripción general Servicio especializado para estructurar esquemas de renta de mobiliario y equipo de o",
+				"score": 0.14,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6691169738769531,
+					"semanticScoreNorm": 0.08,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.86,
+					"finalScore": 0.14,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/SCC1806264W7_v8_ADN Hub Qro - Conexos â__â__ï¸_.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/13wDzb3y9e_N7lbQ3Kb0U2G48Q9SYExPQ/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "ab895bf8-7c08-4d59-b3f9-b853773f1880",
+				"documentId": "8376eb22-0164-49dd-8c9a-a7195c271c7b",
+				"driveFileId": "1rqewgl2yykkimhue_v_sdgdo8ap0njhw",
+				"title": "Modelo de ROI Granja de Pollitos.pdf",
+				"snippet": "debe considerar todos los costos asociados a operar la generación de practicantes. Componente Descripción Fuente sugerida Costo del practicante Beca, apoyo económico, salario o compensación asignada. Finanzas / RH Tiempo de mentoría técnica Horas invertidas por Benjamin en revisi",
+				"score": 0.13,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6661340594291687,
+					"semanticScoreNorm": 0.06,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.85,
+					"finalScore": 0.13,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo de ROI Granja de Pollitos.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "153df982-0305-415b-a051-be4988593b24",
+				"documentId": "8376eb22-0164-49dd-8c9a-a7195c271c7b",
+				"driveFileId": "1rqewgl2yykkimhue_v_sdgdo8ap0njhw",
+				"title": "Modelo de ROI Granja de Pollitos.pdf",
+				"snippet": "itácora, feedback incorporado, demos. Nivel final, portafolio, recomendación de mentoría. 10. Ficha de ROI por proyecto Cada proyecto o entregable relevante debe documentarse con una ficha estándar. Ficha de ROI Campo Descripción Nombre del proyecto Nombre claro del entregable. P",
+				"score": 0.13,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6649101972579956,
+					"semanticScoreNorm": 0.06,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.84,
+					"finalScore": 0.13,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo de ROI Granja de Pollitos.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "315a4944-d364-47ae-ace0-a8902de306c9",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "tico y 40 h 8% hábitos de trabajo Fundamentos técnicos y 100 h 19% funcionales Preparar al practicante para operar dentro del programa. Construir la base mínima para entender problemas y soluciones. % del Bloque operativo Horas Propósito programa Práctica guiada por 120 h 23% com",
+				"score": 0.13,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6639341711997986,
+					"semanticScoreNorm": 0.05,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.82,
+					"finalScore": 0.13,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "5ae621ea-ba71-4383-899c-9fc5c2b9e37c",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": ". Vista completa del flujo por días Fase Días Horas Nivel inicial Nivel Foco principal esperado 1. Incubación operativa 1-10 40 h 2. Fundamentos 11-30 80 h aplicados 3. Práctica guiada 31-60 120 h 2 sólido Onboarding, diagnóstico y hábitos. Bases técnicas y funcionales. Tareas pe",
+				"score": 0.12,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6629276275634766,
+					"semanticScoreNorm": 0.04,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.81,
+					"finalScore": 0.12,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "c7e59c4e-6969-4baf-9ce2-6e35d8ee34e7",
+				"documentId": "91bafc75-c703-4001-ae38-35748d026ce7",
+				"driveFileId": "1_qroto6n9zi4f-brydzw_aeit7rzyqqn",
+				"title": "Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+				"snippet": "(IDSE/SIPARE/SUA) I I C C R I I I Venta de efectivo: recibo firmado + contrato inversión/préstamo A C R C I C I I Gestión de documentos físicos (inventario) A C R R R C C I Clasificación en 24h (inbox) A C R R R R R I Retención y eliminación (disposición) A C C C C C C I Revisión",
+				"score": 0.12,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6601568460464478,
+					"semanticScoreNorm": 0.03,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.8,
+					"finalScore": 0.12,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1_QROtO6N9ZI4F-BryDZw_aEIT7RzYqqn/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "1deb1039-c0f2-4f86-97ae-c9cac599799d",
+				"documentId": "8376eb22-0164-49dd-8c9a-a7195c271c7b",
+				"driveFileId": "1rqewgl2yykkimhue_v_sdgdo8ap0njhw",
+				"title": "Modelo de ROI Granja de Pollitos.pdf",
+				"snippet": "sarrollo de talento 25% Madurez del programa 10% Escala Puntuación Interpretación Sin evidencia. Evidencia débil o aislada. Evidencia parcial. Evidencia suficiente. Evidencia sólida y validada. Evidencia sobresaliente con impacto claro. Fórmula Índice de Valor = valor operativo x",
+				"score": 0.11,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6593250036239624,
+					"semanticScoreNorm": 0.02,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.79,
+					"finalScore": 0.11,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo de ROI Granja de Pollitos.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "a26e71c7-0a8f-4676-a09a-1881427b45d9",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "struir o evaluar pantallas simples conectadas a flujos reales. Ayuda a validar adopción, comunicación con usuarios y utilidad real de los entregables. Debe entender componentes, 14 Arquitectura 25 h integraciones y decisiones básicas, sin exigir dominio avanzado. Subtotal por com",
+				"score": 0.11,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6588999032974243,
+					"semanticScoreNorm": 0.02,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.78,
+					"finalScore": 0.11,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "29d13cde-17cb-4650-bd6b-499eff96b2b8",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "cticante feedback. Retro semanal Mentor Detectar fricciones y ajustar el Semanal 20 min asignado acompañamiento. Ritual Frecuencia Duración estimada Responsable Propósito Corte formal Días 30, 80 y Ambos Evaluar avance, riesgo, 60 min mentores productividad y continuidad. 9. Gobi",
+				"score": 0.11,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6572571992874146,
+					"semanticScoreNorm": 0.01,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.77,
+					"finalScore": 0.11,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			},
+			{
+				"chunkId": "9ee70e8e-3c8f-41e1-ba53-df2690caf8bd",
+				"documentId": "8376eb22-0164-49dd-8c9a-a7195c271c7b",
+				"driveFileId": "1rqewgl2yykkimhue_v_sdgdo8ap0njhw",
+				"title": "Modelo de ROI Granja de Pollitos.pdf",
+				"snippet": "alor operativo concreto. Mensual Benjamin Demos realizadas Capacidad de comunicar avance y generar confianza. Quincenal Practicante Horas ahorradas estimadas Jorge / Valor económico potencial o real. Día 80 y día 130 Sponsor Entregables adoptados Validación real del negocio. Día ",
+				"score": 0.1,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.655648410320282,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.76,
+					"finalScore": 0.1,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo de ROI Granja de Pollitos.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q10-modelo-operativo-semantic"
+			}
+		],
+		"pagination": {
+			"limit": 20,
+			"offset": 0,
+			"returned": 20,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 10,
+			"semanticLatencyMs": 921,
+			"mergeLatencyMs": 5,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 934,
+			"auditLatencyMs": 8
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.2,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

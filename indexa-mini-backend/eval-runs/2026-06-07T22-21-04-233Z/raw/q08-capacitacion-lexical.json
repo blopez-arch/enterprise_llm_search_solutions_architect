@@ -1,0 +1,113 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-21-04-233Z",
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q08-capacitacion-lexical",
+		"queryId": "q08-capacitacion",
+		"mode": "lexical",
+		"startedAt": "2026-06-07T22:21:18.120Z",
+		"latencyMs": 45,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": [
+		"RECURSOS DE CAPACITACION YE.pdf",
+		"RIEU RECURSOS DE CAPACITACION.pdf"
+	],
+	"request": {
+		"query": "recursos de capacitacion",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "lexical"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q08-capacitacion-lexical",
+		"query": "recursos de capacitacion",
+		"mode": "lexical",
+		"results": [
+			{
+				"chunkId": "787df2e3-80bf-430e-86fa-8774761c65bb",
+				"documentId": "4207d179-1179-45ac-9c67-987a8b535d1b",
+				"driveFileId": "1FVh5flTwVxJL49NQFLiRYmTSHx6VhlJG",
+				"title": "RECURSOS DE CAPACITACION YE.pdf",
+				"snippet": "SERVICIO DE ADMINISTRACIÓN TRIBUTARIA\nRCY130531DMA\nRegistro Federal de Contribuyentes\n<b>RECURSOS</b> DE <b>CAPACITACION</b>\nYE\nNombre, denominación o razón\nsocial\nidCIF: 14110119791\nVALIDA TU INFORMACIÓN\nFISCAL ... padrón:\nFecha de último cambio de estado:\nRCY130531DMA\n<b>RECURSOS</b> DE <b>CAPACITACION</b> YE\nSOCIEDAD DE RESPONSABILIDAD LIMITADA DE CAPITAL VARIABLE\n<b>RECURSOS</b> DE <b>CAPACITACION</b>",
+				"score": 0.38,
+				"scoreBreakdown": {
+					"lexicalScore": 0.16277778148651123,
+					"lexicalScoreNorm": 1,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.38,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "RECURSOS DE CAPACITACION YE.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/RECURSOS DE CAPACITACION YE.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1FVh5flTwVxJL49NQFLiRYmTSHx6VhlJG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q08-capacitacion-lexical"
+			},
+			{
+				"chunkId": "1321fd9a-5472-433c-9b93-6f1f1803890e",
+				"documentId": "a104821d-6374-4b78-b550-f346bc317ec0",
+				"driveFileId": "1ClNcUxCnKoBln0CQcmieE7Aapm2ySMee",
+				"title": "RIEU RECURSOS DE CAPACITACION.pdf",
+				"snippet": "SERVICIO DE ADMINISTRACIÓN TRIBUTARIA\nRRC141216TW6\nRegistro Federal de Contribuyentes\nRIEU <b>RECURSOS</b> DE\n<b>CAPACITACION</b>\nNombre, denominación o razón\nsocial\nidCIF: 15010542497\nVALIDA TU INFORMACIÓN\nFISCAL ... padrón:\nFecha de último cambio de estado:\nRRC141216TW6\nRIEU <b>RECURSOS</b> DE <b>CAPACITACION</b>\nSOCIEDAD DE RESPONSABILIDAD LIMITADA DE CAPITAL VARIABLE\nRIEU <b>RECURSOS</b> DE <b>CAPACITACION</b>",
+				"score": 0.37,
+				"scoreBreakdown": {
+					"lexicalScore": 0.16277778148651123,
+					"lexicalScoreNorm": 1,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.37,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "RIEU RECURSOS DE CAPACITACION.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/RIEU RECURSOS DE CAPACITACION.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1ClNcUxCnKoBln0CQcmieE7Aapm2ySMee/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q08-capacitacion-lexical"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 2,
+			"hasMore": false
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 26,
+			"mergeLatencyMs": 3,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 36,
+			"auditLatencyMs": 6
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.4,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

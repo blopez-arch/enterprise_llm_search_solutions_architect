@@ -1,0 +1,43 @@
+{
+	"id": "doc_01HXYZ_SKIPPED_UNSUPPORTED",
+	"source": {
+		"driveFileId": "1CxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgVE2upms",
+		"webViewLink": "https://drive.google.com/file/d/1CxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgVE2upms/view",
+		"mimeType": "application/vnd.google-apps.drawing",
+		"drivePath": "/Clientes/Acme Corp/Diseños/diagrama-proceso.gdraw",
+		"fileName": "diagrama-proceso.gdraw",
+		"sizeBytes": 0,
+		"checksum": "0000000000000000000000000000000000",
+		"checksumAlgorithm": "md5",
+		"driveModifiedTime": "2025-10-20T14:00:00.000Z"
+	},
+	"processingStatus": "SKIPPED_UNSUPPORTED_TYPE",
+	"metadata": {
+		"category": "otro",
+		"fiscalPeriod": {
+			"year": 2025,
+			"month": 10,
+			"quarter": 4,
+			"periodLabel": "Octubre 2025"
+		},
+		"client": {
+			"rfc": "ACM950101XY1",
+			"razonSocial": "Acme Corporation S.A. de C.V.",
+			"nombreComercial": "Acme Corp"
+		},
+		"areaResponsable": "operacion",
+		"carpeta": "/Clientes/Acme Corp/Diseños",
+		"mimeType": "application/vnd.google-apps.drawing",
+		"tags": ["skipped", "unsupported-type"]
+	},
+	"accessPolicy": {
+		"accessRoleTags": ["operacion"],
+		"grants": [{ "role": "operacion", "level": "metadata_only" }],
+		"isPublicInternal": false
+	},
+	"chunkCount": 0,
+	"versions": [],
+	"currentVersion": 1,
+	"createdAt": "2025-10-20T14:05:00.000Z",
+	"updatedAt": "2025-10-20T14:05:00.000Z"
+}

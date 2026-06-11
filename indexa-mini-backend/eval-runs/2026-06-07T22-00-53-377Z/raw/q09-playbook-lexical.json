@@ -1,0 +1,55 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-00-53-377Z",
+		"traceId": "eval-2026-06-07T22-00-53-377Z-q09-playbook-lexical",
+		"queryId": "q09-playbook",
+		"mode": "lexical",
+		"startedAt": "2026-06-07T22:01:09.534Z",
+		"latencyMs": 14,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": [
+		"Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx"
+	],
+	"request": {
+		"query": "playbook operativo shared drives lastpass",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "lexical"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-00-53-377Z-q09-playbook-lexical",
+		"query": "playbook operativo shared drives lastpass",
+		"mode": "lexical",
+		"results": [],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 0,
+			"hasMore": false
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 3,
+			"mergeLatencyMs": 0,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 6,
+			"auditLatencyMs": 3
+		}
+	},
+	"metrics": {
+		"expectedRank": null,
+		"foundInTopK": false,
+		"precisionAtK": 0,
+		"recallAtK": 0,
+		"mrr": 0
+	}
+}

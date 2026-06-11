@@ -1,0 +1,25 @@
+{
+	"accessRole": "string",
+	"correlationId": "string",
+	"filters": {
+		"areaResponsable": "string",
+		"category": "string",
+		"fiscalYear": "number",
+		"rfc": "string"
+	},
+	"pagination": {
+		"page": "number",
+		"pageSize": "number"
+	},
+	"query": "string",
+	"queryRewrite": {
+		"enabled": "boolean"
+	},
+	"rerank": {
+		"enabled": "boolean",
+		"maxCandidates": "number"
+	},
+	"searchMode": "string",
+	"topK": "number",
+	"useCache": "boolean"
+}

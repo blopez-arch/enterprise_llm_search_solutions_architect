@@ -1,0 +1,22 @@
+{
+"errorCode": "VALIDATION_ERROR",
+"message": "La solicitud contiene campos inválidos.",
+"traceId": "trace_err_validation_001",
+"correlationId": "corr_err_validation_001",
+"timestamp": "2025-11-15T10:00:00.000Z",
+"severity": "low",
+"validationErrors": [
+{
+"field": "filters.fiscalYear",
+"message": "El año fiscal debe ser un número entre 2000 y 2100.",
+"constraint": "min",
+"rejectedValue": 1999
+},
+{
+"field": "topK",
+"message": "topK debe estar entre 1 y 100.",
+"constraint": "max",
+"rejectedValue": 500
+}
+]
+}

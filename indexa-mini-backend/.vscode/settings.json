@@ -1,0 +1,27 @@
+{
+	"editor.formatOnSave": true,
+	"editor.defaultFormatter": "esbenp.prettier-vscode",
+
+	"editor.codeActionsOnSave": {
+		"source.fixAll.eslint": "explicit",
+		"source.organizeImports": "explicit"
+	},
+	"github.copilot.enable": {
+		"*": true,
+		"xml": false,
+		"yaml": false,
+		"properties": false,
+		"json": false,
+		"plaintext": false
+	},
+	"files.exclude": {
+		"**/target": true,
+		"**/dist": true,
+		"**/node_modules": true
+	},
+	"search.exclude": {
+		"**/target": true,
+		"**/dist": true,
+		"**/node_modules": true
+	}
+}

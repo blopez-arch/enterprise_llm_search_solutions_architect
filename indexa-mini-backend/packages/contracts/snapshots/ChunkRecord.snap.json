@@ -1,0 +1,22 @@
+{
+	"chunkIndex": "number",
+	"content": "string",
+	"contentHash": "string",
+	"createdAt": "string",
+	"documentId": "string",
+	"embeddingRef": "null",
+	"id": "string",
+	"location": {
+		"endOffset": "number",
+		"page": "number",
+		"section": "string",
+		"startOffset": "number"
+	},
+	"metadata": {
+		"keyTerms": "array<string>",
+		"language": "string",
+		"relevanceWeight": "number"
+	},
+	"tokenCount": "number",
+	"updatedAt": "string"
+}

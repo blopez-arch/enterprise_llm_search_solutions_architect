@@ -1,0 +1,14 @@
+{
+	"eventType": "search.feedback.submitted",
+	"traceId": "trace_search_abc123def456",
+	"correlationId": "corr_search_001_user_xyz",
+	"tenantId": "tenant_virttum_main",
+	"userId": "user_blopez",
+	"timestamp": "2025-11-15T10:02:30.000Z",
+	"documentId": "doc_01HXYZ1234567890ABCDEF",
+	"chunkId": "chk_01READY000000000000",
+	"signal": "useful",
+	"reason": "Encontré exactamente la factura que buscaba",
+	"resultPosition": 0,
+	"searchMode": "hybrid"
+}

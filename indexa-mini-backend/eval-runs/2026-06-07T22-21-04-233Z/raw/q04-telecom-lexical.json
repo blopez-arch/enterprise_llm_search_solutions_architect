@@ -1,0 +1,191 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-21-04-233Z",
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q04-telecom-lexical",
+		"queryId": "q04-telecom",
+		"mode": "lexical",
+		"startedAt": "2026-06-07T22:21:11.549Z",
+		"latencyMs": 49,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": [
+		"Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf"
+	],
+	"request": {
+		"query": "contrato de telecomunicaciones",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "lexical"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q04-telecom-lexical",
+		"query": "contrato de telecomunicaciones",
+		"mode": "lexical",
+		"results": [
+			{
+				"chunkId": "050e9f4c-9d58-40ec-aa40-17b0ee54495f",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "integrante del <b>Contrato</b> Marco de Prestación de Servicios de <b>Telecomunicaciones</b> y su\ncarátula (<b>contrato</b>). La información aquí contenida se regirá por los términos",
+				"score": 0.38,
+				"scoreBreakdown": {
+					"lexicalScore": 0.03928571566939354,
+					"lexicalScoreNorm": 1,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.38,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q04-telecom-lexical"
+			},
+			{
+				"chunkId": "60719507-e05e-4ab4-917f-2cdba04e92a6",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "integrante del <b>Contrato</b> Marco de Prestación de Servicios de <b>Telecomunicaciones</b> y su carátula (<b>contrato</b>).\nLa información aquí contenida se regirá por los términos",
+				"score": 0.37,
+				"scoreBreakdown": {
+					"lexicalScore": 0.03928571566939354,
+					"lexicalScoreNorm": 1,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.37,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q04-telecom-lexical"
+			},
+			{
+				"chunkId": "976b9d53-3598-45cf-b443-42f2acfd4555",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "hábiles,\ndespués de la fecha de firma del <b>Contrato</b> de Prestación de Servicios de <b>Telecomunicaciones</b> y Anexos, para\nindicarle al CLIENTE si se requiere ... semanas después de la fecha de firma del\n<b>Contrato</b> Marco de Prestación de Servicios de <b>Telecomunicaciones</b> y Anexos, MBT MÓVIL no estará en posibilidad",
+				"score": 0.34,
+				"scoreBreakdown": {
+					"lexicalScore": 0.037341270595788956,
+					"lexicalScoreNorm": 0.88,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.34,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q04-telecom-lexical"
+			},
+			{
+				"chunkId": "9ed39df4-c119-4c03-ad10-13eb7629bb08",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "mobilte\n<b>CONTRATO</b> MARCO DE PRESTACIÓN DE SERVICIOS DE <b>TELECOMUNICACIONES</b> CELEBRADO ENTRE MBT\nMÓVIL, S. DE R.L. DE C.V. (“MBT MÓVIL”), REPRESENTADA EN ESTE ACTO ... regirá por los términos y condiciones del presente <b>Contrato</b> Marco de Prestación de\nServicios de <b>Telecomunicaciones</b>, serán los que se señalen a continuación",
+				"score": 0.28,
+				"scoreBreakdown": {
+					"lexicalScore": 0.0336996354162693,
+					"lexicalScoreNorm": 0.64,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.28,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q04-telecom-lexical"
+			},
+			{
+				"chunkId": "44648435-a09e-4c6e-8913-4c88f2b712ee",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "JURISDICCIÓN\n15.1 Para todo lo relativo a este <b>Contrato</b> Marco de Prestación de Servicios de <b>Telecomunicaciones</b> incluyendo su\ninterpretación, cumplimiento y ejecución, las partes ... anterior, las partes celebran el presente <b>Contrato</b> Marco de Prestación de Servicios de\n<b>Telecomunicaciones</b> y lo firman por duplicado en la ciudad de México",
+				"score": 0.23,
+				"scoreBreakdown": {
+					"lexicalScore": 0.030295567587018013,
+					"lexicalScoreNorm": 0.43,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.23,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q04-telecom-lexical"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 5,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 31,
+			"mergeLatencyMs": 4,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 41,
+			"auditLatencyMs": 6
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 1,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

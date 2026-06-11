@@ -1,0 +1,554 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T21-11-15-880Z",
+		"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical",
+		"queryId": "q09-playbook",
+		"mode": "lexical",
+		"startedAt": "2026-06-07T21:11:43.440Z",
+		"latencyMs": 999,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": [
+		"Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx"
+	],
+	"request": {
+		"query": "playbook operativo shared drives lastpass",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"mode": "lexical",
+		"limit": 20,
+		"offset": 0
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical",
+		"query": "playbook operativo shared drives lastpass",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "0940abc8-6e8b-4a95-8f06-4640ddc5e962",
+				"documentId": "0c6268b7-a4e0-42da-a74d-0354552d932a",
+				"driveFileId": "1w0je0jkxkujlllfpjbqunyoarscwwgh-",
+				"title": "Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+				"snippet": "VIRTTUM · PLAYBOOK OPERATIVO DE GESTIÓN DOCUMENTAL Cómo operar Shared Drives + LastPassGuía práctica para colaboradores Objetivo: que cualquier persona del equipo sepa dónde guardar, cómo nombrar, cómo clasificar y qué hacer cuando tenga duda, sin depender de una sola persona. Qu",
+				"score": 0.53,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.8087543845176697,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.53,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1W0jE0JKxkUjlLlFPjbqUNYoaRsCWwGH-/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "6eb12b13-672e-4e38-afb6-25fa522b2a49",
+				"documentId": "0c6268b7-a4e0-42da-a74d-0354552d932a",
+				"driveFileId": "1w0je0jkxkujlllfpjbqunyoarscwwgh-",
+				"title": "Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+				"snippet": "ontratos, estados de cuenta, declaraciones y XML. Recibos firmados, pólizas o reportes operativos. Archivos que son evidencia documental y deben conservarse en Drive. Reglas prácticas de LastPass Nunca copies una contraseña a un documento de Drive para “dejársela fácil” a alguien",
+				"score": 0.46,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.780957818031311,
+					"semanticScoreNorm": 0.83,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.46,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1W0jE0JKxkUjlLlFPjbqUNYoaRsCWwGH-/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "cd586e24-0ef6-42c2-a400-5bddc6774aaf",
+				"documentId": "0c6268b7-a4e0-42da-a74d-0354552d932a",
+				"driveFileId": "1w0je0jkxkujlllfpjbqunyoarscwwgh-",
+				"title": "Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+				"snippet": "IOS Interno Playbooks, checklists, formatos, SOPs y material de operación por servicio. No guarda evidencia de clientes; guarda la forma correcta de operar. SD_04_TESORERIA_Y_BANCOS Restringido Operación bancaria interna de Virttum, conciliaciones, pagos a terceros y controles. N",
+				"score": 0.41,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7633945941925049,
+					"semanticScoreNorm": 0.72,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.41,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+					"sectionTitle": "IOS"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1W0jE0JKxkUjlLlFPjbqUNYoaRsCWwGH-/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "5e5c04e8-529e-4741-adbb-2ba0281e9a85",
+				"documentId": "91bafc75-c703-4001-ae38-35748d026ce7",
+				"driveFileId": "1_qroto6n9zi4f-brydzw_aeit7rzyqqn",
+				"title": "Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+				"snippet": "ncarias, accesos SAT, tokens, claves privadas, e.firma, usuarios de plataformas y cuentas de servicio. Google Drive NO debe contener secretos. 5.1 Carpetas (Shared Folders) recomendadas en LastPass 01_CLIENTES RFC_CLIENTE_A RFC_CLIENTE_B02_BANCOS_CORPORATIVOS03_PLATAFORMAS (AppSh",
+				"score": 0.4,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7602788209915161,
+					"semanticScoreNorm": 0.7,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.4,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1_QROtO6N9ZI4F-BryDZw_aEIT7RzYqqn/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "7cd12ab2-758e-44dd-ac4b-7927a0032bf0",
+				"documentId": "91bafc75-c703-4001-ae38-35748d026ce7",
+				"driveFileId": "1_qroto6n9zi4f-brydzw_aeit7rzyqqn",
+				"title": "Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+				"snippet": "SD_07_VAULT_REFERENCIAS g_it, g_dir g_it - g_dir, g_legal (según necesidad) 7.3 Matriz de accesos (LastPass) Shared Folder (LastPass) Acceso típico Grupo(s) Notas 01_CLIENTES/RFC_CLIENTE Admin: IT / Dir; Uso: área asignada g_it, g_dir + (g_tes/g_conta/g_ops según servicio) Prefer",
+				"score": 0.4,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.758904218673706,
+					"semanticScoreNorm": 0.69,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.4,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1_QROtO6N9ZI4F-BryDZw_aEIT7RzYqqn/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "ce0f6f66-109f-4306-8399-abd342316724",
+				"documentId": "91bafc75-c703-4001-ae38-35748d026ce7",
+				"driveFileId": "1_qroto6n9zi4f-brydzw_aeit7rzyqqn",
+				"title": "Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+				"snippet": "e + LastPass). Matriz RACI para captura, aprobación, custodia, consulta y disposición de registros. Reglas mínimas operativas (nomenclatura, inbox, control de cambios). 2.2 Definiciones (resumen) Registro (record): evidencia de una transacción/decisión que debe conservarse (p. ej",
+				"score": 0.39,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.757487952709198,
+					"semanticScoreNorm": 0.69,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.92,
+					"finalScore": 0.39,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1_QROtO6N9ZI4F-BryDZw_aEIT7RzYqqn/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "c1c0c787-40b8-416c-99d3-fcd67f078a1d",
+				"documentId": "91bafc75-c703-4001-ae38-35748d026ce7",
+				"driveFileId": "1_qroto6n9zi4f-brydzw_aeit7rzyqqn",
+				"title": "Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+				"snippet": "Arquitectura de Gestión Documental y Seguridadde la Información Shared Drives + LastPass Alineación práctica con ISO 15489 (Records Management) e ISO 27001 (ISMS) Versión 1.1 | Fecha: 2026-02-28 Cliente: Despacho fiscal (México) | Entregable: Diseño de estructura, roles, accesos ",
+				"score": 0.37,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.750103771686554,
+					"semanticScoreNorm": 0.64,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.91,
+					"finalScore": 0.37,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1_QROtO6N9ZI4F-BryDZw_aEIT7RzYqqn/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "fb22b190-bf47-4ba9-a1aa-4ae8e519343c",
+				"documentId": "91bafc75-c703-4001-ae38-35748d026ce7",
+				"driveFileId": "1_qroto6n9zi4f-brydzw_aeit7rzyqqn",
+				"title": "Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+				"snippet": "SOPs, checklists, formatos, procesos RAP / estrategias / pagos Dirección + Dueños de proceso SD_04_TESORERIA_Y_BANCOS (Virttum) Restringido Operación bancaria y evidencia interna (no clientes) CEP internos, conciliaciones, autorizaciones, cierres Tesorería + Dirección SD_05_LEGAL",
+				"score": 0.36,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7456111311912537,
+					"semanticScoreNorm": 0.61,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.9,
+					"finalScore": 0.36,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1_QROtO6N9ZI4F-BryDZw_aEIT7RzYqqn/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "af135628-905c-4811-b9a9-94a59837107e",
+				"documentId": "91bafc75-c703-4001-ae38-35748d026ce7",
+				"driveFileId": "1_qroto6n9zi4f-brydzw_aeit7rzyqqn",
+				"title": "Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+				"snippet": "QUIDEZ_SOFOM_CAPITAL 05_VENTA_DE_EFECTIVO 01_RECIBOS_FIRMADOS (escaneos) 02_CEP_Y_COMPROBANTES 03_CONTRATOS_INVERSION_PRESTAMO90_FISICO (CONTROL) 01_INVENTARIO_FISICO 02_ESCANEOS99_CIERRES_Y_PAQUETES AAAA-MM_CIERRE_MENSUAL 4.4 SD_02_CLIENTES_ARCHIVO 01_CLIENTES_ARCHIVADOS02_ARCHI",
+				"score": 0.36,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7445123195648193,
+					"semanticScoreNorm": 0.61,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.88,
+					"finalScore": 0.36,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1_QROtO6N9ZI4F-BryDZw_aEIT7RzYqqn/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "fa0f1eb8-2f6f-4be7-9d4e-d5949de5d1c4",
+				"documentId": "0c6268b7-a4e0-42da-a74d-0354552d932a",
+				"driveFileId": "1w0je0jkxkujlllfpjbqunyoarscwwgh-",
+				"title": "Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+				"snippet": "FICAR y resuélvelo en máximo 24 horas. Regla 4 · Nombres consistentes Cada archivo debe poder encontrarse por fecha, RFC, banco, tipo de documento y referencia. Regla 5 · Una sola versión oficial La versión válida es la que está en la ruta oficial del repositorio autorizado. No s",
+				"score": 0.35,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7436984777450562,
+					"semanticScoreNorm": 0.6,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.87,
+					"finalScore": 0.35,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1W0jE0JKxkUjlLlFPjbqUNYoaRsCWwGH-/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "e7d50d01-ad47-4caa-ac6c-5f23768f5afb",
+				"documentId": "91bafc75-c703-4001-ae38-35748d026ce7",
+				"driveFileId": "1_qroto6n9zi4f-brydzw_aeit7rzyqqn",
+				"title": "Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+				"snippet": "026-02-03__ABC010203XX1__BANORTE__CEP__125000__REF123__V1 Ejemplo contrato: 2026-02-10__ABC010203XX1__CONTRATO__RAP__FIRMADO__V1 7. Roles, grupos y matriz de accesos 7.1 Grupos (Google Workspace) Recomendado crear y usar únicamente grupos para asignación de permisos:- g_dir (Dire",
+				"score": 0.34,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7369691133499146,
+					"semanticScoreNorm": 0.56,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.86,
+					"finalScore": 0.34,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1_QROtO6N9ZI4F-BryDZw_aEIT7RzYqqn/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "c5621484-88e9-46b9-a30c-1f2020bc0e8f",
+				"documentId": "0c6268b7-a4e0-42da-a74d-0354552d932a",
+				"driveFileId": "1w0je0jkxkujlllfpjbqunyoarscwwgh-",
+				"title": "Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+				"snippet": "s no nominativas o efectivo viven en 07_SERVICIOS_ESPECIALES/02_ESTRATEGIAS_FISCALES. Si generan contrato o evidencia bancaria, también deben reflejarse en Legal o Bancos y Pagos. Venta de efectivo Siempre debe quedar el recibo firmado escaneado, el CEP o comprobante y, si aplica",
+				"score": 0.25,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7009336352348328,
+					"semanticScoreNorm": 0.34,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.85,
+					"finalScore": 0.25,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1W0jE0JKxkUjlLlFPjbqUNYoaRsCWwGH-/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "c7e59c4e-6969-4baf-9ce2-6e35d8ee34e7",
+				"documentId": "91bafc75-c703-4001-ae38-35748d026ce7",
+				"driveFileId": "1_qroto6n9zi4f-brydzw_aeit7rzyqqn",
+				"title": "Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+				"snippet": "(IDSE/SIPARE/SUA) I I C C R I I I Venta de efectivo: recibo firmado + contrato inversión/préstamo A C R C I C I I Gestión de documentos físicos (inventario) A C R R R C C I Clasificación en 24h (inbox) A C R R R R R I Retención y eliminación (disposición) A C C C C C C I Revisión",
+				"score": 0.24,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6977189779281616,
+					"semanticScoreNorm": 0.32,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.84,
+					"finalScore": 0.24,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1_QROtO6N9ZI4F-BryDZw_aEIT7RzYqqn/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "50b6ec83-0cdc-4040-b0bc-bbb71ebbc30a",
+				"documentId": "0c6268b7-a4e0-42da-a74d-0354552d932a",
+				"driveFileId": "1w0je0jkxkujlllfpjbqunyoarscwwgh-",
+				"title": "Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+				"snippet": "os, autorizaciones, cumplimiento y documentación sensible legal. Si no sabes qué hacer Paso 1: no lo dejes en local; súbelo a Inbox. Paso 2: revisa esta guía y la estructura estándar del cliente. Paso 3: si sigue la duda, pregunta al responsable de proceso o a IT Ops. Paso 4: si ",
+				"score": 0.22,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6931848526000977,
+					"semanticScoreNorm": 0.29,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.82,
+					"finalScore": 0.22,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1W0jE0JKxkUjlLlFPjbqUNYoaRsCWwGH-/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "67d7606e-961f-426c-8626-60a153397a98",
+				"documentId": "91bafc75-c703-4001-ae38-35748d026ce7",
+				"driveFileId": "1_qroto6n9zi4f-brydzw_aeit7rzyqqn",
+				"title": "Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+				"snippet": "íz) 00_INBOX_GENERAL_POR_CLASIFICAR01_CLIENTES_PLANTILLA_CLIENTE (NO USAR COMO CLIENTE)99_INDICES_Y_CATALOGOS 4.3 Plantilla de expediente por cliente (dentro de SD_01_CLIENTES_ACTIVOS/01_CLIENTES) Nombre de carpeta de cliente (obligatorio): RFC_NOMBRECORTO 00_INBOX_POR_CLASIFICAR",
+				"score": 0.13,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6564098000526428,
+					"semanticScoreNorm": 0.06,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.81,
+					"finalScore": 0.13,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Entregable_Arquitectura_SharedDrives_LastPass_ISO15489_ISO27001_Virttum_v1_1 (1).docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1_QROtO6N9ZI4F-BryDZw_aEIT7RzYqqn/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "4965e470-8514-443a-bd00-626361075a56",
+				"documentId": "0c6268b7-a4e0-42da-a74d-0354552d932a",
+				"driveFileId": "1w0je0jkxkujlllfpjbqunyoarscwwgh-",
+				"title": "Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+				"snippet": "cargas y “luego subirlo”. Crear carpetas nuevas fuera de la estructura oficial. Nombrar archivos como “final”, “nuevo”, “bueno” o “actualizado”. Guardar secretos en Drive o compartirlos por chat. Asumir que alguien más lo va a clasificar. Cómo se ve el estándar correcto El archiv",
+				"score": 0.12,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6527513861656189,
+					"semanticScoreNorm": 0.04,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.8,
+					"finalScore": 0.12,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1W0jE0JKxkUjlLlFPjbqUNYoaRsCWwGH-/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "aaa0dabe-febd-4e73-8a65-2bda31bb802a",
+				"documentId": "0c6268b7-a4e0-42da-a74d-0354552d932a",
+				"driveFileId": "1w0je0jkxkujlllfpjbqunyoarscwwgh-",
+				"title": "Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+				"snippet": "SV_MOVIMIENTOS__V1 Tesorería / Automatización Mismo día Continuación · servicios especiales Tipo de documento Ruta final Ejemplo de nombre Responsable SLA Venta de efectivo · recibo firmado SD_01/cliente/07_SERVICIOS_ESPECIALES/05_VENTA_DE_EFECTIVO/01_RECIBOS_FIRMADOS 2026-02-28_",
+				"score": 0.12,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6517237424850464,
+					"semanticScoreNorm": 0.04,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.79,
+					"finalScore": 0.12,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1W0jE0JKxkUjlLlFPjbqUNYoaRsCWwGH-/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "ef9e74fd-f22b-49d7-a7f9-9745f6a5911a",
+				"documentId": "0c6268b7-a4e0-42da-a74d-0354552d932a",
+				"driveFileId": "1w0je0jkxkujlllfpjbqunyoarscwwgh-",
+				"title": "Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+				"snippet": "legar por correo, descarga, escaneo, banco, SAT, proveedor o cliente. Antes de mandarlo a grupos o chats, súbelo al repositorio autorizado. Paso 2. Mándalo a Inbox si todavía no sabes la ruta final Usa 00_INBOX_GENERAL_POR_CLASIFICAR o 00_INBOX_POR_CLASIFICAR del cliente. No lo d",
+				"score": 0.12,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6505293250083923,
+					"semanticScoreNorm": 0.03,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.78,
+					"finalScore": 0.12,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1W0jE0JKxkUjlLlFPjbqUNYoaRsCWwGH-/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "b9a5d4a6-9cbb-45f7-bdf0-2c27fc1ff1c2",
+				"documentId": "0c6268b7-a4e0-42da-a74d-0354552d932a",
+				"driveFileId": "1w0je0jkxkujlllfpjbqunyoarscwwgh-",
+				"title": "Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+				"snippet": "V1 Legal / Operación Mismo día 7. Matriz rápida de clasificación · Contabilidad, nómina y servicios especiales Tipo de documento Ruta final Ejemplo de nombre Responsable SLA Factura emitida SD_01/cliente/05_CONTABILIDAD/04_FACTURAS_EMITIDAS/AAAA/MM 2026-02-28__RFC__FACTURA_EMITID",
+				"score": 0.11,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6478448510169983,
+					"semanticScoreNorm": 0.01,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.77,
+					"finalScore": 0.11,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1W0jE0JKxkUjlLlFPjbqUNYoaRsCWwGH-/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			},
+			{
+				"chunkId": "ca8ba2bb-715a-4299-830f-476e8f795436",
+				"documentId": "0c6268b7-a4e0-42da-a74d-0354552d932a",
+				"driveFileId": "1w0je0jkxkujlllfpjbqunyoarscwwgh-",
+				"title": "Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+				"snippet": "AR Entrada temporal cuando todavía no se define la carpeta final. 01_IDENTIDAD_Y_ALTA Datos del cliente, expediente base, KYC si aplica y referencias de accesos solicitados. 02_LEGAL_Y_CONTRATOS Contrato marco, anexos, autorizaciones y contratos operativos. 03_FISCAL_Y_SAT Declar",
+				"score": 0.1,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6466625928878784,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.76,
+					"finalScore": 0.1,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Virttum_Playbook_Operativo_SharedDrives_LastPass_v1.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1W0jE0JKxkUjlLlFPjbqUNYoaRsCWwGH-/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q09-playbook-lexical"
+			}
+		],
+		"pagination": {
+			"limit": 20,
+			"offset": 0,
+			"returned": 20,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 11,
+			"semanticLatencyMs": 978,
+			"mergeLatencyMs": 4,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 991,
+			"auditLatencyMs": 9
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.55,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

@@ -1,0 +1,553 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T21-49-39-911Z",
+		"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic",
+		"queryId": "q04-telecom",
+		"mode": "semantic",
+		"startedAt": "2026-06-07T21:49:53.286Z",
+		"latencyMs": 968,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": [
+		"Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf"
+	],
+	"request": {
+		"query": "contrato de telecomunicaciones",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"mode": "semantic",
+		"limit": 5,
+		"offset": 0
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic",
+		"query": "contrato de telecomunicaciones",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "9ed39df4-c119-4c03-ad10-13eb7629bb08",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "mobilte CONTRATO MARCO DE PRESTACIÓN DE SERVICIOS DE TELECOMUNICACIONES CELEBRADO ENTRE MBT MÓVIL, S. DE R.L. DE C.V. (“MBT MÓVIL”), REPRESENTADA EN ESTE ACTO POR RICARDO ROMERO JIMÉNEZ, Y DO SOCIAL S.A DE C.V REPRESENTADA EN ESTE ACTO POR JUAN CARLOS RUIZ MARTINEZ (\"CLIENTE\") CO",
+				"score": 0.53,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7745151519775391,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.53,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "c29e30b7-9221-4a89-9acd-e8bdccae266c",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "á estar debidamente firmado por los apoderados de ambas partes. En caso de que el presente Anexo sea sustituido por otro u otros Anexos, siendo el último Anexo el documento vigente para ambas partes. Los servicios que se describen con fecha posterior a la fecha de firma del Anexo",
+				"score": 0.42,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7598166465759277,
+					"semanticScoreNorm": 0.74,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.42,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "153a8c6b-d8fd-414c-807d-22523f9c7df9",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "a telefónica para hacer y recibir llamadas de y hacia números de teléfonos geográficos, no geográficos, fijos y móviles locales, larga distancia nacional, internacional, mundial y números especiales. 1.3 MBT MÓVIL proporcionará la asignación de la numeración (en caso de ser reque",
+				"score": 0.41,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7590104341506958,
+					"semanticScoreNorm": 0.72,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.41,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "44648435-a09e-4c6e-8913-4c88f2b712ee",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "escrito, mediante correo certificado o mensajería privada con acuse de recibo, facsímile o bajo cualquier otro signo inequívoco cuya recepción conste o sea confirmada por escrito por el destinatario. En caso de cambio de domicilio y/o modificación a la denominación social de las ",
+				"score": 0.4,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7572298645973206,
+					"semanticScoreNorm": 0.69,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.4,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "c65fe183-28bb-4ca1-8db6-77298adc4d4b",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "a legislación en materia de telecomunicaciones, MBT MÓVIL podrá rescindir automáticamente el presente contrato sin necesidad de resolución judicial previa y sin responsabilidad alguna para MBT MÓVIL. 10.3 En el supuesto que inmediatamente antecede, el CLIENTE se obliga a reintegr",
+				"score": 0.34,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7494784593582153,
+					"semanticScoreNorm": 0.55,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.34,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "1207960e-a4fe-45e1-b162-a37445c19ef5",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "n la ciudad de México el día 10 de Abril de 2026. MBT MÓVIL RICARDO ROMERO JIMÉNEZ Representante Legal DO SOCIAL JUAN CARLOS RUIZ MARTINEZ Representante Legal mobiltel DETALLE DE SERVICIOS TRONCALES NOMBRE DE LOS\"SITIOS\" *Troncal Sip Empresarial con 5 canales de llamadas entrante",
+				"score": 0.34,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7494457364082336,
+					"semanticScoreNorm": 0.55,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.92,
+					"finalScore": 0.34,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "976b9d53-3598-45cf-b443-42f2acfd4555",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "l corriente en sus pagos y continúe usando el Servicio, el presente contrato se prorrogará de mes en mes, hasta que cualquiera de las partes manifieste por escrito su voluntad de darlo por terminado. En el caso del CLIENTE, éste deberá dar aviso a más tardar el día 20 del mes que",
+				"score": 0.3,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.744087815284729,
+					"semanticScoreNorm": 0.46,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.91,
+					"finalScore": 0.3,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "1c408ed3-bf6a-4b44-be89-9c7082298e4e",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "as partes formarán parte integrante del mismo. Que su domicilio para todos los efectos legales del presente contrato es el ubicado en Avenida Lomas del Valle, Ext. 430, #Ext Int. Piso 2-L5 WS11, Col. Lomas del Valle, San Pedro Garza García, Nuevo León CP 66256 y su Registro Feder",
+				"score": 0.28,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.741124153137207,
+					"semanticScoreNorm": 0.4,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.9,
+					"finalScore": 0.28,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "0ed0c56f-5186-49d1-a8bd-11c2194673b1",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "e Berriozábal, Código Postal 55712, Coacalco, Estado de México d) Que la personalidad y facultades de su apoderado, a la fecha no le han sido modificadas, limitadas ni revocadas en forma alguna. III. Declaran Ambas Partes: a) Que convienen en dejar sin efecto cualquier acuerdo o ",
+				"score": 0.27,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7403455376625061,
+					"semanticScoreNorm": 0.39,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.88,
+					"finalScore": 0.27,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "d0d10230-3217-4c31-bb85-c132a0bcc676",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "n de las facilidades y equipo que se instalen y se le otorguen para la debida prestación de los Servicios ya sean propiedad de MBT MÓVIL o de un tercero con el que MBT MÓVIL tenga celebrado convenio. En caso de que por negligencia o mal uso fueran dañados los equipos, instalacion",
+				"score": 0.26,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7400412559509277,
+					"semanticScoreNorm": 0.38,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.87,
+					"finalScore": 0.26,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "60719507-e05e-4ab4-917f-2cdba04e92a6",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "lo firman por duplicado en la ciudad de México el día 10 de Abril de 2026. MBT MÓVIL DO SOCIAL RICARDO ROMERO JIMÉNEZ Representante Legal JUAN CARLOS RUIZ MARTINEZ Representante Legal mobilte ANEXO A FACTURACIÓN El presente Anexo forma parte integrante del Contrato Marco de Prest",
+				"score": 0.24,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7359507083892822,
+					"semanticScoreNorm": 0.31,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.86,
+					"finalScore": 0.24,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "5b2bfe3d-edc0-434d-9e5c-33b456f883ee",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "o de reventa y comercialización del servicio sin autorización expresa de MBT MÓVIL y sin que se haya cumplido previamente con los requisitos establecidos para dichos efectos por las leyes aplicables. e) Política de uso justo: en caso de que MBT MÓVIL observe un uso excesivo o anó",
+				"score": 0.2,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7313458323478699,
+					"semanticScoreNorm": 0.23,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.85,
+					"finalScore": 0.2,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "559c56a6-7142-4f34-924f-65960ff32c49",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "el CLIENTE continúe sin entregar la información del (los) sitio(s), MBTMÓVIL podrá a partir de ese momento, facturar al CLIENTE el 100% (cien por ciento) mensual del servicio contratado. mobilte 12. TERMINACION Y RESCISION 12.1 EI CLIENTE acuerda que MBT MÓVIL podrá dar por termi",
+				"score": 0.19,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7299259901046753,
+					"semanticScoreNorm": 0.2,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.84,
+					"finalScore": 0.19,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "35e3be57-a5ab-403d-a3c3-f76e5bc3f4fd",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "sus facilidades, línea(s) y/o equipo de telecomunicaciones físico y/o virtual, ya sea a través de sus funcionarios o empleados o por cualquier tercero, que pudieran tener acceso directo o indirecto a las mismas; asimismo, no existirá responsabilidad alguna a cargo de MBT MÓVIL po",
+				"score": 0.19,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7298246622085571,
+					"semanticScoreNorm": 0.2,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.82,
+					"finalScore": 0.19,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "9ac04a9b-d76b-432b-9c69-fcae22af5300",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "to de renta mensual anticipada por la prestación de el o los Servicios conforme al Servicio y los módulos seleccionados y a mes vencido por la prestación de el o los Servicios conforme a los consumos adicionales realizados, de acuerdo a las tarifas descritas en este Anexo. b) El ",
+				"score": 0.17,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7280054688453674,
+					"semanticScoreNorm": 0.17,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.81,
+					"finalScore": 0.17,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "3239c069-6e5d-4a96-a17f-5f152d074729",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "obtenga beneficios directos o indirectos por la prestación del (los) Servicio(s) a terceras personas. c) En caso de que el consumo del CLIENTE sea desmedido de acuerdo al Paquete que haya contratado. d) Política de uso justo: en caso de que MBT MÓVIL observe un uso excesivo o anó",
+				"score": 0.17,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7270177602767944,
+					"semanticScoreNorm": 0.15,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.8,
+					"finalScore": 0.17,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "e9d87a39-ee68-4f29-97c6-d7c43ad23287",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "s cargos impugnados por el CLIENTE y no resueltos a su favor. 5. 5.1 6. INVESTIGACION DE CREDITO EI CLIENTE manifiesta expresamente que la información y documentos que ha proporcionado son verídicos. CONFIDENCIALIDAD 6.1 Las partes tienen y asumen la obligación de guardar el secr",
+				"score": 0.15,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7253097295761108,
+					"semanticScoreNorm": 0.12,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.79,
+					"finalScore": 0.15,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "707cfd85-a51f-4247-bc6b-48b263d84877",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "IL dicho cambio con sesenta (30) días naturales de anticipación. El CLIENTE deberá pagar a MBT MÓVIL por concepto de cambio de domicilio y cargo de instalación el señalado en el Detalle de Servicios. Las adecuaciones y/o canalización que se requiera en el sitio del CLIENTE para i",
+				"score": 0.14,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7242460250854492,
+					"semanticScoreNorm": 0.1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.78,
+					"finalScore": 0.14,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "9a711479-d740-444b-b6e3-2d681f92feaf",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "nimiento podrá en su caso, ser realizado por personal autorizado del tercero. En caso de ser necesario, el CLIENTE conviene en facilitar a MBT MÓVIL el acceso a sus instalaciones bajo su supervisión. MBT MÓVIL procurará programar dichas actividades, en horas que no resulten incon",
+				"score": 0.13,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7225770950317383,
+					"semanticScoreNorm": 0.07,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.77,
+					"finalScore": 0.13,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			},
+			{
+				"chunkId": "050e9f4c-9d58-40ec-aa40-17b0ee54495f",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "indicar el folio fiscal que está pagando, incluyendo el número de referencia de su pago o por cualquier medio, de no hacerlo así MBT MÓVIL lo aplicará al CFDI pendiente de pago con mayor antigüedad. * MBT MÓVIL emitirá el CFDI con complemento para recepción de pagos a más tardar ",
+				"score": 0.13,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7221838235855103,
+					"semanticScoreNorm": 0.06,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.76,
+					"finalScore": 0.13,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-49-39-911Z-q04-telecom-semantic"
+			}
+		],
+		"pagination": {
+			"limit": 20,
+			"offset": 0,
+			"returned": 20,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 9,
+			"semanticLatencyMs": 948,
+			"mergeLatencyMs": 4,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 960,
+			"auditLatencyMs": 8
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 1,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

@@ -1,0 +1,117 @@
+name: Deploy Indexa Mini Backend to Cloud Run DEV
+on:
+    push:
+        branches:
+            - main
+        paths-ignore:
+            - .github/workflows/deploy-prod.yml
+            - README.md
+            - docs/**
+env:
+    PROJECT_ID: ${{ secrets.GCP_PROJECT_ID_DEV }}
+    REGION: ${{ secrets.GCP_REGION_DEV }}
+    SERVICE_NAME: indexa-mini-api
+    MIGRATION_JOB_NAME: indexa-mini-migration
+    INGEST_JOB_NAME: indexa-mini-extract-job
+    EXTRACT_JOB_NAME: indexa-mini-process-job
+    INDEX_JOB_NAME: indexa-mini-index-job
+    GAR_LOCATION: ${{ secrets.GAR_LOCATION }}
+    WIF_PROVIDER: ${{ secrets.WIF_PROVIDER }}
+    WIF_SERVICE_ACCOUNT: ${{ secrets.WIF_SERVICE_ACCOUNT }}
+jobs:
+    deploy:
+        runs-on: ubuntu-latest
+        timeout-minutes: 15
+        permissions:
+            contents: read
+            id-token: write
+        steps:
+            - name: Checkout
+              uses: actions/checkout@v4
+            - name: Setup pnpm
+              uses: pnpm/action-setup@v4
+              with:
+                  version: 10
+
+            - name: Setup Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version: '22'
+                  cache: pnpm
+            - name: Install dependencies
+              run: pnpm install --no-frozen-lockfile
+            - name: Google Auth Zero Trust
+              id: auth
+              uses: google-github-actions/auth@v2
+              with:
+                  workload_identity_provider: ${{ env.WIF_PROVIDER }}
+                  service_account: ${{ env.WIF_SERVICE_ACCOUNT }}
+            - name: Setup Cloud SDK
+              uses: google-github-actions/setup-gcloud@v2
+            - name: Docker Auth
+              run: gcloud auth configure-docker ${{ env.REGION }}-docker.pkg.dev --quiet
+            - name: Build and Push Container
+              run: |
+                  IMAGE_URI="${GAR_LOCATION}:${GITHUB_SHA}"
+
+                  docker build \
+                    -t "${IMAGE_URI}" \
+                    -t "${GAR_LOCATION}:latest" \
+                    .
+
+                  docker push "${IMAGE_URI}"
+                  docker push "${GAR_LOCATION}:latest"
+            - name: Verify compiled entrypoints inside image
+              run: |
+                  IMAGE_URI="${GAR_LOCATION}:${GITHUB_SHA}"
+
+                  docker run --rm --entrypoint sh "${IMAGE_URI}" -c '
+                    test -f dist/apps/api/apps/api/src/main.js
+                    test -f dist/apps/indexing-worker/apps/indexing-worker/src/main.js
+                    echo "Entrypoints OK"
+                  '
+            - name: Update Cloud Run Migration Job
+              run: |
+                  IMAGE_URI="${GAR_LOCATION}:${GITHUB_SHA}"
+
+                  gcloud run jobs update "${MIGRATION_JOB_NAME}" \
+                    --image "${IMAGE_URI}" \
+                    --region "${REGION}" \
+                    --project "${PROJECT_ID}"
+            - name: Run DB Migrations
+              run: |
+                  gcloud run jobs execute "${MIGRATION_JOB_NAME}" \
+                    --region "${REGION}" \
+                    --project "${PROJECT_ID}" \
+                    --wait
+            - name: Update Indexa Worker Jobs
+              run: |
+                  IMAGE_URI="${GAR_LOCATION}:${GITHUB_SHA}"
+
+                  gcloud run jobs update "${INGEST_JOB_NAME}" \
+                    --image "${IMAGE_URI}" \
+                    --region "${REGION}" \
+                    --project "${PROJECT_ID}"
+
+                  gcloud run jobs update "${EXTRACT_JOB_NAME}" \
+                    --image "${IMAGE_URI}" \
+                    --region "${REGION}" \
+                    --project "${PROJECT_ID}"
+
+                  gcloud run jobs update "${INDEX_JOB_NAME}" \
+                    --image "${IMAGE_URI}" \
+                    --region "${REGION}" \
+                    --project "${PROJECT_ID}"
+            - name: Deploy API to Cloud Run
+              uses: google-github-actions/deploy-cloudrun@v2
+              with:
+                  service: ${{ env.SERVICE_NAME }}
+                  region: ${{ env.REGION }}
+                  project_id: ${{ env.PROJECT_ID }}
+                  image: ${{ env.GAR_LOCATION }}:${{ github.sha }}
+            - name: Show Cloud Run URL
+              run: |
+                  gcloud run services describe "${SERVICE_NAME}" \
+                    --region "${REGION}" \
+                    --project "${PROJECT_ID}" \
+                    --format='value(status.url)'

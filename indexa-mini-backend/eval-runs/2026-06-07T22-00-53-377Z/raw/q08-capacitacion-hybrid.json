@@ -1,0 +1,183 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-00-53-377Z",
+		"traceId": "eval-2026-06-07T22-00-53-377Z-q08-capacitacion-hybrid",
+		"queryId": "q08-capacitacion",
+		"mode": "hybrid",
+		"startedAt": "2026-06-07T22:01:09.520Z",
+		"latencyMs": 753,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": [
+		"RECURSOS DE CAPACITACION YE.pdf",
+		"RIEU RECURSOS DE CAPACITACION.pdf"
+	],
+	"request": {
+		"query": "recursos de capacitacion",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "hybrid"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-00-53-377Z-q08-capacitacion-hybrid",
+		"query": "recursos de capacitacion",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "12e33113-c4ed-4155-a419-5dfacbac5e84",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "dominio profundo para el cierre. Análisis funcional 45 h Es crítica para que el practicante entienda problemas reales antes de construir Gestión de tiempos y actividades 40 h 5 Programación 80 h soluciones. Es una competencia transversal diaria; impacta directamente la productivi",
+				"score": 0.53,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6905567646026611,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.53,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q08-capacitacion-hybrid"
+			},
+			{
+				"chunkId": "cb9e768f-904c-4e4c-998c-198abeb722c2",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "Matriz de Competencias Productivas v1 Programa Granja de Pollitos Contexto del programa El programa Granja de Pollitos está diseñado para formar practicantes de ingeniería de software durante un semestre, con una duración aproximada de 130 días hábiles y una dedicación promedio d",
+				"score": 0.52,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6905398368835449,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.52,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q08-capacitacion-hybrid"
+			},
+			{
+				"chunkId": "ef18553c-fdaa-4f9b-a0aa-8f7aa48f9cac",
+				"documentId": "950db92c-c05d-4690-b643-50577823ae0c",
+				"driveFileId": "1mlsaex_lf_ayxigdz9xymothrzn3esvu",
+				"title": "Guía de estudio y plan de implementación para construir una Memory API multi-GPT en 1–2 semanas.docx",
+				"snippet": "ey. [15] Qdrant: payload JSON y filtrado durante la búsqueda (combinable con similitud). [16] SDK JS/TS oficial y paquetes (@qdrant/js-client-rest, etc.). [17] Recursos complementarios en español En muchos casos la documentación oficial está en inglés; cuando no exista versión of",
+				"score": 0.44,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6896013617515564,
+					"semanticScoreNorm": 0.8,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.44,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Guía de estudio y plan de implementación para construir una Memory API multi-GPT en 1–2 semanas.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1mlSaEx_LF_ayxigdZ9xymoTHRzN3Esvu/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q08-capacitacion-hybrid"
+			},
+			{
+				"chunkId": "a26e71c7-0a8f-4676-a09a-1881427b45d9",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "struir o evaluar pantallas simples conectadas a flujos reales. Ayuda a validar adopción, comunicación con usuarios y utilidad real de los entregables. Debe entender componentes, 14 Arquitectura 25 h integraciones y decisiones básicas, sin exigir dominio avanzado. Subtotal por com",
+				"score": 0.33,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6882126331329346,
+					"semanticScoreNorm": 0.52,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.33,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q08-capacitacion-hybrid"
+			},
+			{
+				"chunkId": "644190de-cf30-44ce-8003-9dc8fb9110b4",
+				"documentId": "950db92c-c05d-4690-b643-50577823ae0c",
+				"driveFileId": "1mlsaex_lf_ayxigdz9xymothrzn3esvu",
+				"title": "Guía de estudio y plan de implementación para construir una Memory API multi-GPT en 1–2 semanas.docx",
+				"snippet": "nte. [6] OpenAI (oficial) Qué son GPT Actions y que convierten lenguaje natural en llamadas REST basadas en function calling. [7] Autenticación de Actions (API Key / OAuth) y consideraciones. [8] Notas de producción: sin custom headers, timeout 45s, límites de payload y uso de x-",
+				"score": 0.23,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6870530843734741,
+					"semanticScoreNorm": 0.28,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.23,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Guía de estudio y plan de implementación para construir una Memory API multi-GPT en 1–2 semanas.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1mlSaEx_LF_ayxigdZ9xymoTHRzN3Esvu/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q08-capacitacion-hybrid"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 5,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 7,
+			"semanticLatencyMs": 733,
+			"mergeLatencyMs": 4,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 746,
+			"auditLatencyMs": 9
+		}
+	},
+	"metrics": {
+		"expectedRank": null,
+		"foundInTopK": false,
+		"precisionAtK": 0,
+		"recallAtK": 0,
+		"mrr": 0
+	}
+}

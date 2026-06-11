@@ -1,0 +1,53 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-21-04-233Z",
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q03-uriel-lexical",
+		"queryId": "q03-uriel",
+		"mode": "lexical",
+		"startedAt": "2026-06-07T22:21:09.906Z",
+		"latencyMs": 43,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["Cv_Uriel_ITS 1.pdf"],
+	"request": {
+		"query": "curriculum de Uriel",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "lexical"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q03-uriel-lexical",
+		"query": "curriculum de Uriel",
+		"mode": "lexical",
+		"results": [],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 0,
+			"hasMore": false
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 28,
+			"mergeLatencyMs": 0,
+			"authorizationLatencyMs": 1,
+			"totalLatencyMs": 35,
+			"auditLatencyMs": 6
+		}
+	},
+	"metrics": {
+		"expectedRank": null,
+		"foundInTopK": false,
+		"precisionAtK": 0,
+		"recallAtK": 0,
+		"mrr": 0
+	}
+}

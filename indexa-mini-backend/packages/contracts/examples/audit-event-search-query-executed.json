@@ -1,0 +1,28 @@
+{
+	"eventType": "search.query.executed",
+	"traceId": "trace_search_abc123def456",
+	"correlationId": "corr_search_001_user_xyz",
+	"tenantId": "tenant_virttum_main",
+	"userId": "user_blopez",
+	"timestamp": "2025-11-15T10:00:00.000Z",
+	"payload": {
+		"query": "facturas noviembre 2025 acme",
+		"searchMode": "hybrid",
+		"topK": 10,
+		"filtersApplied": {
+			"fiscalYear": 2025,
+			"category": "factura",
+			"rfc": "ACM950101XY1"
+		},
+		"accessRole": "contabilidad_fiscal",
+		"resultsReturned": 1,
+		"totalHits": 1,
+		"latencyMs": 245,
+		"fromCache": false
+	},
+	"metadata": {
+		"serviceVersion": "0.1.0",
+		"environment": "production",
+		"region": "us-central1"
+	}
+}

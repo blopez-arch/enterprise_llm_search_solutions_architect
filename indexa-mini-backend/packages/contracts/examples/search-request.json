@@ -1,0 +1,17 @@
+{
+"query": "facturas de servicios profesionales Acme 2025",
+"filters": {
+"rfc": "ACM950101XY1",
+"fiscalYear": 2025,
+"category": "factura",
+"areaResponsable": "contabilidad_fiscal"
+},
+"topK": 10,
+"pagination": { "page": 1, "pageSize": 10 },
+"searchMode": "hybrid",
+"accessRole": "contabilidad_fiscal",
+"rerank": { "enabled": true, "maxCandidates": 50 },
+"queryRewrite": { "enabled": false },
+"useCache": true,
+"correlationId": "corr_search_001_user_xyz"
+}

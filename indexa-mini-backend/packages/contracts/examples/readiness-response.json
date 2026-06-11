@@ -1,0 +1,16 @@
+{
+"ready": true,
+"status": "ready",
+"dependencies": [
+{ "name": "postgresql", "status": "healthy", "latencyMs": 5, "lastCheckedAt": "2025-11-15T10:00:00.000Z" },
+{ "name": "redis", "status": "healthy", "latencyMs": 2, "lastCheckedAt": "2025-11-15T10:00:00.000Z" },
+{ "name": "google_drive", "status": "healthy", "latencyMs": 120, "lastCheckedAt": "2025-11-15T10:00:00.000Z" },
+{ "name": "vertex_embeddings", "status": "healthy", "latencyMs": 85, "lastCheckedAt": "2025-11-15T10:00:00.000Z" },
+{ "name": "vertex_vector_search", "status": "healthy", "latencyMs": 45, "lastCheckedAt": "2025-11-15T10:00:00.000Z" },
+{ "name": "pubsub", "status": "healthy", "latencyMs": 15, "lastCheckedAt": "2025-11-15T10:00:00.000Z" },
+{ "name": "contracts", "status": "healthy", "latencyMs": 1, "lastCheckedAt": "2025-11-15T10:00:00.000Z" }
+],
+"version": "0.1.0",
+"timestamp": "2025-11-15T10:00:00.000Z",
+"totalCheckDurationMs": 273
+}

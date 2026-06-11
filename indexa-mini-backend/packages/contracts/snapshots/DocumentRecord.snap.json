@@ -1,0 +1,43 @@
+{
+	"accessPolicy": {
+		"accessRoleTags": "array<string>",
+		"grants": "array<[object Object]>",
+		"isPublicInternal": "boolean"
+	},
+	"chunkCount": "number",
+	"createdAt": "string",
+	"currentVersion": "number",
+	"id": "string",
+	"metadata": {
+		"areaResponsable": "string",
+		"carpeta": "string",
+		"category": "string",
+		"client": {
+			"nombreComercial": "string",
+			"razonSocial": "string",
+			"rfc": "string"
+		},
+		"fiscalPeriod": {
+			"month": "number",
+			"periodLabel": "string",
+			"quarter": "number",
+			"year": "number"
+		},
+		"mimeType": "string",
+		"tags": "array<string>"
+	},
+	"processingStatus": "string",
+	"source": {
+		"checksum": "string",
+		"checksumAlgorithm": "string",
+		"driveFileId": "string",
+		"driveModifiedTime": "string",
+		"drivePath": "string",
+		"fileName": "string",
+		"mimeType": "string",
+		"sizeBytes": "number",
+		"webViewLink": "string"
+	},
+	"updatedAt": "string",
+	"versions": "array<empty>"
+}

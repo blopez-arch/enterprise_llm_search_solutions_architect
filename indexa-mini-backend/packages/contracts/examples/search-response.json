@@ -1,0 +1,43 @@
+{
+"hits": [
+{
+"documentId": "doc_01HXYZ1234567890ABCDEF",
+"chunkId": "chk_01READY000000000000",
+"snippet": "...servicios profesionales de asesoría fiscal correspondiente al mes de noviembre 2025...",
+"score": {
+"semanticScore": 0.92,
+"lexicalScore": 0.78,
+"metadataScore": 0.95,
+"recencyScore": 0.88,
+"accessScore": 1.0,
+"rerankScore": 0.91,
+"finalScore": 0.91
+},
+"metadata": {
+"category": "factura",
+"rfc": "ACM950101XY1",
+"razonSocial": "Acme Corporation S.A. de C.V.",
+"fiscalYear": 2025,
+"periodLabel": "Noviembre 2025",
+"areaResponsable": "contabilidad_fiscal",
+"carpeta": "/Clientes/Acme Corp/Fiscal 2025/Facturas",
+"mimeType": "application/pdf",
+"fileName": "FACTURA-001-2025.pdf",
+"pageOrSection": "Página 1 - Conceptos"
+},
+"sourcePath": "/Clientes/Acme Corp/Fiscal 2025/Facturas/FACTURA-001-2025.pdf",
+"driveLink": "https://drive.google.com/file/d/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgVE2upms/view",
+"pageOrSection": "Página 1"
+}
+],
+"totalHits": 1,
+"page": 1,
+"pageSize": 10,
+"hasNextPage": false,
+"searchMode": "hybrid",
+"fromCache": false,
+"traceId": "trace_search_abc123def456",
+"correlationId": "corr_search_001_user_xyz",
+"latencyMs": 245,
+"timestamp": "2025-11-15T10:00:00.000Z"
+}

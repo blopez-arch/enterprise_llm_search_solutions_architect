@@ -1,0 +1,56 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-00-53-377Z",
+		"traceId": "eval-2026-06-07T22-00-53-377Z-q08-capacitacion-lexical",
+		"queryId": "q08-capacitacion",
+		"mode": "lexical",
+		"startedAt": "2026-06-07T22:01:07.977Z",
+		"latencyMs": 14,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": [
+		"RECURSOS DE CAPACITACION YE.pdf",
+		"RIEU RECURSOS DE CAPACITACION.pdf"
+	],
+	"request": {
+		"query": "recursos de capacitacion",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "lexical"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-00-53-377Z-q08-capacitacion-lexical",
+		"query": "recursos de capacitacion",
+		"mode": "lexical",
+		"results": [],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 0,
+			"hasMore": false
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 3,
+			"mergeLatencyMs": 0,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 6,
+			"auditLatencyMs": 3
+		}
+	},
+	"metrics": {
+		"expectedRank": null,
+		"foundInTopK": false,
+		"precisionAtK": 0,
+		"recallAtK": 0,
+		"mrr": 0
+	}
+}

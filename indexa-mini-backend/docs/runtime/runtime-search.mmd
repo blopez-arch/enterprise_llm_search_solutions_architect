@@ -1,0 +1,34 @@
+sequenceDiagram
+    autonumber
+    participant User as User
+    participant FE as Frontend
+    participant API as Search API
+    participant Auth as Google Identity
+    participant DB as PostgreSQL
+    participant Cache as Query Cache
+    participant VertexEmb as Vertex AI Embeddings
+    participant VSearch as Vertex AI Vector Search
+    participant Ops as Audit/Analytics
+
+    User->>FE: submit query + filters
+    FE->>API: POST /search
+    API->>Auth: validate identity/session
+    Auth-->>API: google subject / tenant context
+    API->>DB: load user, permissions, filter metadata
+    API->>API: normalize query and build filter_set_hash/user_scope_hash
+    API->>Cache: lookup semantic query cache
+    alt cache hit
+        Cache-->>API: cached response allowed for same user scope
+    else cache miss
+        API->>VertexEmb: generate query embedding
+        VertexEmb-->>API: query vector at runtime
+        API->>VSearch: vector search with index metadata filters
+        VSearch-->>API: candidate vector ids + semantic scores
+        API->>DB: hydrate candidates, apply permissions and metadata filters
+        API->>API: score, prepare rerank, assemble snippets
+        API->>DB: persist query, candidates, results, response hash
+        API->>Cache: write safe cache entry
+    end
+    API->>Ops: audit search + latency + cache hit/miss
+    API-->>FE: top K results with snippet, metadata, score, Drive link
+    FE-->>User: render searchable evidence

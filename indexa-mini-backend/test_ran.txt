@@ -1,0 +1,79 @@
+benjamin@benjamin-Inspiron-16-5640:~/Projects/indexa-mini-backend$ pnpm start:ingestion-worker
+$ nest start ingestion-worker
+(node:75356) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[Nest] 75356  - 06/07/2026, 2:29:13 PM     LOG [NestFactory] Starting Nest application...
+[Nest] 75356  - 06/07/2026, 2:29:13 PM     LOG [InstanceLoader] DatabaseModule dependencies initialized +5ms
+[Nest] 75356  - 06/07/2026, 2:29:13 PM     LOG [InstanceLoader] IngestionWorkerModule dependencies initialized +0ms
+[Nest] 75356  - 06/07/2026, 2:29:13 PM     LOG [DatabaseService] Database connected
+[Nest] 75356  - 06/07/2026, 2:29:13 PM     LOG [IngestionService] Object(4) {
+  message: 'job.started',
+  correlationId: 'd0bf63e9-b56c-404c-a7b3-58f9050c1471',
+  driveId: '0AJz8qxz4CqI6Uk9PVA',
+  sharedDriveId: 'a754000f-16ab-4451-b6c9-42e7c70a32c2'
+}
+[Nest] 75356  - 06/07/2026, 2:29:14 PM     LOG [IngestionService] Object(3) {
+  message: 'job.finished',
+  correlationId: 'd0bf63e9-b56c-404c-a7b3-58f9050c1471',
+  counters: {
+    discovered: 31,
+    created: 8,
+    updated: 4,
+    unchanged: 19,
+    failed: 0
+  }
+}
+[Nest] 75356  - 06/07/2026, 2:29:14 PM     LOG [DatabaseService] Database disconnected
+benjamin@benjamin-Inspiron-16-5640:~/Projects/indexa-mini-backend$ pnpm start:processing-worker
+$ nest start processing-worker
+[Nest] 75632  - 06/07/2026, 2:29:40 PM     LOG [NestFactory] Starting Nest application...
+[Nest] 75632  - 06/07/2026, 2:29:40 PM     LOG [InstanceLoader] ProcessingWorkerModule dependencies initialized +5ms
+[Nest] 75632  - 06/07/2026, 2:29:40 PM     LOG [InstanceLoader] DatabaseModule dependencies initialized +0ms
+[Nest] 75632  - 06/07/2026, 2:29:40 PM     LOG [DatabaseService] Database connected
+[Nest] 75632  - 06/07/2026, 2:29:41 PM     LOG [ProcessingWorker] [3c4ce299-19aa-41fb-b476-4b4083a7d6fc] Starting processing pipeline
+(node:75632) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[Nest] 75632  - 06/07/2026, 2:29:41 PM     LOG [ProcessingWorker] [3c4ce299-19aa-41fb-b476-4b4083a7d6fc] Found 8 files to process
+[Nest] 75632  - 06/07/2026, 2:30:47 PM    WARN [ProcessingWorker] [3c4ce299-19aa-41fb-b476-4b4083a7d6fc] Skipping Acta Consititivia Publy Internacional.pdf: not_readable
+[Nest] 75632  - 06/07/2026, 2:30:55 PM    WARN [ProcessingWorker] [3c4ce299-19aa-41fb-b476-4b4083a7d6fc] Skipping Presentacion_Ejecutiva_Sistema_Operativo_Documental_Virttum.pptx: extracted
+[Nest] 75632  - 06/07/2026, 2:30:58 PM     LOG [ProcessingWorker] [3c4ce299-19aa-41fb-b476-4b4083a7d6fc] Processing complete: 6 processed, 80 chunks created, 2 skipped, 0 failed
+[Nest] 75632  - 06/07/2026, 2:30:58 PM     LOG [DatabaseService] Database disconnected
+benjamin@benjamin-Inspiron-16-5640:~/Projects/indexa-mini-backend$ pnpm start:indexing-worker
+$ nest start indexing-worker
+[Nest] 77474  - 06/07/2026, 2:34:52 PM     LOG [NestFactory] Starting Nest application...
+[Nest] 77474  - 06/07/2026, 2:34:52 PM     LOG [InstanceLoader] IndexingWorkerModule dependencies initialized +4ms
+[Nest] 77474  - 06/07/2026, 2:34:52 PM     LOG [InstanceLoader] DatabaseModule dependencies initialized +0ms
+[Nest] 77474  - 06/07/2026, 2:34:52 PM     LOG [DatabaseService] Database connected
+[Nest] 77474  - 06/07/2026, 2:34:53 PM     LOG [IndexingWorker] [e8835ffa-f089-4891-b057-fcd55dea559d] Starting indexing pipeline: model=gemini-embedding-001, dim=3072, index=7269929101413056512, batch=100
+[Nest] 77474  - 06/07/2026, 2:34:53 PM     LOG [IndexingWorker] Ready chunks selected for embedding/indexing {"candidateChunks":207,"excludedAlreadyIndexedBeforeBatch":127,"selectedForEmbeddingOrIndexing":80,"batchSize":100}
+[Nest] 77474  - 06/07/2026, 2:34:53 PM     LOG [IndexingWorker] Starting embedding batch {"batchRunId":"e0ff0b36-6887-4830-8fc9-234ac738be51","chunkCount":80}
+[Nest] 77474  - 06/07/2026, 2:34:58 PM     LOG [IndexingWorker] Embedding batch completed {"batchRunId":"e0ff0b36-6887-4830-8fc9-234ac738be51","totalChunks":80,"generated":80,"cacheHits":0,"failed":0,"durationMs":5822,"avgLatencyMs":73,"totalTokens":80}
+[Nest] 77474  - 06/07/2026, 2:34:58 PM     LOG [IndexingWorker] [e8835ffa-f089-4891-b057-fcd55dea559d] Embeddings: 80 generated, 0 cached, 0 failed
+[Nest] 77474  - 06/07/2026, 2:34:59 PM     LOG [IndexingWorker] [e8835ffa-f089-4891-b057-fcd55dea559d] Indexable embeddings {"generatedEmbeddings":80,"cachedEmbeddings":0,"indexableFromGenerated":80,"indexableFromCache":0,"alreadyIndexed":0,"missingContext":0}
+[Nest] 77474  - 06/07/2026, 2:34:59 PM     LOG [IndexingWorker] [e8835ffa-f089-4891-b057-fcd55dea559d] Loaded 80 chunk contexts for 80 indexable chunks
+[Nest] 77474  - 06/07/2026, 2:34:59 PM     LOG [IndexingWorker] Starting vector sync {"correlationId":"e8835ffa-f089-4891-b057-fcd55dea559d","indexingRunId":"b0a0d6fa-f97d-46dd-a0d2-d295e60a19e7","totalResults":80,"indexResourceName":"projects/1040219671032/locations/us-central1/indexes/7269929101413056512"}
+[Nest] 77474  - 06/07/2026, 2:34:59 PM     LOG [IndexingWorker] Vector sync indexable embeddings {"correlationId":"e8835ffa-f089-4891-b057-fcd55dea559d","generatedEmbeddings":80,"cachedEmbeddings":0,"indexableFromGenerated":80,"indexableFromCache":0}
+[Nest] 77474  - 06/07/2026, 2:34:59 PM     LOG [IndexingWorker] Vector sync preparation summary {"correlationId":"e8835ffa-f089-4891-b057-fcd55dea559d","generatedEmbeddings":80,"cachedEmbeddings":0,"indexableFromGenerated":80,"indexableFromCache":0,"alreadyIndexed":0,"missingContext":0,"prepared":80}
+[Nest] 77474  - 06/07/2026, 2:35:07 PM     LOG [IndexingWorker] Vector sync completed {"correlationId":"e8835ffa-f089-4891-b057-fcd55dea559d","indexingRunId":"b0a0d6fa-f97d-46dd-a0d2-d295e60a19e7","indexed":80,"skippedAlreadyIndexed":0,"staleMarked":0,"removed":0,"failed":0,"durationMs":8153,"embeddingMetrics":{"totalChunks":80,"generated":80,"cacheHits":0,"failed":0,"durationMs":5822,"avgLatencyMs":73,"totalTokens":80}}
+[Nest] 77474  - 06/07/2026, 2:35:07 PM     LOG [IndexingWorker] [e8835ffa-f089-4891-b057-fcd55dea559d] Vector sync: 80 indexed, 0 skipped, 0 stale, 0 removed, 0 failed, duration=8153ms
+[Nest] 77474  - 06/07/2026, 2:35:07 PM     LOG [IndexingWorker] [e8835ffa-f089-4891-b057-fcd55dea559d] Indexing worker finished successfully.
+[Nest] 77474  - 06/07/2026, 2:35:07 PM     LOG [DatabaseService] Database disconnected
+benjamin@benjamin-Inspiron-16-5640:~/Projects/indexa-mini-backend$ pnpm start:indexing-worker
+$ nest start indexing-worker
+[Nest] 77987  - 06/07/2026, 2:36:17 PM     LOG [NestFactory] Starting Nest application...
+[Nest] 77987  - 06/07/2026, 2:36:17 PM     LOG [InstanceLoader] IndexingWorkerModule dependencies initialized +4ms
+[Nest] 77987  - 06/07/2026, 2:36:17 PM     LOG [InstanceLoader] DatabaseModule dependencies initialized +1ms
+[Nest] 77987  - 06/07/2026, 2:36:17 PM     LOG [DatabaseService] Database connected
+[Nest] 77987  - 06/07/2026, 2:36:17 PM     LOG [IndexingWorker] [672a4406-a74b-43ab-8682-06ea044743a8] Starting indexing pipeline: model=gemini-embedding-001, dim=3072, index=7269929101413056512, batch=100
+[Nest] 77987  - 06/07/2026, 2:36:18 PM     LOG [IndexingWorker] Ready chunks selected for embedding/indexing {"candidateChunks":207,"excludedAlreadyIndexedBeforeBatch":207,"selectedForEmbeddingOrIndexing":0,"batchSize":100}
+[Nest] 77987  - 06/07/2026, 2:36:18 PM     LOG [IndexingWorker] No chunks ready for embedding
+[Nest] 77987  - 06/07/2026, 2:36:18 PM     LOG [IndexingWorker] [672a4406-a74b-43ab-8682-06ea044743a8] Embeddings: 0 generated, 0 cached, 0 failed
+[Nest] 77987  - 06/07/2026, 2:36:18 PM     LOG [IndexingWorker] [672a4406-a74b-43ab-8682-06ea044743a8] Indexable embeddings {"generatedEmbeddings":0,"cachedEmbeddings":0,"indexableFromGenerated":0,"indexableFromCache":0,"alreadyIndexed":0,"missingContext":0}
+[Nest] 77987  - 06/07/2026, 2:36:18 PM     LOG [IndexingWorker] [672a4406-a74b-43ab-8682-06ea044743a8] Loaded 0 chunk contexts for 0 indexable chunks
+[Nest] 77987  - 06/07/2026, 2:36:18 PM     LOG [IndexingWorker] Starting vector sync {"correlationId":"672a4406-a74b-43ab-8682-06ea044743a8","indexingRunId":"21c3cd05-165d-4362-b427-b6b22106a8a2","totalResults":0,"indexResourceName":"projects/1040219671032/locations/us-central1/indexes/7269929101413056512"}
+[Nest] 77987  - 06/07/2026, 2:36:18 PM     LOG [IndexingWorker] Vector sync indexable embeddings {"correlationId":"672a4406-a74b-43ab-8682-06ea044743a8","generatedEmbeddings":0,"cachedEmbeddings":0,"indexableFromGenerated":0,"indexableFromCache":0}
+[Nest] 77987  - 06/07/2026, 2:36:18 PM     LOG [IndexingWorker] Vector sync preparation summary {"correlationId":"672a4406-a74b-43ab-8682-06ea044743a8","generatedEmbeddings":0,"cachedEmbeddings":0,"indexableFromGenerated":0,"indexableFromCache":0,"alreadyIndexed":0,"missingContext":0,"prepared":0}
+[Nest] 77987  - 06/07/2026, 2:36:18 PM     LOG [IndexingWorker] Vector sync completed {"correlationId":"672a4406-a74b-43ab-8682-06ea044743a8","indexingRunId":"21c3cd05-165d-4362-b427-b6b22106a8a2","indexed":0,"skippedAlreadyIndexed":0,"staleMarked":0,"removed":0,"failed":0,"durationMs":14,"embeddingMetrics":{"totalChunks":0,"generated":0,"cacheHits":0,"failed":0,"durationMs":166,"avgLatencyMs":0,"totalTokens":0}}
+[Nest] 77987  - 06/07/2026, 2:36:18 PM     LOG [IndexingWorker] [672a4406-a74b-43ab-8682-06ea044743a8] Vector sync: 0 indexed, 0 skipped, 0 stale, 0 removed, 0 failed, duration=14ms
+[Nest] 77987  - 06/07/2026, 2:36:18 PM     LOG [IndexingWorker] [672a4406-a74b-43ab-8682-06ea044743a8] Indexing worker finished successfully.
+[Nest] 77987  - 06/07/2026, 2:36:18 PM     LOG [DatabaseService] Database disconnected

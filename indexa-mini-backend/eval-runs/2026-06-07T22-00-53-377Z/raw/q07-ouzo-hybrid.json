@@ -1,0 +1,181 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-00-53-377Z",
+		"traceId": "eval-2026-06-07T22-00-53-377Z-q07-ouzo-hybrid",
+		"queryId": "q07-ouzo",
+		"mode": "hybrid",
+		"startedAt": "2026-06-07T22:01:07.963Z",
+		"latencyMs": 819,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["OUZO CONSTRUCCION.pdf"],
+	"request": {
+		"query": "OUZO construccion constancia",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "hybrid"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-00-53-377Z-q07-ouzo-hybrid",
+		"query": "OUZO construccion constancia",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "23a8c62e-3e52-412c-acc2-d0dffe2cf375",
+				"documentId": "8774fb1e-399a-4ac6-a704-260c2cb7d668",
+				"driveFileId": "1sb2ehsljn3zzlsboc7cixrbatm8ojw3o",
+				"title": "OUZO CONSTRUCCION.pdf",
+				"snippet": "CÉDULA DE IDENTIFICACIÓN FISCAL Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA OCO171108S39 Registro Federal de Contribuyentes OUZO CONSTRUCCION Nombre, denominación o razón social idCIF: 17120216982 VALIDA TU INFORMACIÓN FISCAL CONSTA",
+				"score": 0.53,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7350175380706787,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.53,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/OUZO CONSTRUCCION.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1sB2ehSLJn3ZzLsBoC7CIXRBatm8ojw3o/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q07-ouzo-hybrid"
+			},
+			{
+				"chunkId": "a1607580-d6ae-40cc-9c52-0c627c7665f6",
+				"documentId": "8774fb1e-399a-4ac6-a704-260c2cb7d668",
+				"driveFileId": "1sb2ehsljn3zzlsboc7cixrbatm8ojw3o",
+				"title": "OUZO CONSTRUCCION.pdf",
+				"snippet": "S Nombre del Municipio o Demarcación Territorial: QUERETARO Entre Calle: LIBRAMIENTO NORTE DE QUERETARO Actividades Económicas: Página [1] de [3] Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA Contacto Av. Hidalgo 77, col. Guerrero, C.",
+				"score": 0.18,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6566218137741089,
+					"semanticScoreNorm": 0.14,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.18,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/OUZO CONSTRUCCION.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1sB2ehSLJn3ZzLsBoC7CIXRBatm8ojw3o/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q07-ouzo-hybrid"
+			},
+			{
+				"chunkId": "172a4a9f-d5b7-4324-ace6-5a8d7969dd9e",
+				"documentId": "ffa525a6-49dc-466e-8114-6ca1052629ff",
+				"driveFileId": "13wdzb3y9e_n7lbq3kb0u2g48q9syexpq",
+				"title": "SCC1806264W7_v8_ADN Hub Qro - Conexos â__â__ï¸_.docx",
+				"snippet": "✅✝️ Empresa Validada por Padre al 100% (excepto branding) Generales de la Empresa Información básica de la empresa Nombre Comercial: SERVICIOS DE COMERCIALIZACION Y CONEXOS DEL PACIFICO Slogan: Structure That Powers Progress RFC: SCC1806264W7 Razón Social: SERVICIOS DE COMERCIALI",
+				"score": 0.15,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6506471633911133,
+					"semanticScoreNorm": 0.07,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.15,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/SCC1806264W7_v8_ADN Hub Qro - Conexos â__â__ï¸_.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/13wDzb3y9e_N7lbQ3Kb0U2G48Q9SYExPQ/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q07-ouzo-hybrid"
+			},
+			{
+				"chunkId": "a85a32fd-7685-44fd-89e7-63a1a9835908",
+				"documentId": "950db92c-c05d-4690-b643-50577823ae0c",
+				"driveFileId": "1mlsaex_lf_ayxigdz9xymothrzn3esvu",
+				"title": "Guía de estudio y plan de implementación para construir una Memory API multi-GPT en 1–2 semanas.docx",
+				"snippet": "i conectas a GPT Actions): importar OpenAPI confirmar que search no pide confirmación si x-openai-isConsequential: false [1] [1] [2] [29] https://developers.openai.com/api/docs/actions/production https://developers.openai.com/api/docs/actions/production [3] [9] [23] [28] https://",
+				"score": 0.14,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6472628116607666,
+					"semanticScoreNorm": 0.04,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.14,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Guía de estudio y plan de implementación para construir una Memory API multi-GPT en 1–2 semanas.docx",
+					"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+				},
+				"driveUrl": "https://docs.google.com/document/d/1mlSaEx_LF_ayxigdZ9xymoTHRzN3Esvu/edit?usp=drivesdk&ouid=101449640734877749247&rtpof=true&sd=true",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q07-ouzo-hybrid"
+			},
+			{
+				"chunkId": "e4c62d2d-4368-4015-8853-9d8839417baa",
+				"documentId": "5604cad4-eb16-4108-95f8-6b8009476008",
+				"driveFileId": "1bmdg2mfdbpckzuceeduzy9z5-_t6t_ni",
+				"title": "CONSTANCIA 2025.pdf",
+				"snippet": "al mensual de ISR. Régimen Simplificado de Confianza. Pago definitivo mensual de IVA. Régimen Simplificado de Confianza. A más tardar el día 17 del mes inmediato posterior al periodo que corresponda. 01/01/2022 Sus datos personales son incorporados y protegidos en los sistemas de",
+				"score": 0.13,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6467598676681519,
+					"semanticScoreNorm": 0.03,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.13,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CONSTANCIA 2025.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1bmdG2mfDbpckZUCeeDuzy9z5-_T6t_Ni/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q07-ouzo-hybrid"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 5,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 11,
+			"semanticLatencyMs": 797,
+			"mergeLatencyMs": 4,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 810,
+			"auditLatencyMs": 8
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.4,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

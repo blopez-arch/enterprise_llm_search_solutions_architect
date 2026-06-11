@@ -1,0 +1,42 @@
+flowchart LR
+    fe["Frontend"]
+
+    subgraph api["Container: Search API Cloud Run - Componentes"]
+        auth_guard["AuthSessionGuard\nValida Google identity, sesión y tenant"]
+        contract_validator["ContractValidator\nValida request/response con @indexa/contracts"]
+        query_normalizer["QueryNormalizer\nSanitiza, normaliza idioma y calcula query_hash"]
+        filter_builder["FilterBuilder\nConstruye filtros cliente/tipo/ejercicio/permisos"]
+        query_cache["SemanticQueryCacheService\nCache key = query + filtros + user_scope_hash"]
+        embedding_client["QueryEmbeddingClient\nLlama Vertex AI Embeddings"]
+        vector_client["VectorSearchClient\nConsulta Vertex AI Vector Search"]
+        permission_filter["MetadataPermissionFilter\nCruza candidatos contra PostgreSQL y permisos efectivos"]
+        scoring["ScoringService\nSemantic score + metadata score + señales baseline"]
+        rerank_prep["RerankPreparationService\nPrepara top K para reranking P1/P2"]
+        response_assembler["SearchResponseAssembler\nSnippet, metadata, score, link Drive, empty state"]
+        audit_publisher["AuditAnalyticsPublisher\nAudit events, search analytics, latency"]
+        error_mapper["SafeErrorMapper\nErrores controlados sin datos sensibles"]
+        repos["Repositories Prisma\nUsers, sessions, filters, documents, chunks, results, audit"]
+    end
+
+    pg[("PostgreSQL")]
+    cache[("Redis opcional")]
+    vertex_embed["Vertex AI Embeddings"]
+    vertex_search["Vertex AI Vector Search"]
+    ops["Cloud Logging / Monitoring"]
+
+    fe --> contract_validator --> auth_guard --> query_normalizer --> filter_builder --> query_cache
+    query_cache -->|hit| response_assembler
+    query_cache -->|miss| embedding_client --> vertex_embed
+    embedding_client --> vector_client --> vertex_search
+    vector_client --> permission_filter --> scoring --> rerank_prep --> response_assembler
+    response_assembler --> contract_validator
+    auth_guard --> repos
+    filter_builder --> repos
+    permission_filter --> repos
+    scoring --> repos
+    query_cache --> cache
+    query_cache --> repos
+    response_assembler --> repos
+    audit_publisher --> repos
+    audit_publisher --> ops
+    error_mapper --> ops

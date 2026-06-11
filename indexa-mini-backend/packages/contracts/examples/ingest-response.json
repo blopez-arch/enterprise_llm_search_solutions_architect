@@ -1,0 +1,7 @@
+{
+	"correlationId": "corr_ingest_req_001_user_xyz",
+	"accepted": true,
+	"jobRunIds": ["job_01DISC000000000001", "job_01DISC000000000002"],
+	"totalDocumentsTargeted": 47,
+	"respondedAt": "2025-11-15T08:00:01.000Z"
+}

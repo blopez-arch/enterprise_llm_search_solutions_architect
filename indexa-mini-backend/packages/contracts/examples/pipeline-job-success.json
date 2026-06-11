@@ -1,0 +1,21 @@
+{
+"jobRunId": "job_01SUCCESS000000000",
+"correlationId": "corr_01DISC0000000000000",
+"tenantId": "tenant_virttum_main",
+"jobType": "discovery",
+"status": "SUCCEEDED",
+"queuedAt": "2025-11-15T08:00:00.000Z",
+"startedAt": "2025-11-15T08:00:05.000Z",
+"completedAt": "2025-11-15T08:05:30.000Z",
+"counters": {
+"total": 150,
+"processed": 142,
+"failed": 3,
+"skipped": 5,
+"retried": 0
+},
+"actor": "indexa-ingestion-worker-abc123",
+"integration": "google_drive",
+"attemptNumber": 1,
+"maxAttempts": 3
+}

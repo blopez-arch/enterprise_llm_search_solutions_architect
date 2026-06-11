@@ -1,0 +1,10 @@
+{
+	"actor": "string",
+	"correlationId": "string",
+	"documentId": "string",
+	"fromStatus": "string",
+	"jobRunId": "string",
+	"reason": "string",
+	"toStatus": "string",
+	"transitionedAt": "string"
+}

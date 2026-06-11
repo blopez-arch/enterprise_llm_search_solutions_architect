@@ -1,0 +1,189 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-21-04-233Z",
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q11-roi-pollitos-hybrid",
+		"queryId": "q11-roi-pollitos",
+		"mode": "hybrid",
+		"startedAt": "2026-06-07T22:21:24.786Z",
+		"latencyMs": 742,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["Modelo de ROI Granja de Pollitos.pdf"],
+	"request": {
+		"query": "modelo de ROI granja de pollitos",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "hybrid"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q11-roi-pollitos-hybrid",
+		"query": "modelo de ROI granja de pollitos",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "5b3a3663-9e60-42e0-8471-8d34a5350778",
+				"documentId": "8376eb22-0164-49dd-8c9a-a7195c271c7b",
+				"driveFileId": "1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw",
+				"title": "Modelo de ROI Granja de Pollitos.pdf",
+				"snippet": "<b>Modelo</b> de <b>ROI</b> del programa <b>Granja</b> de <b>Pollitos</b>\nv1\n1. Propósito del <b>modelo</b>\nEl <b>Modelo</b> de <b>ROI</b> del programa <b>Granja</b> de <b>Pollitos</b> tiene como ... potencialmente contratable;\n3. generación de activos reutilizables para el negocio.\nEl <b>modelo</b> busca responder una pregunta central para dirección:\n¿Qué valor real o potencial",
+				"score": 0.78,
+				"scoreBreakdown": {
+					"lexicalScore": 0.07863457500934601,
+					"lexicalScoreNorm": 1,
+					"semanticScore": 0.8357371091842651,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.78,
+					"sources": ["lexical", "semantic"]
+				},
+				"metadata": {
+					"documentType": "Modelo de ROI Granja de Pollitos.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo de ROI Granja de Pollitos.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q11-roi-pollitos-hybrid"
+			},
+			{
+				"chunkId": "45ed9709-7c2a-4518-b02a-fdf56f80fb66",
+				"documentId": "8376eb22-0164-49dd-8c9a-a7195c271c7b",
+				"driveFileId": "1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw",
+				"title": "Modelo de ROI Granja de Pollitos.pdf",
+				"snippet": "estratégico o de talento generado.\n21. Conclusión\nEl <b>Modelo</b> de <b>ROI</b> de <b>Granja</b> de <b>Pollitos</b> debe permitir que el programa se defienda con evidencia",
+				"score": 0.44,
+				"scoreBreakdown": {
+					"lexicalScore": 0.02500000037252903,
+					"lexicalScoreNorm": 0.32,
+					"semanticScore": 0.7915536165237427,
+					"semanticScoreNorm": 0.59,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.44,
+					"sources": ["lexical", "semantic"]
+				},
+				"metadata": {
+					"documentType": "Modelo de ROI Granja de Pollitos.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo de ROI Granja de Pollitos.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q11-roi-pollitos-hybrid"
+			},
+			{
+				"chunkId": "7e4f45da-2554-4525-8588-88424f0f4c72",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "Modelo operativo del programa Granja de Pollitos v1 1. Principio rector del modelo El programa Granja de Pollitos debe operar como un sistema de formación productiva, no como un curso académico. El practicante inicia en nivel 0, sin experiencia práctica suficiente, y avanza progr",
+				"score": 0.29,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7717838287353516,
+					"semanticScoreNorm": 0.41,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.29,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q11-roi-pollitos-hybrid"
+			},
+			{
+				"chunkId": "cb9e768f-904c-4e4c-998c-198abeb722c2",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "Matriz de Competencias Productivas v1 Programa Granja de Pollitos Contexto del programa El programa Granja de Pollitos está diseñado para formar practicantes de ingeniería de software durante un semestre, con una duración aproximada de 130 días hábiles y una dedicación promedio d",
+				"score": 0.16,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.737105131149292,
+					"semanticScoreNorm": 0.09,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.16,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q11-roi-pollitos-hybrid"
+			},
+			{
+				"chunkId": "e1db6a11-10fc-4ca8-9372-9a1bad0b01a9",
+				"documentId": "8376eb22-0164-49dd-8c9a-a7195c271c7b",
+				"driveFileId": "1rqewgl2yykkimhue_v_sdgdo8ap0njhw",
+				"title": "Modelo de ROI Granja de Pollitos.pdf",
+				"snippet": "a y no solo con intención. La alta dirección no debe recibir únicamente una lista de temas aprendidos. Debe recibir una historia clara de inversión, avance, entregables, valor y talento desarrollado. El programa será más sólido si cada generación puede responder estas preguntas: ",
+				"score": 0.15,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.735938310623169,
+					"semanticScoreNorm": 0.08,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.15,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo de ROI Granja de Pollitos.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1RqeWgL2YykkimHUE_V_SDGDo8Ap0njhw/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q11-roi-pollitos-hybrid"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 5,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 40,
+			"semanticLatencyMs": 720,
+			"mergeLatencyMs": 4,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 733,
+			"auditLatencyMs": 9
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.6,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

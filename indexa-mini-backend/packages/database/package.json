@@ -1,0 +1,46 @@
+{
+	"name": "@indexa/database",
+	"version": "0.1.0",
+	"private": true,
+	"main": "dist/index.js",
+	"types": "dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"require": "./dist/index.js",
+			"default": "./dist/index.js"
+		}
+	},
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"prisma": "prisma",
+		"db:generate": "prisma generate",
+		"db:migrate:dev": "prisma migrate dev",
+		"db:seed": "prisma db seed",
+		"db:studio": "prisma studio",
+		"build": "tsc"
+	},
+	"prisma": {
+		"seed": "tsx prisma/seed.ts"
+	},
+	"dependencies": {
+		"@prisma/client": "latest",
+		"@prisma/adapter-pg": "latest",
+		"pg": "latest",
+		"dotenv": "latest",
+		"prisma": "^7.8.0"
+	},
+	"peerDependencies": {
+		"@nestjs/common": ">=11.0.0",
+		"@indexa/contracts": "workspace:*"
+	},
+	"devDependencies": {
+		"prisma": "latest",
+		"tsx": "latest",
+		"typescript": "latest",
+		"@types/node": "latest",
+		"@types/pg": "latest"
+	}
+}

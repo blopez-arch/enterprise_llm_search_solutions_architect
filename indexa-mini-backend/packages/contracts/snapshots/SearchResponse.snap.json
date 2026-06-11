@@ -1,0 +1,13 @@
+{
+	"correlationId": "string",
+	"fromCache": "boolean",
+	"hasNextPage": "boolean",
+	"hits": "array<[object Object]>",
+	"latencyMs": "number",
+	"page": "number",
+	"pageSize": "number",
+	"searchMode": "string",
+	"timestamp": "string",
+	"totalHits": "number",
+	"traceId": "string"
+}

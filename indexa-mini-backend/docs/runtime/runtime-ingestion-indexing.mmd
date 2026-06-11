@@ -1,0 +1,44 @@
+sequenceDiagram
+    autonumber
+    participant Scheduler as Scheduler/Manual Trigger
+    participant Discovery as Discovery Job
+    participant Drive as Google Drive API
+    participant DB as PostgreSQL
+    participant Extract as Extraction/OCR Job
+    participant DocAI as Document AI
+    participant Chunk as Chunking Job
+    participant Embed as Embedding Job
+    participant VertexEmb as Vertex AI Embeddings
+    participant Indexer as Indexing Job
+    participant VSearch as Vertex AI Vector Search
+    participant Ops as Audit/Monitoring
+
+    Scheduler->>Discovery: trigger discovery run
+    Discovery->>Drive: list files, revisions, permissions metadata
+    Discovery->>DB: upsert source_files/documents/document_versions
+    Discovery->>DB: mark stale/deleted when Drive changes
+    Discovery->>Ops: emit audit + metrics
+    DB->>Extract: queue processable documents
+    Extract->>Drive: fetch file content by drive_file_id
+    alt OCR/Layout required
+        Extract->>DocAI: OCR/layout extraction
+        DocAI-->>Extract: text, blocks, tables, confidence
+    else direct text extraction
+        Extract->>Extract: parse PDF/Docs/Office/text
+    end
+    Extract->>DB: persist extraction metadata and hashes
+    Extract->>Chunk: queue normalized text
+    Chunk->>DB: write semantic_chunks and chunk_asset_links
+    Chunk->>Embed: queue chunks
+    Embed->>DB: validate embedding cache by hash/model/rules
+    alt cache hit
+        Embed->>DB: reuse embedding metadata
+    else cache miss
+        Embed->>VertexEmb: batch embedding request
+        VertexEmb-->>Embed: embedding vectors returned to runtime
+        Embed->>DB: persist embedding metadata only
+    end
+    Embed->>Indexer: queue indexable chunks
+    Indexer->>VSearch: bulk upsert vectors + metadata
+    Indexer->>DB: persist vector_index_entries external_vector_id
+    Indexer->>Ops: audit metrics cost latency errors

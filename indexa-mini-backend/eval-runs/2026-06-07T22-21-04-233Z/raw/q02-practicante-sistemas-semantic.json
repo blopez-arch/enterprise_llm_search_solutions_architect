@@ -1,0 +1,187 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-21-04-233Z",
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q02-practicante-sistemas-semantic",
+		"queryId": "q02-practicante-sistemas",
+		"mode": "semantic",
+		"startedAt": "2026-06-07T22:21:09.070Z",
+		"latencyMs": 796,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": [
+		"Miriam_Guadalupe_Jeronimo_Avalos_Practicante Sistemas.pdf",
+		"Luis_Millán_Practicante_TI.pdf"
+	],
+	"request": {
+		"query": "practicante de sistemas",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "semantic"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q02-practicante-sistemas-semantic",
+		"query": "practicante de sistemas",
+		"mode": "semantic",
+		"results": [
+			{
+				"chunkId": "29d13cde-17cb-4650-bd6b-499eff96b2b8",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "cticante feedback. Retro semanal Mentor Detectar fricciones y ajustar el Semanal 20 min asignado acompañamiento. Ritual Frecuencia Duración estimada Responsable Propósito Corte formal Días 30, 80 y Ambos Evaluar avance, riesgo, 60 min mentores productividad y continuidad. 9. Gobi",
+				"score": 0.53,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7243549823760986,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.53,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q02-practicante-sistemas-semantic"
+			},
+			{
+				"chunkId": "04299e8d-f67e-4c13-a492-aedff99cd88f",
+				"documentId": "db4fbadf-8724-4c12-9ea7-17020761c422",
+				"driveFileId": "1tz_by9c6skosfscirgrrg6ia58sfhjcz",
+				"title": "CV_Dania_Montserrat (2).pdf",
+				"snippet": "ación Web TECNOLOCHICAS Formación intensiva en desarrollo web frontend: HTML5, CSS3 y JavaScript. Proyecto final: sitio web con diseño responsivo y estándares de accesibilidad web. 2020 - Actualidad EXPERIENCIA PROFESIONAL Practicante de Sistemas | DIFRENOSA | Freightliner | Apod",
+				"score": 0.47,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7229951620101929,
+					"semanticScoreNorm": 0.87,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.47,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/CV_Dania_Montserrat (2).pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1tZ_bY9c6sKOsFScIRGRrG6IA58sfhjcz/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q02-practicante-sistemas-semantic"
+			},
+			{
+				"chunkId": "bf02218d-fccf-4038-bfde-55ea8180b666",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "Funcional, con apoyo funcional fuerte de Jorge Mentoría principal de Jorge / Jochis Competencia Enfoque Análisis funcional Funcional Gestión de tiempos y actividades Funcional Metodología de gestión de software Funcional Resolución de problemas Funcional Pensamiento crítico Funci",
+				"score": 0.25,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7172549962997437,
+					"semanticScoreNorm": 0.33,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.25,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q02-practicante-sistemas-semantic"
+			},
+			{
+				"chunkId": "09fcc600-0129-48e0-b770-f070db47e5b2",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "undamentos mínimos, comunicación, disciplina de trabajo y potencial de desarrollo. Corte Día 80 Confirmar productividad controlada, capacidad de entregar tareas reales y respuesta a feedback. Corte Día 130 Evaluar portafolio final, madurez profesional, valor generado y recomendac",
+				"score": 0.22,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7163113355636597,
+					"semanticScoreNorm": 0.24,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.22,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q02-practicante-sistemas-semantic"
+			},
+			{
+				"chunkId": "a26e71c7-0a8f-4676-a09a-1881427b45d9",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "struir o evaluar pantallas simples conectadas a flujos reales. Ayuda a validar adopción, comunicación con usuarios y utilidad real de los entregables. Debe entender componentes, 14 Arquitectura 25 h integraciones y decisiones básicas, sin exigir dominio avanzado. Subtotal por com",
+				"score": 0.17,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7151954770088196,
+					"semanticScoreNorm": 0.13,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.17,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q02-practicante-sistemas-semantic"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 5,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"semanticLatencyMs": 771,
+			"mergeLatencyMs": 4,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 784,
+			"auditLatencyMs": 9
+		}
+	},
+	"metrics": {
+		"expectedRank": null,
+		"foundInTopK": false,
+		"precisionAtK": 0,
+		"recallAtK": 0,
+		"mrr": 0
+	}
+}

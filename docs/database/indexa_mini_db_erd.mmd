@@ -1,0 +1,1182 @@
+erDiagram
+    tenants {
+        uuid tenant_id PK
+        text name
+        text key
+        text timezone
+        text default_classification
+        tenant_status status
+        datetime created_at
+        datetime updated_at
+    }
+
+    users {
+        uuid user_id PK
+        uuid tenant_id FK
+        text email
+        text display_name
+        text user_type
+        user_status status
+        boolean mfa_enabled
+        datetime last_login_at
+        datetime created_at
+        datetime updated_at
+    }
+
+    google_identities {
+        uuid google_identity_id PK
+        uuid user_id FK
+        text google_subject
+        text email
+        text hosted_domain
+        text display_name
+        text avatar_url
+        datetime first_seen_at
+        datetime last_seen_at
+    }
+
+    auth_sessions {
+        uuid auth_session_id PK
+        uuid tenant_id FK
+        uuid user_id FK
+        uuid google_identity_id FK
+        text session_hash
+        text provider_session_hash
+        text ip_hash
+        text user_agent_hash
+        auth_session_status status
+        datetime created_at
+        datetime last_seen_at
+        datetime expires_at
+        datetime revoked_at
+    }
+
+    access_groups {
+        uuid access_group_id PK
+        uuid tenant_id FK
+        text provider_group_id
+        text email
+        text key
+        text name
+        text group_type
+        text status
+        datetime last_synced_at
+    }
+
+    principals {
+        uuid principal_id PK
+        uuid tenant_id FK
+        principal_type principal_type
+        uuid user_id FK
+        uuid access_group_id FK
+        text display_name
+        text external_ref
+        datetime created_at
+    }
+
+    group_memberships {
+        uuid membership_id PK
+        uuid access_group_id FK
+        uuid member_principal_id FK
+        text role_in_group
+        datetime valid_from
+        datetime valid_to
+        datetime synced_at
+        text status
+    }
+
+    roles {
+        uuid role_id PK
+        uuid tenant_id FK
+        text key
+        text name
+        text description
+        text default_scope
+        text status
+    }
+
+    permissions {
+        uuid permission_id PK
+        text key
+        text resource
+        text action
+        text description
+        severity risk_level
+        text status
+    }
+
+    role_permissions {
+        uuid role_id PK, FK
+        uuid permission_id PK, FK
+        datetime created_at
+    }
+
+    user_role_assignments {
+        uuid assignment_id PK
+        uuid principal_id FK
+        uuid role_id FK
+        text scope_type
+        uuid scope_id
+        datetime valid_from
+        datetime valid_to
+        uuid assigned_by_user_id FK
+        text status
+    }
+
+    access_policies {
+        uuid policy_id PK
+        uuid tenant_id FK
+        text resource_type
+        uuid resource_id
+        uuid principal_id FK
+        policy_effect effect
+        json permissions_json
+        json conditions_json
+        int priority
+        text status
+        datetime created_at
+    }
+
+    document_access_grants {
+        uuid document_access_grant_id PK
+        uuid document_id FK
+        uuid principal_id FK
+        text access_level
+        text source_permission_ref
+        uuid inherited_from_folder_id FK
+        datetime snapshot_at
+        datetime valid_from
+        datetime valid_to
+        text status
+    }
+
+    raci_responsibilities {
+        uuid raci_responsibility_id PK
+        uuid tenant_id FK
+        text process_key
+        uuid principal_id FK
+        text raci_role
+        text notes
+        text status
+    }
+
+    retention_policies {
+        uuid retention_policy_id PK
+        uuid tenant_id FK
+        text name
+        int retention_months
+        text disposition
+        boolean legal_hold
+        uuid owner_group_id FK
+        text status
+    }
+
+    shared_drives {
+        uuid shared_drive_id PK
+        uuid tenant_id FK
+        text drive_id
+        text name
+        text classification
+        text purpose
+        uuid owner_group_id FK
+        text status
+        datetime last_scan_at
+    }
+
+    drive_folders {
+        uuid folder_id PK
+        uuid tenant_id FK
+        uuid shared_drive_id FK
+        text drive_folder_id
+        uuid parent_folder_id FK
+        text name
+        text path
+        text classification
+        boolean is_inbox
+        text status
+        datetime discovered_at
+    }
+
+    folder_rules {
+        uuid folder_rule_id PK
+        uuid tenant_id FK
+        uuid scope_folder_id FK
+        text path_pattern
+        uuid default_document_category_id FK
+        text client_derivation_rule
+        uuid retention_policy_id FK
+        json required_group_keys
+        int classification_sla_hours
+        text status
+    }
+
+    clients {
+        uuid client_id PK
+        uuid tenant_id FK
+        text rfc
+        text short_name
+        text legal_name
+        text client_status
+        uuid root_folder_id FK
+        json metadata_json
+        datetime created_at
+        datetime updated_at
+    }
+
+    fiscal_periods {
+        uuid fiscal_period_id PK
+        uuid tenant_id FK
+        int fiscal_year
+        int fiscal_month
+        date start_date
+        date end_date
+        text status
+        text notes
+    }
+
+    document_categories {
+        uuid document_category_id PK
+        text code
+        text name
+        text domain
+        uuid default_retention_policy_id FK
+        json required_metadata_json
+        text default_sensitivity
+        text status
+    }
+
+    supported_file_type_rules {
+        uuid supported_file_type_rule_id PK
+        text mime_type
+        text extension
+        bigint max_size_bytes
+        text requires_ocr_strategy
+        text extractor_strategy
+        boolean enabled
+        text reason_unsupported
+    }
+
+    source_files {
+        uuid source_file_id PK
+        uuid tenant_id FK
+        text drive_file_id
+        uuid shared_drive_id FK
+        uuid folder_id FK
+        text name
+        text mime_type
+        bigint size_bytes
+        datetime modified_time
+        text web_view_link
+        boolean trashed
+        datetime discovered_at
+        datetime last_seen_at
+    }
+
+    documents {
+        uuid document_id PK
+        uuid tenant_id FK
+        uuid source_file_id FK
+        uuid client_id FK
+        uuid document_category_id FK
+        uuid fiscal_period_id FK
+        text title
+        document_status current_status
+        boolean is_searchable
+        uuid current_version_id FK
+        text sensitivity
+        datetime created_at
+        datetime updated_at
+    }
+
+    document_versions {
+        uuid document_version_id PK
+        uuid document_id FK
+        text drive_revision_id
+        datetime modified_time
+        bigint file_size_bytes
+        int version_number
+        text invalidation_reason
+        boolean is_current
+        datetime created_at
+    }
+
+    document_metadata {
+        uuid metadata_id PK
+        uuid document_id FK
+        text key
+        text value_text
+        decimal value_number
+        date value_date
+        json value_json
+        text source
+        decimal confidence
+        boolean is_filterable
+        boolean is_sensitive
+        datetime created_at
+    }
+
+    processing_decisions {
+        uuid processing_decision_id PK
+        uuid document_version_id FK
+        uuid supported_file_type_rule_id FK
+        text decision
+        text reason_code
+        boolean requires_ocr
+        boolean requires_layout
+        datetime decided_at
+    }
+
+    pipeline_stages {
+        uuid pipeline_stage_id PK
+        text code
+        text name
+        int stage_order
+        text description
+        text input_contract_ref
+        text output_contract_ref
+        boolean enabled
+    }
+
+    retry_policies {
+        uuid retry_policy_id PK
+        text name
+        text error_type
+        int max_attempts
+        text backoff_strategy
+        int base_delay_seconds
+        boolean jitter_enabled
+        dead_letter_next_action terminal_action
+        boolean enabled
+    }
+
+    pipeline_job_definitions {
+        uuid job_definition_id PK
+        uuid stage_id FK
+        text job_name
+        text trigger_type
+        text container_image
+        int max_concurrency
+        uuid retry_policy_id FK
+        boolean enabled
+    }
+
+    pipeline_job_runs {
+        uuid job_run_id PK
+        uuid job_definition_id FK
+        uuid correlation_id
+        run_status status
+        datetime started_at
+        datetime finished_at
+        int items_total
+        int items_succeeded
+        int items_failed
+        text triggered_by_actor_type
+        uuid triggered_by_user_id FK
+        text triggered_by_actor_ref
+    }
+
+    job_attempts {
+        uuid job_attempt_id PK
+        uuid job_run_id FK
+        text entity_type
+        uuid entity_id
+        int attempt_number
+        run_status status
+        integration_code integration
+        datetime started_at
+        datetime finished_at
+        datetime next_retry_at
+        text safe_error_message
+    }
+
+    pipeline_state_transitions {
+        uuid state_transition_id PK
+        text entity_type
+        uuid entity_id
+        text from_state
+        text to_state
+        text reason
+        uuid job_run_id FK
+        uuid correlation_id
+        text actor_type
+        uuid actor_user_id FK
+        text actor_ref
+        datetime created_at
+    }
+
+    invalidation_events {
+        uuid invalidation_event_id PK
+        text entity_type
+        uuid entity_id
+        text reason
+        uuid detected_by_job_run_id FK
+        text source_hash_before
+        text source_hash_after
+        text target_stage
+        datetime created_at
+    }
+
+    extraction_runs {
+        uuid extraction_run_id PK
+        uuid document_version_id FK
+        uuid job_run_id FK
+        text extractor_name
+        text extractor_version
+        run_status status
+        datetime started_at
+        datetime finished_at
+        int raw_text_chars
+        int page_count
+        json warnings_json
+    }
+
+    extracted_contents {
+        uuid extracted_content_id PK
+        uuid extraction_run_id FK
+        uuid document_version_id FK
+        text content_type
+        text raw_text_ref
+        text raw_text_hash
+        text language
+        int char_count
+        text storage_location
+        datetime created_at
+    }
+
+    document_pages {
+        uuid document_page_id PK
+        uuid document_version_id FK
+        int page_number
+        decimal width
+        decimal height
+        int text_chars
+        decimal ocr_confidence
+        boolean has_tables
+        boolean has_images
+    }
+
+    ocr_layout_runs {
+        uuid ocr_run_id PK
+        uuid extraction_run_id FK
+        text provider
+        text processor_ref
+        run_status status
+        decimal avg_confidence
+        int pages_processed
+        decimal cost_estimate
+        text result_ref
+        datetime created_at
+    }
+
+    layout_blocks {
+        uuid layout_block_id PK
+        uuid ocr_run_id FK
+        uuid document_page_id FK
+        text block_type
+        text text
+        json bbox_json
+        decimal confidence
+        int reading_order
+        datetime created_at
+    }
+
+    extracted_tables {
+        uuid extracted_table_id PK
+        uuid document_page_id FK
+        uuid ocr_run_id FK
+        text title
+        json bbox_json
+        int row_count
+        int column_count
+        json data_json
+        decimal confidence
+        text source
+    }
+
+    image_assets {
+        uuid image_asset_id PK
+        uuid document_page_id FK
+        uuid source_file_id FK
+        json bbox_json
+        text image_ref
+        text caption_text
+        text hash
+        int width_px
+        int height_px
+        text extraction_source
+    }
+
+    normalization_runs {
+        uuid normalization_run_id PK
+        uuid document_version_id FK
+        uuid extraction_run_id FK
+        text rules_version
+        run_status status
+        text input_hash
+        text output_hash
+        int chars_before
+        int chars_after
+        json warnings_json
+        datetime created_at
+    }
+
+    normalized_texts {
+        uuid normalized_text_id PK
+        uuid normalization_run_id FK
+        uuid document_version_id FK
+        text text_ref
+        text content_hash
+        text language
+        int char_count
+        text storage_location
+        datetime created_at
+    }
+
+    chunking_rule_versions {
+        uuid chunking_rule_version_id PK
+        text name
+        text version
+        int chunk_size_target
+        int overlap_target
+        text strategy
+        boolean preserve_headings
+        boolean preserve_tables
+        boolean enabled
+    }
+
+    semantic_chunks {
+        uuid chunk_id PK
+        uuid document_id FK
+        uuid document_version_id FK
+        uuid normalized_text_id FK
+        uuid chunking_rule_version_id FK
+        int ordinal
+        text text
+        text content_hash
+        int token_count
+        int start_offset
+        int end_offset
+        int page_start
+        int page_end
+        text heading
+        chunk_status status
+        datetime created_at
+    }
+
+    chunk_asset_links {
+        uuid chunk_asset_link_id PK
+        uuid chunk_id FK
+        text asset_type
+        uuid asset_id
+        text relationship_type
+        int page_number
+        decimal relevance_score
+        datetime created_at
+    }
+
+    embedding_models {
+        uuid embedding_model_id PK
+        text provider
+        text model_name
+        int dimension
+        text version
+        text modality
+        int token_limit
+        decimal cost_per_1k_tokens
+        text status
+    }
+
+    embedding_batch_runs {
+        uuid embedding_batch_run_id PK
+        uuid job_run_id FK
+        uuid embedding_model_id FK
+        text batch_key
+        run_status status
+        int chunk_count
+        int token_count
+        decimal cost_estimate
+        datetime started_at
+        datetime finished_at
+    }
+
+    embedding_cache_entries {
+        uuid embedding_cache_entry_id PK
+        text cache_key
+        uuid chunk_id FK
+        uuid embedding_model_id FK
+        text content_hash
+        text rules_version
+        cache_status status
+        text vector_hash
+        datetime valid_until
+        text invalidation_reason
+        datetime created_at
+    }
+
+    chunk_embeddings {
+        uuid embedding_id PK
+        uuid chunk_id FK
+        uuid embedding_model_id FK
+        uuid cache_entry_id FK
+        uuid embedding_batch_run_id FK
+        int dimension
+        text vector_storage_ref
+        int token_count
+        text content_hash
+        datetime generated_at
+        chunk_status status
+    }
+
+    vector_indexes {
+        uuid vector_index_id PK
+        text provider
+        text index_name
+        text region
+        int dimension
+        text distance_metric
+        text metadata_schema_version
+        text status
+        datetime created_at
+    }
+
+    vector_index_entries {
+        uuid vector_index_entry_id PK
+        uuid vector_index_id FK
+        uuid embedding_id FK
+        uuid chunk_id FK
+        uuid document_id FK
+        text external_vector_id
+        json metadata_json
+        vector_index_entry_status status
+        datetime indexed_at
+        datetime removed_at
+    }
+
+    indexing_runs {
+        uuid indexing_run_id PK
+        uuid job_run_id FK
+        uuid vector_index_id FK
+        text batch_key
+        run_status status
+        int entries_attempted
+        int entries_indexed
+        int entries_failed
+        datetime started_at
+        datetime finished_at
+    }
+
+    search_sessions {
+        uuid search_session_id PK
+        uuid tenant_id FK
+        uuid user_id FK
+        uuid auth_session_id FK
+        datetime started_at
+        uuid client_context_id FK
+        text user_agent_hash
+        text ip_hash
+        text status
+    }
+
+    search_queries {
+        uuid search_query_id PK
+        uuid search_session_id FK
+        uuid user_id FK
+        text raw_query
+        text normalized_query
+        text query_hash
+        text language
+        int top_k
+        text status
+        datetime created_at
+    }
+
+    search_filter_sets {
+        uuid filter_set_id PK
+        uuid search_query_id FK
+        uuid client_id FK
+        uuid fiscal_period_start_id FK
+        uuid fiscal_period_end_id FK
+        text permission_scope_hash
+        json metadata_filters_json
+        datetime created_at
+    }
+
+    search_filter_set_categories {
+        uuid filter_set_id PK, FK
+        uuid document_category_id PK, FK
+    }
+
+    search_filter_set_shared_drives {
+        uuid filter_set_id PK, FK
+        uuid shared_drive_id PK, FK
+    }
+
+    query_embeddings {
+        uuid query_embedding_id PK
+        uuid search_query_id FK
+        uuid embedding_model_id FK
+        text query_hash
+        int dimension
+        text vector_storage_ref
+        int token_count
+        datetime generated_at
+    }
+
+    api_contract_versions {
+        uuid contract_version_id PK
+        text name
+        text version
+        text schema_ref
+        text applies_to
+        text compatibility_status
+        datetime active_from
+        datetime active_to
+    }
+
+    search_responses {
+        uuid search_response_id PK
+        uuid search_query_id FK
+        text response_status
+        int total_candidates
+        int total_results
+        int latency_ms
+        uuid contract_version_id FK
+        text payload_hash
+        datetime created_at
+    }
+
+    semantic_query_cache_entries {
+        uuid query_cache_entry_id PK
+        text cache_key
+        text normalized_query_hash
+        text filter_set_hash
+        text user_scope_hash
+        uuid cached_response_id FK
+        text result_hash
+        cache_status status
+        int ttl_seconds
+        datetime valid_until
+        int hit_count
+        datetime created_at
+    }
+
+    candidate_results {
+        uuid candidate_result_id PK
+        uuid search_query_id FK
+        uuid vector_index_entry_id FK
+        uuid chunk_id FK
+        uuid document_id FK
+        decimal semantic_score
+        int rank_raw
+        datetime returned_by_index_at
+        boolean metadata_pre_filter_passed
+    }
+
+    scoring_profiles {
+        uuid scoring_profile_id PK
+        text name
+        text version
+        decimal semantic_weight
+        decimal metadata_weight
+        decimal recency_weight
+        decimal bm25_weight
+        text reranker_type
+        boolean enabled
+    }
+
+    scoring_signals {
+        uuid scoring_signal_id PK
+        uuid candidate_result_id FK
+        text signal_type
+        decimal signal_value
+        decimal weight
+        text explanation
+        datetime created_at
+    }
+
+    rerank_runs {
+        uuid rerank_run_id PK
+        uuid search_query_id FK
+        uuid scoring_profile_id FK
+        text provider
+        text model_name
+        run_status status
+        int candidates_input
+        int candidates_output
+        int latency_ms
+        decimal cost_estimate
+        datetime created_at
+    }
+
+    search_results {
+        uuid search_result_id PK
+        uuid search_query_id FK
+        uuid candidate_result_id FK
+        int rank_final
+        decimal final_score
+        text snippet
+        text drive_link
+        json explanation_json
+        boolean selected_for_response
+        datetime created_at
+    }
+
+    result_interactions {
+        uuid result_interaction_id PK
+        uuid search_result_id FK
+        uuid user_id FK
+        text interaction_type
+        datetime occurred_at
+        int dwell_time_ms
+        int feedback_score
+        text feedback_comment
+        json metadata_json
+    }
+
+    audit_events {
+        uuid audit_event_id PK
+        uuid tenant_id FK
+        text actor_type
+        uuid actor_user_id FK
+        text actor_ref
+        text action
+        text resource_type
+        uuid resource_id
+        uuid correlation_id
+        uuid job_run_id FK
+        uuid search_query_id FK
+        datetime timestamp
+        json metadata_json
+    }
+
+    search_analytics_events {
+        uuid search_analytics_event_id PK
+        uuid search_query_id FK
+        uuid user_id FK
+        text event_type
+        decimal value
+        json metric_json
+        datetime created_at
+    }
+
+    metric_observations {
+        uuid metric_observation_id PK
+        text metric_name
+        text component
+        uuid stage_id FK
+        decimal value
+        text unit
+        json dimensions_json
+        uuid correlation_id
+        datetime observed_at
+    }
+
+    cost_events {
+        uuid cost_event_id PK
+        text provider
+        text service
+        text entity_type
+        uuid entity_id
+        int tokens
+        decimal units
+        decimal estimated_cost
+        text currency
+        datetime occurred_at
+    }
+
+    error_events {
+        uuid error_event_id PK
+        uuid correlation_id
+        uuid job_run_id FK
+        text entity_type
+        uuid entity_id
+        uuid stage_id FK
+        integration_code integration
+        text error_code
+        text safe_error_message
+        boolean recoverable
+        severity severity
+        datetime created_at
+    }
+
+    dead_letter_records {
+        uuid dead_letter_id PK
+        uuid error_event_id FK
+        text entity_type
+        uuid entity_id
+        text drive_file_id
+        uuid chunk_id FK
+        uuid job_run_id FK
+        uuid correlation_id
+        text pipeline_stage
+        integration_code integration
+        text error_code
+        text safe_error_message
+        text raw_error_ref
+        int attempt_count
+        datetime first_seen_at
+        datetime last_seen_at
+        dead_letter_next_action next_action
+        text owner_area
+        severity severity
+    }
+
+    alert_events {
+        uuid alert_event_id PK
+        severity severity
+        text component
+        text message
+        text entity_type
+        uuid entity_id
+        uuid correlation_id
+        text status
+        datetime created_at
+        uuid acknowledged_by_user_id FK
+        datetime acknowledged_at
+    }
+
+    integration_endpoints {
+        uuid integration_endpoint_id PK
+        text provider
+        text service_name
+        text environment
+        text region
+        text base_resource
+        text auth_profile_key
+        text status
+        datetime last_health_check_at
+    }
+
+    system_configurations {
+        uuid configuration_id PK
+        uuid tenant_id FK
+        text key
+        json value_json
+        text scope
+        int version
+        datetime effective_from
+        uuid updated_by_user_id FK
+        text status
+    }
+
+    evaluation_queries {
+        uuid evaluation_query_id PK
+        uuid tenant_id FK
+        text query_text
+        text domain
+        text difficulty
+        boolean active
+        datetime created_at
+    }
+
+    evaluation_query_expected_results {
+        uuid evaluation_expected_result_id PK
+        uuid evaluation_query_id FK
+        uuid document_id FK
+        uuid chunk_id FK
+        int relevance_grade
+        text notes
+    }
+
+    evaluation_runs {
+        uuid evaluation_run_id PK
+        uuid scoring_profile_id FK
+        uuid vector_index_id FK
+        datetime started_at
+        datetime finished_at
+        run_status status
+        text notes
+    }
+
+    evaluation_metrics {
+        uuid evaluation_metric_id PK
+        uuid evaluation_run_id FK
+        text metric_name
+        int k
+        decimal value
+        int sample_size
+        datetime created_at
+    }
+
+    prompt_templates {
+        uuid prompt_template_id PK
+        text name
+        text version
+        text template_text
+        uuid input_contract_version_id FK
+        uuid output_contract_version_id FK
+        text status
+        datetime created_at
+    }
+
+    llm_generated_answers {
+        uuid llm_answer_id PK
+        uuid search_query_id FK
+        uuid prompt_template_id FK
+        text model_name
+        text generated_text_hash
+        run_status status
+        int latency_ms
+        decimal cost_estimate
+        datetime created_at
+    }
+
+    llm_answer_citations {
+        uuid llm_answer_id PK, FK
+        uuid search_result_id PK, FK
+        int citation_order
+    }
+
+    tenants ||--o{ users : owns
+    users ||--o{ google_identities : has
+    tenants ||--o{ auth_sessions : tenant
+    users ||--o{ auth_sessions : opens
+    google_identities ||--o{ auth_sessions : googleentity
+    tenants ||--o{ access_groups : owns
+    tenants ||--o{ principals : tenant
+    users ||--o{ principals : represented_by
+    access_groups ||--o{ principals : represented_by
+    access_groups ||--o{ group_memberships : has
+    principals ||--o{ group_memberships : member
+    tenants ||--o{ roles : owns
+    roles ||--o| role_permissions : grants
+    permissions ||--o| role_permissions : included_in
+    principals ||--o{ user_role_assignments : receives
+    roles ||--o{ user_role_assignments : assigned
+    users ||--o{ user_role_assignments : assigned_by_user
+    tenants ||--o{ access_policies : tenant
+    principals ||--o{ access_policies : subject
+    tenants ||--o{ raci_responsibilities : tenant
+    principals ||--o{ raci_responsibilities : principal
+    tenants ||--o{ retention_policies : tenant
+    access_groups ||--o{ retention_policies : owner_group
+    tenants ||--o{ shared_drives : owns
+    access_groups ||--o{ shared_drives : owner_group
+    tenants ||--o{ drive_folders : tenant
+    shared_drives ||--o{ drive_folders : contains
+    drive_folders ||--o{ drive_folders : parent_of
+    tenants ||--o{ clients : owns
+    drive_folders ||--o{ clients : root_folder
+    tenants ||--o{ fiscal_periods : owns
+    retention_policies ||--o{ document_categories : default_for
+    tenants ||--o{ folder_rules : tenant
+    drive_folders ||--o{ folder_rules : scoped_by
+    document_categories ||--o{ folder_rules : default_document_category
+    retention_policies ||--o{ folder_rules : retention_policy
+    tenants ||--o{ source_files : tenant
+    shared_drives ||--o{ source_files : contains
+    drive_folders ||--o{ source_files : contains
+    tenants ||--o{ documents : tenant
+    source_files ||--o| documents : represents
+    clients ||--o{ documents : classifies
+    document_categories ||--o{ documents : classifies
+    fiscal_periods ||--o{ documents : classifies
+    documents ||--o{ document_versions : versions
+    documents ||--o{ document_metadata : has
+    document_versions ||--o{ processing_decisions : evaluated_by
+    supported_file_type_rules ||--o{ processing_decisions : applied
+    documents ||--o{ document_access_grants : secured_by
+    principals ||--o{ document_access_grants : can_access
+    drive_folders ||--o{ document_access_grants : inherited_from_folder
+    pipeline_stages ||--o{ pipeline_job_definitions : runs
+    retry_policies ||--o{ pipeline_job_definitions : uses
+    pipeline_job_definitions ||--o{ pipeline_job_runs : executes
+    users ||--o{ pipeline_job_runs : triggered_by_user
+    pipeline_job_runs ||--o{ job_attempts : attempts
+    pipeline_job_runs ||--o{ pipeline_state_transitions : records
+    users ||--o{ pipeline_state_transitions : actor_user
+    pipeline_job_runs ||--o{ invalidation_events : detects
+    document_versions ||--o{ extraction_runs : extracted_by
+    pipeline_job_runs ||--o{ extraction_runs : groups
+    extraction_runs ||--o{ extracted_contents : produces
+    document_versions ||--o{ extracted_contents : document_version
+    document_versions ||--o{ document_pages : has
+    extraction_runs ||--o{ ocr_layout_runs : may_use
+    ocr_layout_runs ||--o{ layout_blocks : produces
+    document_pages ||--o{ layout_blocks : contains
+    document_pages ||--o{ extracted_tables : contains
+    ocr_layout_runs ||--o{ extracted_tables : ocr_run
+    document_pages ||--o{ image_assets : contains
+    source_files ||--o{ image_assets : source_file
+    document_versions ||--o{ normalization_runs : document_version
+    extraction_runs ||--o{ normalization_runs : feeds
+    normalization_runs ||--o| normalized_texts : outputs
+    document_versions ||--o{ normalized_texts : document_version
+    documents ||--o{ semantic_chunks : document
+    document_versions ||--o{ semantic_chunks : document_version
+    normalized_texts ||--o{ semantic_chunks : split_into
+    chunking_rule_versions ||--o{ semantic_chunks : generated_by
+    semantic_chunks ||--o{ chunk_asset_links : references
+    pipeline_job_runs ||--o{ embedding_batch_runs : groups
+    embedding_models ||--o{ embedding_batch_runs : used_by
+    semantic_chunks ||--o{ embedding_cache_entries : cached_as
+    embedding_models ||--o{ embedding_cache_entries : embedding_model
+    semantic_chunks ||--o{ chunk_embeddings : embedded_as
+    embedding_models ||--o{ chunk_embeddings : uses
+    embedding_cache_entries ||--o{ chunk_embeddings : validates
+    embedding_batch_runs ||--o{ chunk_embeddings : embedding_batch_run
+    vector_indexes ||--o{ vector_index_entries : contains
+    chunk_embeddings ||--o{ vector_index_entries : indexed_as
+    semantic_chunks ||--o{ vector_index_entries : points_to
+    documents ||--o{ vector_index_entries : filters_by
+    pipeline_job_runs ||--o{ indexing_runs : groups
+    vector_indexes ||--o{ indexing_runs : targeted_by
+    tenants ||--o{ search_sessions : tenant
+    users ||--o{ search_sessions : starts
+    auth_sessions ||--o{ search_sessions : auth_session
+    clients ||--o{ search_sessions : client_context
+    search_sessions ||--o{ search_queries : contains
+    users ||--o{ search_queries : user
+    search_queries ||--o| search_filter_sets : uses
+    clients ||--o{ search_filter_sets : client
+    fiscal_periods ||--o{ search_filter_sets : fiscal_period_start
+    fiscal_periods ||--o{ search_filter_sets : fiscal_period_end
+    search_filter_sets ||--o| search_filter_set_categories : includes
+    document_categories ||--o| search_filter_set_categories : selected
+    search_filter_sets ||--o| search_filter_set_shared_drives : includes
+    shared_drives ||--o| search_filter_set_shared_drives : selected
+    search_queries ||--o| query_embeddings : embedded_as
+    embedding_models ||--o{ query_embeddings : uses
+    search_queries ||--o| search_responses : returns
+    api_contract_versions ||--o{ search_responses : validates
+    search_responses ||--o{ semantic_query_cache_entries : cacheable_as
+    search_queries ||--o{ candidate_results : returns
+    vector_index_entries ||--o{ candidate_results : raw_hit
+    semantic_chunks ||--o{ candidate_results : chunk
+    documents ||--o{ candidate_results : document
+    candidate_results ||--o{ scoring_signals : explained_by
+    search_queries ||--o{ rerank_runs : reranked
+    scoring_profiles ||--o{ rerank_runs : configures
+    search_queries ||--o{ search_results : produces
+    candidate_results ||--o{ search_results : promoted_to
+    search_results ||--o{ result_interactions : receives
+    users ||--o{ result_interactions : performs
+    tenants ||--o{ audit_events : records
+    users ||--o{ audit_events : actor_user
+    pipeline_job_runs ||--o{ audit_events : traces
+    search_queries ||--o{ audit_events : traces
+    search_queries ||--o{ search_analytics_events : emits
+    users ||--o{ search_analytics_events : user
+    pipeline_stages ||--o{ metric_observations : observed_at
+    pipeline_job_runs ||--o{ error_events : produces
+    pipeline_stages ||--o{ error_events : occurs_at
+    error_events ||--o| dead_letter_records : escalates
+    semantic_chunks ||--o{ dead_letter_records : chunk
+    pipeline_job_runs ||--o{ dead_letter_records : job_run
+    users ||--o{ alert_events : acknowledged_by_user
+    tenants ||--o{ system_configurations : configures
+    users ||--o{ system_configurations : updated_by_user
+    tenants ||--o{ evaluation_queries : tenant
+    evaluation_queries ||--o{ evaluation_query_expected_results : expects
+    documents ||--o{ evaluation_query_expected_results : expected_doc
+    semantic_chunks ||--o{ evaluation_query_expected_results : expected_chunk
+    scoring_profiles ||--o{ evaluation_runs : evaluated_with
+    vector_indexes ||--o{ evaluation_runs : evaluated_against
+    evaluation_runs ||--o{ evaluation_metrics : produces
+    api_contract_versions ||--o{ prompt_templates : input_contract_version
+    api_contract_versions ||--o{ prompt_templates : output_contract_version
+    search_queries ||--o{ llm_generated_answers : answers
+    prompt_templates ||--o{ llm_generated_answers : uses
+    llm_generated_answers ||--o| llm_answer_citations : cites
+    search_results ||--o| llm_answer_citations : cited_by
+    document_versions ||--o{ documents : current_version

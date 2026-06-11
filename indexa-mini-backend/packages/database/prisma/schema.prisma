@@ -1,0 +1,1862 @@
+generator client {
+  provider        = "prisma-client"
+  output          = "../src/generated/prisma"
+  previewFeatures = ["postgresqlExtensions"]
+}
+
+datasource db {
+  provider   = "postgresql"
+  extensions = [pgcrypto, uuid_ossp(map: "uuid-ossp")]
+}
+
+// ─────────────────────────────────────────────
+// ENUMS
+// ─────────────────────────────────────────────
+
+enum TenantStatus {
+  active
+  suspended
+  offboarding
+}
+
+enum UserStatus {
+  active
+  inactive
+  suspended
+}
+
+enum UserType {
+  human
+  service
+}
+
+enum AuthSessionStatus {
+  active
+  expired
+  revoked
+}
+
+enum PrincipalType {
+  user
+  group
+  service
+}
+
+enum PolicyEffect {
+  allow
+  deny
+}
+
+enum DocumentStatus {
+  discovered
+  processing
+  ready
+  error
+  archived
+}
+
+enum RunStatus {
+  pending
+  running
+  completed
+  failed
+  cancelled
+}
+
+enum IntegrationCode {
+  google_drive
+  document_ai
+  vertex_ai
+  cloud_storage
+  pubsub
+  bigquery
+}
+
+enum Severity {
+  low
+  medium
+  high
+  critical
+}
+
+enum RiskLevel {
+  low
+  medium
+  high
+  critical
+}
+
+enum ChunkStatus {
+  active
+  stale
+  deleted
+}
+
+enum CacheStatus {
+  valid
+  stale
+  invalidated
+}
+
+enum DiscoveryStatus {
+  pending
+  discovered
+  updated
+  unchanged
+  failed
+  deleted
+}
+
+enum VectorIndexEntryStatus {
+  indexed
+  pending
+  stale
+  removed
+  failed
+}
+
+enum DeadLetterNextAction {
+  retry
+  manual_review
+  discard
+  escalate
+}
+
+// ─────────────────────────────────────────────
+// IDENTITY & AUTH
+// ─────────────────────────────────────────────
+
+model Tenant {
+  tenantId              String       @id @default(dbgenerated("gen_random_uuid()")) @map("tenant_id") @db.Uuid
+  name                  String
+  key                   String       @unique
+  timezone              String       @default("America/Mexico_City")
+  defaultClassification String?      @map("default_classification")
+  status                TenantStatus @default(active)
+  createdAt             DateTime     @default(now()) @map("created_at")
+  updatedAt             DateTime     @updatedAt @map("updated_at")
+
+  users                User[]
+  authSessions         AuthSession[]
+  accessGroups         AccessGroup[]
+  principals           Principal[]
+  roles                Role[]
+  accessPolicies       AccessPolicy[]
+  raciResponsibilities RaciResponsibility[]
+  retentionPolicies    RetentionPolicy[]
+  sharedDrives         SharedDrive[]
+  driveFolders         DriveFolder[]
+  clients              Client[]
+  fiscalPeriods        FiscalPeriod[]
+  folderRules          FolderRule[]
+  sourceFiles          SourceFile[]
+  documents            Document[]
+  auditEvents          AuditEvent[]
+  searchSessions       SearchSession[]
+  systemConfigurations SystemConfiguration[]
+  evaluationQueries    EvaluationQuery[]
+
+  @@map("tenants")
+}
+
+model User {
+  userId      String     @id @default(dbgenerated("gen_random_uuid()")) @map("user_id") @db.Uuid
+  tenantId    String     @map("tenant_id") @db.Uuid
+  email       String
+  displayName String     @map("display_name")
+  userType    UserType   @default(human) @map("user_type")
+  status      UserStatus @default(active)
+  mfaEnabled  Boolean    @default(false) @map("mfa_enabled")
+  lastLoginAt DateTime?  @map("last_login_at")
+  createdAt   DateTime   @default(now()) @map("created_at")
+  updatedAt   DateTime   @updatedAt @map("updated_at")
+
+  tenant              Tenant                    @relation(fields: [tenantId], references: [tenantId])
+  googleIdentities    GoogleIdentity[]
+  authSessions        AuthSession[]
+  principals          Principal[]
+  roleAssignedBy      UserRoleAssignment[]      @relation("AssignedByUser")
+  pipelineJobRuns     PipelineJobRun[]
+  stateTransitions    PipelineStateTransition[] @relation("ActorUser")
+  auditEvents         AuditEvent[]              @relation("ActorUser")
+  searchSessions      SearchSession[]
+  searchQueries       SearchQuery[]
+  resultInteractions  ResultInteraction[]
+  searchAnalytics     SearchAnalyticsEvent[]
+  alertAcknowledged   AlertEvent[]
+  systemConfigUpdated SystemConfiguration[]     @relation("UpdatedByUser")
+
+  @@unique([tenantId, email])
+  @@map("users")
+}
+
+model GoogleIdentity {
+  googleIdentityId String   @id @default(dbgenerated("gen_random_uuid()")) @map("google_identity_id") @db.Uuid
+  userId           String   @map("user_id") @db.Uuid
+  googleSubject    String   @unique @map("google_subject")
+  email            String
+  hostedDomain     String?  @map("hosted_domain")
+  displayName      String?  @map("display_name")
+  avatarUrl        String?  @map("avatar_url")
+  firstSeenAt      DateTime @default(now()) @map("first_seen_at")
+  lastSeenAt       DateTime @updatedAt @map("last_seen_at")
+
+  user         User          @relation(fields: [userId], references: [userId])
+  authSessions AuthSession[]
+
+  @@map("google_identities")
+}
+
+model AuthSession {
+  authSessionId       String            @id @default(dbgenerated("gen_random_uuid()")) @map("auth_session_id") @db.Uuid
+  tenantId            String            @map("tenant_id") @db.Uuid
+  userId              String            @map("user_id") @db.Uuid
+  googleIdentityId    String?           @map("google_identity_id") @db.Uuid
+  sessionHash         String            @unique @map("session_hash")
+  providerSessionHash String?           @map("provider_session_hash")
+  ipHash              String?           @map("ip_hash")
+  userAgentHash       String?           @map("user_agent_hash")
+  status              AuthSessionStatus @default(active)
+  createdAt           DateTime          @default(now()) @map("created_at")
+  lastSeenAt          DateTime          @updatedAt @map("last_seen_at")
+  expiresAt           DateTime?         @map("expires_at")
+  revokedAt           DateTime?         @map("revoked_at")
+
+  tenant         Tenant          @relation(fields: [tenantId], references: [tenantId])
+  user           User            @relation(fields: [userId], references: [userId])
+  googleIdentity GoogleIdentity? @relation(fields: [googleIdentityId], references: [googleIdentityId])
+  searchSessions SearchSession[]
+
+  @@map("auth_sessions")
+}
+
+model AccessGroup {
+  accessGroupId   String    @id @default(dbgenerated("gen_random_uuid()")) @map("access_group_id") @db.Uuid
+  tenantId        String    @map("tenant_id") @db.Uuid
+  providerGroupId String?   @map("provider_group_id")
+  email           String?
+  key             String
+  name            String
+  groupType       String    @map("group_type")
+  status          String    @default("active")
+  lastSyncedAt    DateTime? @map("last_synced_at")
+
+  tenant            Tenant            @relation(fields: [tenantId], references: [tenantId])
+  principals        Principal[]
+  memberships       GroupMembership[]
+  retentionPolicies RetentionPolicy[] @relation("OwnerGroup")
+  sharedDrives      SharedDrive[]     @relation("OwnerGroup")
+
+  @@unique([tenantId, key])
+  @@map("access_groups")
+}
+
+model Principal {
+  principalId   String        @id @default(dbgenerated("gen_random_uuid()")) @map("principal_id") @db.Uuid
+  tenantId      String        @map("tenant_id") @db.Uuid
+  principalType PrincipalType @map("principal_type")
+  userId        String?       @map("user_id") @db.Uuid
+  accessGroupId String?       @map("access_group_id") @db.Uuid
+  displayName   String        @map("display_name")
+  externalRef   String?       @map("external_ref")
+  createdAt     DateTime      @default(now()) @map("created_at")
+
+  tenant               Tenant                @relation(fields: [tenantId], references: [tenantId])
+  user                 User?                 @relation(fields: [userId], references: [userId])
+  accessGroup          AccessGroup?          @relation(fields: [accessGroupId], references: [accessGroupId])
+  memberships          GroupMembership[]
+  roleAssignments      UserRoleAssignment[]
+  accessPolicies       AccessPolicy[]
+  documentAccessGrants DocumentAccessGrant[]
+  raciResponsibilities RaciResponsibility[]
+
+  @@map("principals")
+}
+
+model GroupMembership {
+  membershipId      String    @id @default(dbgenerated("gen_random_uuid()")) @map("membership_id") @db.Uuid
+  accessGroupId     String    @map("access_group_id") @db.Uuid
+  memberPrincipalId String    @map("member_principal_id") @db.Uuid
+  roleInGroup       String?   @map("role_in_group")
+  validFrom         DateTime  @default(now()) @map("valid_from")
+  validTo           DateTime? @map("valid_to")
+  syncedAt          DateTime? @map("synced_at")
+  status            String    @default("active")
+
+  accessGroup     AccessGroup @relation(fields: [accessGroupId], references: [accessGroupId])
+  memberPrincipal Principal   @relation(fields: [memberPrincipalId], references: [principalId])
+
+  @@map("group_memberships")
+}
+
+// ─────────────────────────────────────────────
+// RBAC & POLICY
+// ─────────────────────────────────────────────
+
+model Role {
+  roleId       String  @id @default(dbgenerated("gen_random_uuid()")) @map("role_id") @db.Uuid
+  tenantId     String  @map("tenant_id") @db.Uuid
+  key          String
+  name         String
+  description  String?
+  defaultScope String? @map("default_scope")
+  status       String  @default("active")
+
+  tenant          Tenant               @relation(fields: [tenantId], references: [tenantId])
+  rolePermissions RolePermission[]
+  assignments     UserRoleAssignment[]
+
+  @@unique([tenantId, key])
+  @@map("roles")
+}
+
+model Permission {
+  permissionId String     @id @default(dbgenerated("gen_random_uuid()")) @map("permission_id") @db.Uuid
+  key          String     @unique
+  resource     String
+  action       String
+  description  String?
+  severity     RiskLevel? @map("severity")
+  status       String     @default("active")
+
+  rolePermissions RolePermission[]
+
+  @@map("permissions")
+}
+
+model RolePermission {
+  roleId       String   @map("role_id") @db.Uuid
+  permissionId String   @map("permission_id") @db.Uuid
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  role       Role       @relation(fields: [roleId], references: [roleId])
+  permission Permission @relation(fields: [permissionId], references: [permissionId])
+
+  @@id([roleId, permissionId])
+  @@map("role_permissions")
+}
+
+model UserRoleAssignment {
+  assignmentId     String    @id @default(dbgenerated("gen_random_uuid()")) @map("assignment_id") @db.Uuid
+  principalId      String    @map("principal_id") @db.Uuid
+  roleId           String    @map("role_id") @db.Uuid
+  scopeType        String?   @map("scope_type")
+  scopeId          String?   @map("scope_id") @db.Uuid
+  validFrom        DateTime  @default(now()) @map("valid_from")
+  validTo          DateTime? @map("valid_to")
+  assignedByUserId String?   @map("assigned_by_user_id") @db.Uuid
+  status           String    @default("active")
+
+  principal  Principal @relation(fields: [principalId], references: [principalId])
+  role       Role      @relation(fields: [roleId], references: [roleId])
+  assignedBy User?     @relation("AssignedByUser", fields: [assignedByUserId], references: [userId])
+
+  @@map("user_role_assignments")
+}
+
+model AccessPolicy {
+  policyId        String       @id @default(dbgenerated("gen_random_uuid()")) @map("policy_id") @db.Uuid
+  tenantId        String       @map("tenant_id") @db.Uuid
+  resourceType    String       @map("resource_type")
+  resourceId      String?      @map("resource_id") @db.Uuid
+  principalId     String       @map("principal_id") @db.Uuid
+  effect          PolicyEffect
+  permissionsJson Json?        @map("permissions_json")
+  conditionsJson  Json?        @map("conditions_json")
+  priority        Int          @default(0)
+  status          String       @default("active")
+  createdAt       DateTime     @default(now()) @map("created_at")
+
+  tenant    Tenant    @relation(fields: [tenantId], references: [tenantId])
+  principal Principal @relation(fields: [principalId], references: [principalId])
+
+  @@map("access_policies")
+}
+
+model DocumentAccessGrant {
+  documentAccessGrantId String    @id @default(dbgenerated("gen_random_uuid()")) @map("document_access_grant_id") @db.Uuid
+  documentId            String    @map("document_id") @db.Uuid
+  principalId           String    @map("principal_id") @db.Uuid
+  accessLevel           String    @map("access_level")
+  sourcePermissionRef   String?   @map("source_permission_ref")
+  inheritedFromFolderId String?   @map("inherited_from_folder_id") @db.Uuid
+  snapshotAt            DateTime? @map("snapshot_at")
+  validFrom             DateTime  @default(now()) @map("valid_from")
+  validTo               DateTime? @map("valid_to")
+  status                String    @default("active")
+
+  document            Document     @relation(fields: [documentId], references: [documentId])
+  principal           Principal    @relation(fields: [principalId], references: [principalId])
+  inheritedFromFolder DriveFolder? @relation(fields: [inheritedFromFolderId], references: [folderId])
+
+  @@map("document_access_grants")
+}
+
+model RaciResponsibility {
+  raciResponsibilityId String  @id @default(dbgenerated("gen_random_uuid()")) @map("raci_responsibility_id") @db.Uuid
+  tenantId             String  @map("tenant_id") @db.Uuid
+  processKey           String  @map("process_key")
+  principalId          String  @map("principal_id") @db.Uuid
+  raciRole             String  @map("raci_role")
+  notes                String?
+  status               String  @default("active")
+
+  tenant    Tenant    @relation(fields: [tenantId], references: [tenantId])
+  principal Principal @relation(fields: [principalId], references: [principalId])
+
+  @@map("raci_responsibilities")
+}
+
+// ─────────────────────────────────────────────
+// DOCUMENT STORAGE & CLASSIFICATION
+// ─────────────────────────────────────────────
+
+model RetentionPolicy {
+  retentionPolicyId String  @id @default(dbgenerated("gen_random_uuid()")) @map("retention_policy_id") @db.Uuid
+  tenantId          String  @map("tenant_id") @db.Uuid
+  name              String
+  retentionMonths   Int     @map("retention_months")
+  disposition       String
+  legalHold         Boolean @default(false) @map("legal_hold")
+  ownerGroupId      String? @map("owner_group_id") @db.Uuid
+  status            String  @default("active")
+
+  tenant             Tenant             @relation(fields: [tenantId], references: [tenantId])
+  ownerGroup         AccessGroup?       @relation("OwnerGroup", fields: [ownerGroupId], references: [accessGroupId])
+  documentCategories DocumentCategory[]
+  folderRules        FolderRule[]
+
+  @@map("retention_policies")
+}
+
+model SharedDrive {
+  sharedDriveId  String    @id @default(dbgenerated("gen_random_uuid()")) @map("shared_drive_id") @db.Uuid
+  tenantId       String    @map("tenant_id") @db.Uuid
+  driveId        String    @map("drive_id")
+  name           String
+  rootFolderId   String?   @map("root_folder_id") @db.Uuid
+  classification String?
+  purpose        String?
+  ownerGroupId   String?   @map("owner_group_id") @db.Uuid
+  enabled        Boolean   @default(true)
+  status         String    @default("active")
+  lastScanAt     DateTime? @map("last_scan_at")
+
+  tenant           Tenant                       @relation(fields: [tenantId], references: [tenantId])
+  ownerGroup       AccessGroup?                 @relation("OwnerGroup", fields: [ownerGroupId], references: [accessGroupId])
+  rootFolder       DriveFolder?                 @relation("RootFolder", fields: [rootFolderId], references: [folderId])
+  folders          DriveFolder[]
+  sourceFiles      SourceFile[]
+  ingestionRuns    IngestionRun[]
+  searchFilterSets SearchFilterSetSharedDrive[]
+
+  @@unique([tenantId, driveId])
+  @@map("shared_drives")
+}
+
+model DriveFolder {
+  folderId       String   @id @default(dbgenerated("gen_random_uuid()")) @map("folder_id") @db.Uuid
+  tenantId       String   @map("tenant_id") @db.Uuid
+  sharedDriveId  String   @map("shared_drive_id") @db.Uuid
+  driveFolderId  String   @map("drive_folder_id")
+  parentFolderId String?  @map("parent_folder_id") @db.Uuid
+  name           String
+  path           String?
+  classification String?
+  isInbox        Boolean  @default(false) @map("is_inbox")
+  status         String   @default("active")
+  discoveredAt   DateTime @default(now()) @map("discovered_at")
+
+  tenant          Tenant                @relation(fields: [tenantId], references: [tenantId])
+  sharedDrive     SharedDrive           @relation(fields: [sharedDriveId], references: [sharedDriveId])
+  parentFolder    DriveFolder?          @relation("FolderTree", fields: [parentFolderId], references: [folderId])
+  childFolders    DriveFolder[]         @relation("FolderTree")
+  rootOfDrives    SharedDrive[]         @relation("RootFolder")
+  sourceFiles     SourceFile[]
+  clients         Client[]
+  folderRules     FolderRule[]
+  inheritedGrants DocumentAccessGrant[]
+
+  @@unique([tenantId, driveFolderId])
+  @@map("drive_folders")
+}
+
+model FolderRule {
+  folderRuleId              String  @id @default(dbgenerated("gen_random_uuid()")) @map("folder_rule_id") @db.Uuid
+  tenantId                  String  @map("tenant_id") @db.Uuid
+  scopeFolderId             String? @map("scope_folder_id") @db.Uuid
+  pathPattern               String? @map("path_pattern")
+  defaultDocumentCategoryId String? @map("default_document_category_id") @db.Uuid
+  clientDerivationRule      String? @map("client_derivation_rule")
+  retentionPolicyId         String? @map("retention_policy_id") @db.Uuid
+  requiredGroupKeys         Json?   @map("required_group_keys")
+  classificationSlaHours    Int?    @map("classification_sla_hours")
+  status                    String  @default("active")
+
+  tenant                  Tenant            @relation(fields: [tenantId], references: [tenantId])
+  scopeFolder             DriveFolder?      @relation(fields: [scopeFolderId], references: [folderId])
+  defaultDocumentCategory DocumentCategory? @relation(fields: [defaultDocumentCategoryId], references: [documentCategoryId])
+  retentionPolicy         RetentionPolicy?  @relation(fields: [retentionPolicyId], references: [retentionPolicyId])
+
+  @@map("folder_rules")
+}
+
+model Client {
+  clientId     String   @id @default(dbgenerated("gen_random_uuid()")) @map("client_id") @db.Uuid
+  tenantId     String   @map("tenant_id") @db.Uuid
+  rfc          String
+  shortName    String   @map("short_name")
+  legalName    String?  @map("legal_name")
+  clientStatus String   @default("active") @map("client_status")
+  rootFolderId String?  @map("root_folder_id") @db.Uuid
+  metadataJson Json?    @map("metadata_json")
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  tenant           Tenant            @relation(fields: [tenantId], references: [tenantId])
+  rootFolder       DriveFolder?      @relation(fields: [rootFolderId], references: [folderId])
+  documents        Document[]
+  searchSessions   SearchSession[]
+  searchFilterSets SearchFilterSet[]
+
+  @@unique([tenantId, rfc])
+  @@index([rfc])
+  @@map("clients")
+}
+
+model FiscalPeriod {
+  fiscalPeriodId String   @id @default(dbgenerated("gen_random_uuid()")) @map("fiscal_period_id") @db.Uuid
+  tenantId       String   @map("tenant_id") @db.Uuid
+  fiscalYear     Int      @map("fiscal_year")
+  fiscalMonth    Int      @map("fiscal_month")
+  startDate      DateTime @map("start_date") @db.Date
+  endDate        DateTime @map("end_date") @db.Date
+  status         String   @default("active")
+  notes          String?
+
+  tenant          Tenant            @relation(fields: [tenantId], references: [tenantId])
+  documents       Document[]
+  filterSetsStart SearchFilterSet[] @relation("FiscalPeriodStart")
+  filterSetsEnd   SearchFilterSet[] @relation("FiscalPeriodEnd")
+
+  @@unique([tenantId, fiscalYear, fiscalMonth])
+  @@index([fiscalYear, fiscalMonth])
+  @@map("fiscal_periods")
+}
+
+model DocumentCategory {
+  documentCategoryId       String  @id @default(dbgenerated("gen_random_uuid()")) @map("document_category_id") @db.Uuid
+  code                     String  @unique
+  name                     String
+  domain                   String?
+  defaultRetentionPolicyId String? @map("default_retention_policy_id") @db.Uuid
+  requiredMetadataJson     Json?   @map("required_metadata_json")
+  defaultSensitivity       String? @map("default_sensitivity")
+  status                   String  @default("active")
+
+  defaultRetentionPolicy RetentionPolicy?          @relation(fields: [defaultRetentionPolicyId], references: [retentionPolicyId])
+  documents              Document[]
+  folderRules            FolderRule[]
+  searchFilterSets       SearchFilterSetCategory[]
+
+  @@map("document_categories")
+}
+
+model SupportedFileTypeRule {
+  supportedFileTypeRuleId String  @id @default(dbgenerated("gen_random_uuid()")) @map("supported_file_type_rule_id") @db.Uuid
+  mimeType                String  @map("mime_type")
+  extension               String
+  maxSizeBytes            BigInt? @map("max_size_bytes")
+  requiresOcrStrategy     String? @map("requires_ocr_strategy")
+  extractorStrategy       String? @map("extractor_strategy")
+  enabled                 Boolean @default(true)
+  reasonUnsupported       String? @map("reason_unsupported")
+
+  processingDecisions ProcessingDecision[]
+
+  @@unique([mimeType, extension])
+  @@map("supported_file_type_rules")
+}
+
+model SourceFile {
+  sourceFileId    String          @id @default(dbgenerated("gen_random_uuid()")) @map("source_file_id") @db.Uuid
+  tenantId        String          @map("tenant_id") @db.Uuid
+  driveFileId     String          @map("drive_file_id")
+  sharedDriveId   String          @map("shared_drive_id") @db.Uuid
+  folderId        String?         @map("folder_id") @db.Uuid
+  name            String
+  mimeType        String          @map("mime_type")
+  sizeBytes       BigInt          @map("size_bytes")
+  modifiedTime    DateTime        @map("modified_time")
+  webViewLink     String?         @map("web_view_link")
+  md5Checksum     String?         @map("md5_checksum")
+  driveVersion    String?         @map("drive_version")
+  path            String?
+  isFolder        Boolean         @default(false) @map("is_folder")
+  discoveryStatus DiscoveryStatus @default(pending) @map("discovery_status")
+  trashed         Boolean         @default(false)
+  discoveredAt    DateTime        @default(now()) @map("discovered_at")
+  lastSeenAt      DateTime        @updatedAt @map("last_seen_at")
+
+  tenant              Tenant               @relation(fields: [tenantId], references: [tenantId])
+  sharedDrive         SharedDrive          @relation(fields: [sharedDriveId], references: [sharedDriveId])
+  folder              DriveFolder?         @relation(fields: [folderId], references: [folderId])
+  documents           Document[]
+  imageAssets         ImageAsset[]
+  ingestionFileErrors IngestionFileError[]
+
+  @@unique([tenantId, driveFileId])
+  @@index([sharedDriveId, discoveryStatus])
+  @@index([sharedDriveId, mimeType])
+  @@index([sharedDriveId, modifiedTime])
+  @@index([sharedDriveId, folderId])
+  @@index([mimeType, modifiedTime])
+  @@map("source_files")
+}
+
+model Document {
+  documentId         String         @id @default(dbgenerated("gen_random_uuid()")) @map("document_id") @db.Uuid
+  tenantId           String         @map("tenant_id") @db.Uuid
+  sourceFileId       String         @map("source_file_id") @db.Uuid
+  clientId           String?        @map("client_id") @db.Uuid
+  documentCategoryId String?        @map("document_category_id") @db.Uuid
+  fiscalPeriodId     String?        @map("fiscal_period_id") @db.Uuid
+  title              String
+  currentStatus      DocumentStatus @default(discovered) @map("current_status")
+  isSearchable       Boolean        @default(false) @map("is_searchable")
+  currentVersionId   String?        @map("current_version_id") @db.Uuid
+  sensitivity        String?
+  createdAt          DateTime       @default(now()) @map("created_at")
+  updatedAt          DateTime       @updatedAt @map("updated_at")
+
+  tenant             Tenant                          @relation(fields: [tenantId], references: [tenantId])
+  sourceFile         SourceFile                      @relation(fields: [sourceFileId], references: [sourceFileId])
+  client             Client?                         @relation(fields: [clientId], references: [clientId])
+  documentCategory   DocumentCategory?               @relation(fields: [documentCategoryId], references: [documentCategoryId])
+  fiscalPeriod       FiscalPeriod?                   @relation(fields: [fiscalPeriodId], references: [fiscalPeriodId])
+  versions           DocumentVersion[]
+  metadata           DocumentMetadata[]
+  accessGrants       DocumentAccessGrant[]
+  semanticChunks     SemanticChunk[]
+  vectorIndexEntries VectorIndexEntry[]
+  candidateResults   CandidateResult[]
+  evaluationExpected EvaluationQueryExpectedResult[]
+
+  @@unique([tenantId, sourceFileId])
+  @@index([clientId, currentStatus, isSearchable])
+  @@index([fiscalPeriodId, currentStatus, isSearchable])
+  @@index([documentCategoryId, currentStatus, isSearchable])
+  @@map("documents")
+}
+
+model DocumentVersion {
+  documentVersionId  String   @id @default(dbgenerated("gen_random_uuid()")) @map("document_version_id") @db.Uuid
+  documentId         String   @map("document_id") @db.Uuid
+  driveRevisionId    String?  @map("drive_revision_id")
+  modifiedTime       DateTime @map("modified_time")
+  fileSizeBytes      BigInt?  @map("file_size_bytes")
+  versionNumber      Int      @map("version_number")
+  invalidationReason String?  @map("invalidation_reason")
+  isCurrent          Boolean  @default(true) @map("is_current")
+  createdAt          DateTime @default(now()) @map("created_at")
+
+  document            Document             @relation(fields: [documentId], references: [documentId])
+  processingDecisions ProcessingDecision[]
+  extractionRuns      ExtractionRun[]
+  extractedContents   ExtractedContent[]
+  documentPages       DocumentPage[]
+  normalizationRuns   NormalizationRun[]
+  normalizedTexts     NormalizedText[]
+  semanticChunks      SemanticChunk[]
+
+  @@map("document_versions")
+}
+
+model DocumentMetadata {
+  metadataId   String    @id @default(dbgenerated("gen_random_uuid()")) @map("metadata_id") @db.Uuid
+  documentId   String    @map("document_id") @db.Uuid
+  key          String
+  valueText    String?   @map("value_text")
+  valueNumber  Decimal?  @map("value_number")
+  valueDate    DateTime? @map("value_date") @db.Date
+  valueJson    Json?     @map("value_json")
+  source       String?
+  confidence   Decimal?  @db.Decimal(5, 4)
+  isFilterable Boolean   @default(false) @map("is_filterable")
+  isSensitive  Boolean   @default(false) @map("is_sensitive")
+  createdAt    DateTime  @default(now()) @map("created_at")
+
+  document Document @relation(fields: [documentId], references: [documentId])
+
+  @@map("document_metadata")
+}
+
+model ProcessingDecision {
+  processingDecisionId    String   @id @default(dbgenerated("gen_random_uuid()")) @map("processing_decision_id") @db.Uuid
+  documentVersionId       String   @map("document_version_id") @db.Uuid
+  supportedFileTypeRuleId String?  @map("supported_file_type_rule_id") @db.Uuid
+  decision                String
+  reasonCode              String?  @map("reason_code")
+  requiresOcr             Boolean  @default(false) @map("requires_ocr")
+  requiresLayout          Boolean  @default(false) @map("requires_layout")
+  decidedAt               DateTime @default(now()) @map("decided_at")
+
+  documentVersion       DocumentVersion        @relation(fields: [documentVersionId], references: [documentVersionId])
+  supportedFileTypeRule SupportedFileTypeRule? @relation(fields: [supportedFileTypeRuleId], references: [supportedFileTypeRuleId])
+
+  @@map("processing_decisions")
+}
+
+// ─────────────────────────────────────────────
+// DRIVE INGESTION
+// ─────────────────────────────────────────────
+
+model IngestionRun {
+  ingestionRunId String    @id @default(dbgenerated("gen_random_uuid()")) @map("ingestion_run_id") @db.Uuid
+  sharedDriveId  String    @map("shared_drive_id") @db.Uuid
+  tenantId       String    @map("tenant_id") @db.Uuid
+  status         RunStatus @default(pending)
+  startedAt      DateTime? @map("started_at")
+  finishedAt     DateTime? @map("finished_at")
+  discovered     Int       @default(0)
+  created        Int       @default(0)
+  updated        Int       @default(0)
+  unchanged      Int       @default(0)
+  failed         Int       @default(0)
+  errorSummary   String?   @map("error_summary")
+  correlationId  String?   @map("correlation_id") @db.Uuid
+  createdAt      DateTime  @default(now()) @map("created_at")
+
+  sharedDrive SharedDrive          @relation(fields: [sharedDriveId], references: [sharedDriveId])
+  errors      IngestionFileError[]
+
+  @@index([sharedDriveId, status])
+  @@index([tenantId, createdAt])
+  @@map("ingestion_runs")
+}
+
+model IngestionFileError {
+  ingestionFileErrorId String   @id @default(dbgenerated("gen_random_uuid()")) @map("ingestion_file_error_id") @db.Uuid
+  ingestionRunId       String   @map("ingestion_run_id") @db.Uuid
+  driveFileId          String?  @map("drive_file_id")
+  sourceFileId         String?  @map("source_file_id") @db.Uuid
+  fileName             String?  @map("file_name")
+  errorCode            String   @map("error_code")
+  message              String
+  retryable            Boolean  @default(true)
+  attemptCount         Int      @default(1) @map("attempt_count")
+  createdAt            DateTime @default(now()) @map("created_at")
+  updatedAt            DateTime @updatedAt @map("updated_at")
+
+  ingestionRun IngestionRun @relation(fields: [ingestionRunId], references: [ingestionRunId])
+  sourceFile   SourceFile?  @relation(fields: [sourceFileId], references: [sourceFileId])
+
+  @@index([ingestionRunId, errorCode])
+  @@map("ingestion_file_errors")
+}
+
+// ─────────────────────────────────────────────
+// PIPELINE & JOBS
+// ─────────────────────────────────────────────
+
+model PipelineStage {
+  pipelineStageId   String  @id @default(dbgenerated("gen_random_uuid()")) @map("pipeline_stage_id") @db.Uuid
+  code              String  @unique
+  name              String
+  stageOrder        Int     @map("stage_order")
+  description       String?
+  inputContractRef  String? @map("input_contract_ref")
+  outputContractRef String? @map("output_contract_ref")
+  enabled           Boolean @default(true)
+
+  jobDefinitions     PipelineJobDefinition[]
+  metricObservations MetricObservation[]
+  errorEvents        ErrorEvent[]
+
+  @@map("pipeline_stages")
+}
+
+model RetryPolicy {
+  retryPolicyId    String               @id @default(dbgenerated("gen_random_uuid()")) @map("retry_policy_id") @db.Uuid
+  name             String
+  errorType        String               @map("error_type")
+  maxAttempts      Int                  @map("max_attempts")
+  backoffStrategy  String               @map("backoff_strategy")
+  baseDelaySeconds Int                  @map("base_delay_seconds")
+  jitterEnabled    Boolean              @default(true) @map("jitter_enabled")
+  terminalAction   DeadLetterNextAction @map("terminal_action")
+  enabled          Boolean              @default(true)
+
+  jobDefinitions PipelineJobDefinition[]
+
+  @@map("retry_policies")
+}
+
+model PipelineJobDefinition {
+  jobDefinitionId String  @id @default(dbgenerated("gen_random_uuid()")) @map("job_definition_id") @db.Uuid
+  stageId         String  @map("stage_id") @db.Uuid
+  jobName         String  @map("job_name")
+  triggerType     String  @map("trigger_type")
+  containerImage  String? @map("container_image")
+  maxConcurrency  Int     @default(1) @map("max_concurrency")
+  retryPolicyId   String? @map("retry_policy_id") @db.Uuid
+  enabled         Boolean @default(true)
+
+  stage       PipelineStage    @relation(fields: [stageId], references: [pipelineStageId])
+  retryPolicy RetryPolicy?     @relation(fields: [retryPolicyId], references: [retryPolicyId])
+  jobRuns     PipelineJobRun[]
+
+  @@map("pipeline_job_definitions")
+}
+
+model PipelineJobRun {
+  jobRunId             String    @id @default(dbgenerated("gen_random_uuid()")) @map("job_run_id") @db.Uuid
+  jobDefinitionId      String    @map("job_definition_id") @db.Uuid
+  correlationId        String?   @map("correlation_id") @db.Uuid
+  status               RunStatus @default(pending)
+  startedAt            DateTime? @map("started_at")
+  finishedAt           DateTime? @map("finished_at")
+  itemsTotal           Int       @default(0) @map("items_total")
+  itemsSucceeded       Int       @default(0) @map("items_succeeded")
+  itemsFailed          Int       @default(0) @map("items_failed")
+  triggeredByActorType String?   @map("triggered_by_actor_type")
+  triggeredByUserId    String?   @map("triggered_by_user_id") @db.Uuid
+  triggeredByActorRef  String?   @map("triggered_by_actor_ref")
+
+  jobDefinition      PipelineJobDefinition     @relation(fields: [jobDefinitionId], references: [jobDefinitionId])
+  triggeredByUser    User?                     @relation(fields: [triggeredByUserId], references: [userId])
+  jobAttempts        JobAttempt[]
+  stateTransitions   PipelineStateTransition[]
+  invalidationEvents InvalidationEvent[]
+  extractionRuns     ExtractionRun[]
+  embeddingBatchRuns EmbeddingBatchRun[]
+  indexingRuns       IndexingRun[]
+  auditEvents        AuditEvent[]
+  errorEvents        ErrorEvent[]
+  deadLetterRecords  DeadLetterRecord[]
+
+  @@map("pipeline_job_runs")
+}
+
+model JobAttempt {
+  jobAttemptId     String           @id @default(dbgenerated("gen_random_uuid()")) @map("job_attempt_id") @db.Uuid
+  jobRunId         String           @map("job_run_id") @db.Uuid
+  entityType       String           @map("entity_type")
+  entityId         String           @map("entity_id") @db.Uuid
+  attemptNumber    Int              @map("attempt_number")
+  status           RunStatus        @default(pending)
+  integration      IntegrationCode?
+  startedAt        DateTime?        @map("started_at")
+  finishedAt       DateTime?        @map("finished_at")
+  nextRetryAt      DateTime?        @map("next_retry_at")
+  safeErrorMessage String?          @map("safe_error_message")
+
+  jobRun PipelineJobRun @relation(fields: [jobRunId], references: [jobRunId])
+
+  @@map("job_attempts")
+}
+
+model PipelineStateTransition {
+  stateTransitionId String   @id @default(dbgenerated("gen_random_uuid()")) @map("state_transition_id") @db.Uuid
+  entityType        String   @map("entity_type")
+  entityId          String   @map("entity_id") @db.Uuid
+  fromState         String?  @map("from_state")
+  toState           String   @map("to_state")
+  reason            String?
+  jobRunId          String?  @map("job_run_id") @db.Uuid
+  correlationId     String?  @map("correlation_id") @db.Uuid
+  actorType         String?  @map("actor_type")
+  actorUserId       String?  @map("actor_user_id") @db.Uuid
+  actorRef          String?  @map("actor_ref")
+  createdAt         DateTime @default(now()) @map("created_at")
+
+  jobRun    PipelineJobRun? @relation(fields: [jobRunId], references: [jobRunId])
+  actorUser User?           @relation("ActorUser", fields: [actorUserId], references: [userId])
+
+  @@map("pipeline_state_transitions")
+}
+
+model InvalidationEvent {
+  invalidationEventId String   @id @default(dbgenerated("gen_random_uuid()")) @map("invalidation_event_id") @db.Uuid
+  entityType          String   @map("entity_type")
+  entityId            String   @map("entity_id") @db.Uuid
+  reason              String
+  detectedByJobRunId  String?  @map("detected_by_job_run_id") @db.Uuid
+  sourceHashBefore    String?  @map("source_hash_before")
+  sourceHashAfter     String?  @map("source_hash_after")
+  targetStage         String?  @map("target_stage")
+  createdAt           DateTime @default(now()) @map("created_at")
+
+  detectedByJobRun PipelineJobRun? @relation(fields: [detectedByJobRunId], references: [jobRunId])
+
+  @@map("invalidation_events")
+}
+
+// ─────────────────────────────────────────────
+// EXTRACTION & OCR
+// ─────────────────────────────────────────────
+
+model ExtractionRun {
+  extractionRunId   String    @id @default(dbgenerated("gen_random_uuid()")) @map("extraction_run_id") @db.Uuid
+  documentVersionId String    @map("document_version_id") @db.Uuid
+  jobRunId          String?   @map("job_run_id") @db.Uuid
+  extractorName     String    @map("extractor_name")
+  extractorVersion  String?   @map("extractor_version")
+  status            RunStatus @default(pending)
+  startedAt         DateTime? @map("started_at")
+  finishedAt        DateTime? @map("finished_at")
+  rawTextChars      Int?      @map("raw_text_chars")
+  pageCount         Int?      @map("page_count")
+  sectionCount      Int?      @map("section_count")
+  tableCount        Int?      @map("table_count")
+  warningsJson      Json?     @map("warnings_json")
+
+  documentVersion   DocumentVersion    @relation(fields: [documentVersionId], references: [documentVersionId])
+  jobRun            PipelineJobRun?    @relation(fields: [jobRunId], references: [jobRunId])
+  extractedContents ExtractedContent[]
+  ocrLayoutRuns     OcrLayoutRun[]
+  normalizationRuns NormalizationRun[]
+
+  @@index([documentVersionId, status])
+  @@map("extraction_runs")
+}
+
+model ExtractedContent {
+  extractedContentId String   @id @default(dbgenerated("gen_random_uuid()")) @map("extracted_content_id") @db.Uuid
+  extractionRunId    String   @map("extraction_run_id") @db.Uuid
+  documentVersionId  String   @map("document_version_id") @db.Uuid
+  contentType        String   @map("content_type")
+  rawTextRef         String?  @map("raw_text_ref")
+  rawTextHash        String?  @map("raw_text_hash")
+  language           String?
+  charCount          Int?     @map("char_count")
+  storageLocation    String?  @map("storage_location")
+  createdAt          DateTime @default(now()) @map("created_at")
+
+  extractionRun   ExtractionRun   @relation(fields: [extractionRunId], references: [extractionRunId])
+  documentVersion DocumentVersion @relation(fields: [documentVersionId], references: [documentVersionId])
+
+  @@map("extracted_contents")
+}
+
+model DocumentPage {
+  documentPageId    String   @id @default(dbgenerated("gen_random_uuid()")) @map("document_page_id") @db.Uuid
+  documentVersionId String   @map("document_version_id") @db.Uuid
+  pageNumber        Int      @map("page_number")
+  width             Decimal? @db.Decimal(10, 2)
+  height            Decimal? @db.Decimal(10, 2)
+  textChars         Int?     @map("text_chars")
+  ocrConfidence     Decimal? @map("ocr_confidence") @db.Decimal(5, 4)
+  hasTables         Boolean  @default(false) @map("has_tables")
+  hasImages         Boolean  @default(false) @map("has_images")
+
+  documentVersion DocumentVersion  @relation(fields: [documentVersionId], references: [documentVersionId])
+  layoutBlocks    LayoutBlock[]
+  extractedTables ExtractedTable[]
+  imageAssets     ImageAsset[]
+
+  @@unique([documentVersionId, pageNumber])
+  @@map("document_pages")
+}
+
+model OcrLayoutRun {
+  ocrRunId        String    @id @default(dbgenerated("gen_random_uuid()")) @map("ocr_run_id") @db.Uuid
+  extractionRunId String    @map("extraction_run_id") @db.Uuid
+  provider        String
+  processorRef    String?   @map("processor_ref")
+  status          RunStatus @default(pending)
+  avgConfidence   Decimal?  @map("avg_confidence") @db.Decimal(5, 4)
+  pagesProcessed  Int?      @map("pages_processed")
+  costEstimate    Decimal?  @map("cost_estimate") @db.Decimal(10, 6)
+  resultRef       String?   @map("result_ref")
+  createdAt       DateTime  @default(now()) @map("created_at")
+
+  extractionRun   ExtractionRun    @relation(fields: [extractionRunId], references: [extractionRunId])
+  layoutBlocks    LayoutBlock[]
+  extractedTables ExtractedTable[]
+
+  @@map("ocr_layout_runs")
+}
+
+model LayoutBlock {
+  layoutBlockId  String   @id @default(dbgenerated("gen_random_uuid()")) @map("layout_block_id") @db.Uuid
+  ocrRunId       String   @map("ocr_run_id") @db.Uuid
+  documentPageId String   @map("document_page_id") @db.Uuid
+  blockType      String   @map("block_type")
+  text           String?
+  bboxJson       Json?    @map("bbox_json")
+  confidence     Decimal? @db.Decimal(5, 4)
+  readingOrder   Int?     @map("reading_order")
+  createdAt      DateTime @default(now()) @map("created_at")
+
+  ocrRun       OcrLayoutRun @relation(fields: [ocrRunId], references: [ocrRunId])
+  documentPage DocumentPage @relation(fields: [documentPageId], references: [documentPageId])
+
+  @@map("layout_blocks")
+}
+
+model ExtractedTable {
+  extractedTableId String   @id @default(dbgenerated("gen_random_uuid()")) @map("extracted_table_id") @db.Uuid
+  documentPageId   String   @map("document_page_id") @db.Uuid
+  ocrRunId         String?  @map("ocr_run_id") @db.Uuid
+  title            String?
+  bboxJson         Json?    @map("bbox_json")
+  rowCount         Int?     @map("row_count")
+  columnCount      Int?     @map("column_count")
+  dataJson         Json?    @map("data_json")
+  confidence       Decimal? @db.Decimal(5, 4)
+  source           String?
+
+  documentPage DocumentPage  @relation(fields: [documentPageId], references: [documentPageId])
+  ocrRun       OcrLayoutRun? @relation(fields: [ocrRunId], references: [ocrRunId])
+
+  @@map("extracted_tables")
+}
+
+model ImageAsset {
+  imageAssetId     String  @id @default(dbgenerated("gen_random_uuid()")) @map("image_asset_id") @db.Uuid
+  documentPageId   String? @map("document_page_id") @db.Uuid
+  sourceFileId     String? @map("source_file_id") @db.Uuid
+  bboxJson         Json?   @map("bbox_json")
+  imageRef         String? @map("image_ref")
+  captionText      String? @map("caption_text")
+  hash             String?
+  widthPx          Int?    @map("width_px")
+  heightPx         Int?    @map("height_px")
+  extractionSource String? @map("extraction_source")
+
+  documentPage DocumentPage? @relation(fields: [documentPageId], references: [documentPageId])
+  sourceFile   SourceFile?   @relation(fields: [sourceFileId], references: [sourceFileId])
+
+  @@map("image_assets")
+}
+
+// ─────────────────────────────────────────────
+// NORMALIZATION & CHUNKING
+// ─────────────────────────────────────────────
+
+model NormalizationRun {
+  normalizationRunId String    @id @default(dbgenerated("gen_random_uuid()")) @map("normalization_run_id") @db.Uuid
+  documentVersionId  String    @map("document_version_id") @db.Uuid
+  extractionRunId    String?   @map("extraction_run_id") @db.Uuid
+  rulesVersion       String?   @map("rules_version")
+  status             RunStatus @default(pending)
+  inputHash          String?   @map("input_hash")
+  outputHash         String?   @map("output_hash")
+  charsBefore        Int?      @map("chars_before")
+  charsAfter         Int?      @map("chars_after")
+  warningsJson       Json?     @map("warnings_json")
+  createdAt          DateTime  @default(now()) @map("created_at")
+
+  documentVersion DocumentVersion  @relation(fields: [documentVersionId], references: [documentVersionId])
+  extractionRun   ExtractionRun?   @relation(fields: [extractionRunId], references: [extractionRunId])
+  normalizedTexts NormalizedText[]
+
+  @@map("normalization_runs")
+}
+
+model NormalizedText {
+  normalizedTextId   String   @id @default(dbgenerated("gen_random_uuid()")) @map("normalized_text_id") @db.Uuid
+  normalizationRunId String   @map("normalization_run_id") @db.Uuid
+  documentVersionId  String   @map("document_version_id") @db.Uuid
+  textRef            String?  @map("text_ref")
+  contentHash        String?  @map("content_hash")
+  language           String?
+  charCount          Int?     @map("char_count")
+  storageLocation    String?  @map("storage_location")
+  createdAt          DateTime @default(now()) @map("created_at")
+
+  normalizationRun NormalizationRun @relation(fields: [normalizationRunId], references: [normalizationRunId])
+  documentVersion  DocumentVersion  @relation(fields: [documentVersionId], references: [documentVersionId])
+  semanticChunks   SemanticChunk[]
+
+  @@map("normalized_texts")
+}
+
+model ChunkingRuleVersion {
+  chunkingRuleVersionId String  @id @default(dbgenerated("gen_random_uuid()")) @map("chunking_rule_version_id") @db.Uuid
+  name                  String
+  version               String
+  chunkSizeTarget       Int     @map("chunk_size_target")
+  overlapTarget         Int     @map("overlap_target")
+  strategy              String
+  preserveHeadings      Boolean @default(true) @map("preserve_headings")
+  preserveTables        Boolean @default(true) @map("preserve_tables")
+  enabled               Boolean @default(true)
+
+  semanticChunks SemanticChunk[]
+
+  @@unique([name, version])
+  @@map("chunking_rule_versions")
+}
+
+model SemanticChunk {
+  chunkId               String      @id @default(dbgenerated("gen_random_uuid()")) @map("chunk_id") @db.Uuid
+  documentId            String      @map("document_id") @db.Uuid
+  documentVersionId     String      @map("document_version_id") @db.Uuid
+  normalizedTextId      String?     @map("normalized_text_id") @db.Uuid
+  chunkingRuleVersionId String?     @map("chunking_rule_version_id") @db.Uuid
+  ordinal               Int
+  text                  String
+  contentHash           String?     @map("content_hash")
+  tokenCount            Int?        @map("token_count")
+  startOffset           Int?        @map("start_offset")
+  endOffset             Int?        @map("end_offset")
+  pageStart             Int?        @map("page_start")
+  pageEnd               Int?        @map("page_end")
+  heading               String?
+  metadata              Json?
+  readyForEmbedding     Boolean     @default(false) @map("ready_for_embedding")
+  status                ChunkStatus @default(active)
+  createdAt             DateTime    @default(now()) @map("created_at")
+
+  document              Document                        @relation(fields: [documentId], references: [documentId])
+  documentVersion       DocumentVersion                 @relation(fields: [documentVersionId], references: [documentVersionId])
+  normalizedText        NormalizedText?                 @relation(fields: [normalizedTextId], references: [normalizedTextId])
+  chunkingRuleVersion   ChunkingRuleVersion?            @relation(fields: [chunkingRuleVersionId], references: [chunkingRuleVersionId])
+  assetLinks            ChunkAssetLink[]
+  embeddingCacheEntries EmbeddingCacheEntry[]
+  chunkEmbeddings       ChunkEmbedding[]
+  vectorIndexEntries    VectorIndexEntry[]
+  candidateResults      CandidateResult[]
+  deadLetterRecords     DeadLetterRecord[]
+  evaluationExpected    EvaluationQueryExpectedResult[]
+
+  @@index([documentId, status])
+  @@index([contentHash])
+  @@index([documentId, ordinal])
+  @@map("semantic_chunks")
+}
+
+model ChunkAssetLink {
+  chunkAssetLinkId String   @id @default(dbgenerated("gen_random_uuid()")) @map("chunk_asset_link_id") @db.Uuid
+  chunkId          String   @map("chunk_id") @db.Uuid
+  assetType        String   @map("asset_type")
+  assetId          String   @map("asset_id") @db.Uuid
+  relationshipType String   @map("relationship_type")
+  pageNumber       Int?     @map("page_number")
+  relevanceScore   Decimal? @map("relevance_score") @db.Decimal(5, 4)
+  createdAt        DateTime @default(now()) @map("created_at")
+
+  chunk SemanticChunk @relation(fields: [chunkId], references: [chunkId])
+
+  @@map("chunk_asset_links")
+}
+
+// ─────────────────────────────────────────────
+// EMBEDDINGS & VECTOR
+// ─────────────────────────────────────────────
+
+model EmbeddingModel {
+  embeddingModelId String   @id @default(dbgenerated("gen_random_uuid()")) @map("embedding_model_id") @db.Uuid
+  provider         String
+  modelName        String   @map("model_name")
+  dimension        Int
+  version          String?
+  modality         String?
+  tokenLimit       Int?     @map("token_limit")
+  costPer1kTokens  Decimal? @map("cost_per_1k_tokens") @db.Decimal(10, 6)
+  status           String   @default("active")
+
+  embeddingBatchRuns    EmbeddingBatchRun[]
+  embeddingCacheEntries EmbeddingCacheEntry[]
+  chunkEmbeddings       ChunkEmbedding[]
+  queryEmbeddings       QueryEmbedding[]
+
+  @@unique([provider, modelName, version])
+  @@map("embedding_models")
+}
+
+model EmbeddingBatchRun {
+  embeddingBatchRunId String    @id @default(dbgenerated("gen_random_uuid()")) @map("embedding_batch_run_id") @db.Uuid
+  jobRunId            String?   @map("job_run_id") @db.Uuid
+  embeddingModelId    String    @map("embedding_model_id") @db.Uuid
+  batchKey            String?   @map("batch_key")
+  status              RunStatus @default(pending)
+  chunkCount          Int       @default(0) @map("chunk_count")
+  tokenCount          Int       @default(0) @map("token_count")
+  costEstimate        Decimal?  @map("cost_estimate") @db.Decimal(10, 6)
+  startedAt           DateTime? @map("started_at")
+  finishedAt          DateTime? @map("finished_at")
+
+  jobRun          PipelineJobRun?  @relation(fields: [jobRunId], references: [jobRunId])
+  embeddingModel  EmbeddingModel   @relation(fields: [embeddingModelId], references: [embeddingModelId])
+  chunkEmbeddings ChunkEmbedding[]
+
+  @@map("embedding_batch_runs")
+}
+
+model EmbeddingCacheEntry {
+  embeddingCacheEntryId String      @id @default(dbgenerated("gen_random_uuid()")) @map("embedding_cache_entry_id") @db.Uuid
+  cacheKey              String      @unique @map("cache_key")
+  chunkId               String      @map("chunk_id") @db.Uuid
+  embeddingModelId      String      @map("embedding_model_id") @db.Uuid
+  contentHash           String      @map("content_hash")
+  rulesVersion          String?     @map("rules_version")
+  status                CacheStatus @default(valid)
+  vectorHash            String?     @map("vector_hash")
+  validUntil            DateTime?   @map("valid_until")
+  invalidationReason    String?     @map("invalidation_reason")
+  createdAt             DateTime    @default(now()) @map("created_at")
+
+  chunk           SemanticChunk    @relation(fields: [chunkId], references: [chunkId])
+  embeddingModel  EmbeddingModel   @relation(fields: [embeddingModelId], references: [embeddingModelId])
+  chunkEmbeddings ChunkEmbedding[]
+
+  @@map("embedding_cache_entries")
+}
+
+model ChunkEmbedding {
+  embeddingId         String      @id @default(dbgenerated("gen_random_uuid()")) @map("embedding_id") @db.Uuid
+  chunkId             String      @map("chunk_id") @db.Uuid
+  embeddingModelId    String      @map("embedding_model_id") @db.Uuid
+  cacheEntryId        String?     @map("cache_entry_id") @db.Uuid
+  embeddingBatchRunId String?     @map("embedding_batch_run_id") @db.Uuid
+  dimension           Int
+  vectorStorageRef    String?     @map("vector_storage_ref")
+  tokenCount          Int?        @map("token_count")
+  contentHash         String?     @map("content_hash")
+  generatedAt         DateTime    @default(now()) @map("generated_at")
+  status              ChunkStatus @default(active)
+
+  chunk              SemanticChunk        @relation(fields: [chunkId], references: [chunkId])
+  embeddingModel     EmbeddingModel       @relation(fields: [embeddingModelId], references: [embeddingModelId])
+  cacheEntry         EmbeddingCacheEntry? @relation(fields: [cacheEntryId], references: [embeddingCacheEntryId])
+  embeddingBatchRun  EmbeddingBatchRun?   @relation(fields: [embeddingBatchRunId], references: [embeddingBatchRunId])
+  vectorIndexEntries VectorIndexEntry[]
+
+  @@map("chunk_embeddings")
+}
+
+model VectorIndex {
+  vectorIndexId         String   @id @default(dbgenerated("gen_random_uuid()")) @map("vector_index_id") @db.Uuid
+  provider              String
+  indexName             String   @unique @map("index_name")
+  region                String?
+  dimension             Int
+  distanceMetric        String   @map("distance_metric")
+  metadataSchemaVersion String?  @map("metadata_schema_version")
+  status                String   @default("active")
+  createdAt             DateTime @default(now()) @map("created_at")
+
+  entries        VectorIndexEntry[]
+  indexingRuns   IndexingRun[]
+  evaluationRuns EvaluationRun[]
+
+  @@map("vector_indexes")
+}
+
+model VectorIndexEntry {
+  vectorIndexEntryId String                 @id @default(dbgenerated("gen_random_uuid()")) @map("vector_index_entry_id") @db.Uuid
+  vectorIndexId      String                 @map("vector_index_id") @db.Uuid
+  embeddingId        String                 @map("embedding_id") @db.Uuid
+  chunkId            String                 @map("chunk_id") @db.Uuid
+  documentId         String                 @map("document_id") @db.Uuid
+  externalVectorId   String?                @map("external_vector_id")
+  contentHash        String?                @map("content_hash")
+  driveFileId        String?                @map("drive_file_id")
+  metadataJson       Json?                  @map("metadata_json")
+  status             VectorIndexEntryStatus @default(pending)
+  indexedAt          DateTime?              @map("indexed_at")
+  removedAt          DateTime?              @map("removed_at")
+  staleAt            DateTime?              @map("stale_at")
+  lastSyncedAt       DateTime?              @map("last_synced_at")
+  lastErrorCode      String?                @map("last_error_code")
+  lastErrorMessage   String?                @map("last_error_message")
+  attemptCount       Int                    @default(0) @map("attempt_count")
+  latencyMs          Int?                   @map("latency_ms")
+
+  vectorIndex      VectorIndex       @relation(fields: [vectorIndexId], references: [vectorIndexId])
+  chunkEmbedding   ChunkEmbedding    @relation(fields: [embeddingId], references: [embeddingId])
+  chunk            SemanticChunk     @relation(fields: [chunkId], references: [chunkId])
+  document         Document          @relation(fields: [documentId], references: [documentId])
+  candidateResults CandidateResult[]
+
+  @@index([chunkId, status])
+  @@index([documentId, status])
+  @@index([contentHash])
+  @@map("vector_index_entries")
+}
+
+model IndexingRun {
+  indexingRunId    String    @id @default(dbgenerated("gen_random_uuid()")) @map("indexing_run_id") @db.Uuid
+  jobRunId         String?   @map("job_run_id") @db.Uuid
+  vectorIndexId    String    @map("vector_index_id") @db.Uuid
+  batchKey         String?   @map("batch_key")
+  status           RunStatus @default(pending)
+  entriesAttempted Int       @default(0) @map("entries_attempted")
+  entriesIndexed   Int       @default(0) @map("entries_indexed")
+  entriesFailed    Int       @default(0) @map("entries_failed")
+  startedAt        DateTime? @map("started_at")
+  finishedAt       DateTime? @map("finished_at")
+
+  jobRun      PipelineJobRun? @relation(fields: [jobRunId], references: [jobRunId])
+  vectorIndex VectorIndex     @relation(fields: [vectorIndexId], references: [vectorIndexId])
+
+  @@map("indexing_runs")
+}
+
+// ─────────────────────────────────────────────
+// SEARCH
+// ─────────────────────────────────────────────
+
+model SearchSession {
+  searchSessionId String   @id @default(dbgenerated("gen_random_uuid()")) @map("search_session_id") @db.Uuid
+  tenantId        String   @map("tenant_id") @db.Uuid
+  userId          String   @map("user_id") @db.Uuid
+  authSessionId   String?  @map("auth_session_id") @db.Uuid
+  startedAt       DateTime @default(now()) @map("started_at")
+  clientContextId String?  @map("client_context_id") @db.Uuid
+  userAgentHash   String?  @map("user_agent_hash")
+  ipHash          String?  @map("ip_hash")
+  status          String   @default("active")
+
+  tenant        Tenant        @relation(fields: [tenantId], references: [tenantId])
+  user          User          @relation(fields: [userId], references: [userId])
+  authSession   AuthSession?  @relation(fields: [authSessionId], references: [authSessionId])
+  clientContext Client?       @relation(fields: [clientContextId], references: [clientId])
+  queries       SearchQuery[]
+
+  @@map("search_sessions")
+}
+
+model SearchQuery {
+  searchQueryId   String   @id @default(dbgenerated("gen_random_uuid()")) @map("search_query_id") @db.Uuid
+  searchSessionId String   @map("search_session_id") @db.Uuid
+  userId          String   @map("user_id") @db.Uuid
+  rawQuery        String   @map("raw_query")
+  normalizedQuery String?  @map("normalized_query")
+  queryHash       String?  @map("query_hash")
+  language        String?
+  topK            Int      @default(10) @map("top_k")
+  status          String   @default("active")
+  createdAt       DateTime @default(now()) @map("created_at")
+
+  searchSession       SearchSession          @relation(fields: [searchSessionId], references: [searchSessionId])
+  user                User                   @relation(fields: [userId], references: [userId])
+  filterSet           SearchFilterSet?
+  queryEmbedding      QueryEmbedding?
+  searchResponse      SearchResponse?
+  candidateResults    CandidateResult[]
+  rerankRuns          RerankRun[]
+  searchResults       SearchResult[]
+  auditEvents         AuditEvent[]
+  searchAnalytics     SearchAnalyticsEvent[]
+  llmGeneratedAnswers LlmGeneratedAnswer[]
+
+  @@map("search_queries")
+}
+
+model SearchFilterSet {
+  filterSetId         String   @id @default(dbgenerated("gen_random_uuid()")) @map("filter_set_id") @db.Uuid
+  searchQueryId       String   @unique @map("search_query_id") @db.Uuid
+  clientId            String?  @map("client_id") @db.Uuid
+  fiscalPeriodStartId String?  @map("fiscal_period_start_id") @db.Uuid
+  fiscalPeriodEndId   String?  @map("fiscal_period_end_id") @db.Uuid
+  permissionScopeHash String?  @map("permission_scope_hash")
+  metadataFiltersJson Json?    @map("metadata_filters_json")
+  createdAt           DateTime @default(now()) @map("created_at")
+
+  searchQuery       SearchQuery                  @relation(fields: [searchQueryId], references: [searchQueryId])
+  client            Client?                      @relation(fields: [clientId], references: [clientId])
+  fiscalPeriodStart FiscalPeriod?                @relation("FiscalPeriodStart", fields: [fiscalPeriodStartId], references: [fiscalPeriodId])
+  fiscalPeriodEnd   FiscalPeriod?                @relation("FiscalPeriodEnd", fields: [fiscalPeriodEndId], references: [fiscalPeriodId])
+  categories        SearchFilterSetCategory[]
+  sharedDrives      SearchFilterSetSharedDrive[]
+
+  @@map("search_filter_sets")
+}
+
+model SearchFilterSetCategory {
+  filterSetId        String @map("filter_set_id") @db.Uuid
+  documentCategoryId String @map("document_category_id") @db.Uuid
+
+  filterSet        SearchFilterSet  @relation(fields: [filterSetId], references: [filterSetId])
+  documentCategory DocumentCategory @relation(fields: [documentCategoryId], references: [documentCategoryId])
+
+  @@id([filterSetId, documentCategoryId])
+  @@map("search_filter_set_categories")
+}
+
+model SearchFilterSetSharedDrive {
+  filterSetId   String @map("filter_set_id") @db.Uuid
+  sharedDriveId String @map("shared_drive_id") @db.Uuid
+
+  filterSet   SearchFilterSet @relation(fields: [filterSetId], references: [filterSetId])
+  sharedDrive SharedDrive     @relation(fields: [sharedDriveId], references: [sharedDriveId])
+
+  @@id([filterSetId, sharedDriveId])
+  @@map("search_filter_set_shared_drives")
+}
+
+model QueryEmbedding {
+  queryEmbeddingId String   @id @default(dbgenerated("gen_random_uuid()")) @map("query_embedding_id") @db.Uuid
+  searchQueryId    String   @unique @map("search_query_id") @db.Uuid
+  embeddingModelId String   @map("embedding_model_id") @db.Uuid
+  queryHash        String?  @map("query_hash")
+  dimension        Int
+  vectorStorageRef String?  @map("vector_storage_ref")
+  tokenCount       Int?     @map("token_count")
+  generatedAt      DateTime @default(now()) @map("generated_at")
+
+  searchQuery    SearchQuery    @relation(fields: [searchQueryId], references: [searchQueryId])
+  embeddingModel EmbeddingModel @relation(fields: [embeddingModelId], references: [embeddingModelId])
+
+  @@map("query_embeddings")
+}
+
+model ApiContractVersion {
+  contractVersionId   String    @id @default(dbgenerated("gen_random_uuid()")) @map("contract_version_id") @db.Uuid
+  name                String
+  version             String
+  schemaRef           String?   @map("schema_ref")
+  appliesTo           String?   @map("applies_to")
+  compatibilityStatus String?   @map("compatibility_status")
+  activeFrom          DateTime? @map("active_from")
+  activeTo            DateTime? @map("active_to")
+
+  searchResponses       SearchResponse[]
+  promptTemplatesInput  PromptTemplate[] @relation("InputContract")
+  promptTemplatesOutput PromptTemplate[] @relation("OutputContract")
+
+  @@unique([name, version])
+  @@map("api_contract_versions")
+}
+
+model SearchResponse {
+  searchResponseId  String   @id @default(dbgenerated("gen_random_uuid()")) @map("search_response_id") @db.Uuid
+  searchQueryId     String   @unique @map("search_query_id") @db.Uuid
+  responseStatus    String   @map("response_status")
+  totalCandidates   Int      @default(0) @map("total_candidates")
+  totalResults      Int      @default(0) @map("total_results")
+  latencyMs         Int?     @map("latency_ms")
+  contractVersionId String?  @map("contract_version_id") @db.Uuid
+  payloadHash       String?  @map("payload_hash")
+  createdAt         DateTime @default(now()) @map("created_at")
+
+  searchQuery     SearchQuery               @relation(fields: [searchQueryId], references: [searchQueryId])
+  contractVersion ApiContractVersion?       @relation(fields: [contractVersionId], references: [contractVersionId])
+  cacheEntries    SemanticQueryCacheEntry[]
+
+  @@map("search_responses")
+}
+
+model SemanticQueryCacheEntry {
+  queryCacheEntryId   String      @id @default(dbgenerated("gen_random_uuid()")) @map("query_cache_entry_id") @db.Uuid
+  cacheKey            String      @unique @map("cache_key")
+  normalizedQueryHash String      @map("normalized_query_hash")
+  filterSetHash       String?     @map("filter_set_hash")
+  userScopeHash       String?     @map("user_scope_hash")
+  cachedResponseId    String?     @map("cached_response_id") @db.Uuid
+  resultHash          String?     @map("result_hash")
+  status              CacheStatus @default(valid)
+  ttlSeconds          Int?        @map("ttl_seconds")
+  validUntil          DateTime?   @map("valid_until")
+  hitCount            Int         @default(0) @map("hit_count")
+  createdAt           DateTime    @default(now()) @map("created_at")
+
+  cachedResponse SearchResponse? @relation(fields: [cachedResponseId], references: [searchResponseId])
+
+  @@map("semantic_query_cache_entries")
+}
+
+model CandidateResult {
+  candidateResultId       String    @id @default(dbgenerated("gen_random_uuid()")) @map("candidate_result_id") @db.Uuid
+  searchQueryId           String    @map("search_query_id") @db.Uuid
+  vectorIndexEntryId      String?   @map("vector_index_entry_id") @db.Uuid
+  chunkId                 String?   @map("chunk_id") @db.Uuid
+  documentId              String?   @map("document_id") @db.Uuid
+  semanticScore           Decimal?  @map("semantic_score") @db.Decimal(8, 6)
+  rankRaw                 Int?      @map("rank_raw")
+  returnedByIndexAt       DateTime? @map("returned_by_index_at")
+  metadataPreFilterPassed Boolean   @default(true) @map("metadata_pre_filter_passed")
+
+  searchQuery      SearchQuery       @relation(fields: [searchQueryId], references: [searchQueryId])
+  vectorIndexEntry VectorIndexEntry? @relation(fields: [vectorIndexEntryId], references: [vectorIndexEntryId])
+  chunk            SemanticChunk?    @relation(fields: [chunkId], references: [chunkId])
+  document         Document?         @relation(fields: [documentId], references: [documentId])
+  scoringSignals   ScoringSignal[]
+  searchResults    SearchResult[]
+
+  @@map("candidate_results")
+}
+
+model ScoringProfile {
+  scoringProfileId String  @id @default(dbgenerated("gen_random_uuid()")) @map("scoring_profile_id") @db.Uuid
+  name             String
+  version          String
+  semanticWeight   Decimal @map("semantic_weight") @db.Decimal(5, 4)
+  metadataWeight   Decimal @map("metadata_weight") @db.Decimal(5, 4)
+  recencyWeight    Decimal @map("recency_weight") @db.Decimal(5, 4)
+  bm25Weight       Decimal @map("bm25_weight") @db.Decimal(5, 4)
+  rerankerType     String? @map("reranker_type")
+  enabled          Boolean @default(true)
+
+  rerankRuns     RerankRun[]
+  evaluationRuns EvaluationRun[]
+
+  @@unique([name, version])
+  @@map("scoring_profiles")
+}
+
+model ScoringSignal {
+  scoringSignalId   String   @id @default(dbgenerated("gen_random_uuid()")) @map("scoring_signal_id") @db.Uuid
+  candidateResultId String   @map("candidate_result_id") @db.Uuid
+  signalType        String   @map("signal_type")
+  signalValue       Decimal  @map("signal_value") @db.Decimal(8, 6)
+  weight            Decimal? @db.Decimal(5, 4)
+  explanation       String?
+  createdAt         DateTime @default(now()) @map("created_at")
+
+  candidateResult CandidateResult @relation(fields: [candidateResultId], references: [candidateResultId])
+
+  @@map("scoring_signals")
+}
+
+model RerankRun {
+  rerankRunId      String    @id @default(dbgenerated("gen_random_uuid()")) @map("rerank_run_id") @db.Uuid
+  searchQueryId    String    @map("search_query_id") @db.Uuid
+  scoringProfileId String?   @map("scoring_profile_id") @db.Uuid
+  provider         String?
+  modelName        String?   @map("model_name")
+  status           RunStatus @default(pending)
+  candidatesInput  Int       @default(0) @map("candidates_input")
+  candidatesOutput Int       @default(0) @map("candidates_output")
+  latencyMs        Int?      @map("latency_ms")
+  costEstimate     Decimal?  @map("cost_estimate") @db.Decimal(10, 6)
+  createdAt        DateTime  @default(now()) @map("created_at")
+
+  searchQuery    SearchQuery     @relation(fields: [searchQueryId], references: [searchQueryId])
+  scoringProfile ScoringProfile? @relation(fields: [scoringProfileId], references: [scoringProfileId])
+
+  @@map("rerank_runs")
+}
+
+model SearchResult {
+  searchResultId      String   @id @default(dbgenerated("gen_random_uuid()")) @map("search_result_id") @db.Uuid
+  searchQueryId       String   @map("search_query_id") @db.Uuid
+  candidateResultId   String   @map("candidate_result_id") @db.Uuid
+  rankFinal           Int      @map("rank_final")
+  finalScore          Decimal  @map("final_score") @db.Decimal(8, 6)
+  snippet             String?
+  driveLink           String?  @map("drive_link")
+  explanationJson     Json?    @map("explanation_json")
+  selectedForResponse Boolean  @default(false) @map("selected_for_response")
+  createdAt           DateTime @default(now()) @map("created_at")
+
+  searchQuery     SearchQuery         @relation(fields: [searchQueryId], references: [searchQueryId])
+  candidateResult CandidateResult     @relation(fields: [candidateResultId], references: [candidateResultId])
+  interactions    ResultInteraction[]
+  llmCitations    LlmAnswerCitation[]
+
+  @@map("search_results")
+}
+
+model ResultInteraction {
+  resultInteractionId String   @id @default(dbgenerated("gen_random_uuid()")) @map("result_interaction_id") @db.Uuid
+  searchResultId      String   @map("search_result_id") @db.Uuid
+  userId              String   @map("user_id") @db.Uuid
+  interactionType     String   @map("interaction_type")
+  occurredAt          DateTime @default(now()) @map("occurred_at")
+  dwellTimeMs         Int?     @map("dwell_time_ms")
+  feedbackScore       Int?     @map("feedback_score")
+  feedbackComment     String?  @map("feedback_comment")
+  metadataJson        Json?    @map("metadata_json")
+
+  searchResult SearchResult @relation(fields: [searchResultId], references: [searchResultId])
+  user         User         @relation(fields: [userId], references: [userId])
+
+  @@map("result_interactions")
+}
+
+// ─────────────────────────────────────────────
+// OBSERVABILITY & OPS
+// ─────────────────────────────────────────────
+
+model AuditEvent {
+  auditEventId  String   @id @default(dbgenerated("gen_random_uuid()")) @map("audit_event_id") @db.Uuid
+  tenantId      String   @map("tenant_id") @db.Uuid
+  actorType     String   @map("actor_type")
+  actorUserId   String?  @map("actor_user_id") @db.Uuid
+  actorRef      String?  @map("actor_ref")
+  action        String
+  resourceType  String   @map("resource_type")
+  resourceId    String?  @map("resource_id") @db.Uuid
+  correlationId String?  @map("correlation_id") @db.Uuid
+  jobRunId      String?  @map("job_run_id") @db.Uuid
+  searchQueryId String?  @map("search_query_id") @db.Uuid
+  timestamp     DateTime @default(now())
+  metadataJson  Json?    @map("metadata_json")
+
+  tenant      Tenant          @relation(fields: [tenantId], references: [tenantId])
+  actorUser   User?           @relation("ActorUser", fields: [actorUserId], references: [userId])
+  jobRun      PipelineJobRun? @relation(fields: [jobRunId], references: [jobRunId])
+  searchQuery SearchQuery?    @relation(fields: [searchQueryId], references: [searchQueryId])
+
+  @@index([tenantId, timestamp])
+  @@index([resourceType, resourceId])
+  @@map("audit_events")
+}
+
+model SearchAnalyticsEvent {
+  searchAnalyticsEventId String   @id @default(dbgenerated("gen_random_uuid()")) @map("search_analytics_event_id") @db.Uuid
+  searchQueryId          String   @map("search_query_id") @db.Uuid
+  userId                 String   @map("user_id") @db.Uuid
+  eventType              String   @map("event_type")
+  value                  Decimal? @db.Decimal(10, 4)
+  metricJson             Json?    @map("metric_json")
+  createdAt              DateTime @default(now()) @map("created_at")
+
+  searchQuery SearchQuery @relation(fields: [searchQueryId], references: [searchQueryId])
+  user        User        @relation(fields: [userId], references: [userId])
+
+  @@map("search_analytics_events")
+}
+
+model MetricObservation {
+  metricObservationId String   @id @default(dbgenerated("gen_random_uuid()")) @map("metric_observation_id") @db.Uuid
+  metricName          String   @map("metric_name")
+  component           String?
+  stageId             String?  @map("stage_id") @db.Uuid
+  value               Decimal  @db.Decimal(12, 4)
+  unit                String?
+  dimensionsJson      Json?    @map("dimensions_json")
+  correlationId       String?  @map("correlation_id") @db.Uuid
+  observedAt          DateTime @default(now()) @map("observed_at")
+
+  stage PipelineStage? @relation(fields: [stageId], references: [pipelineStageId])
+
+  @@index([metricName, observedAt])
+  @@map("metric_observations")
+}
+
+model CostEvent {
+  costEventId   String   @id @default(dbgenerated("gen_random_uuid()")) @map("cost_event_id") @db.Uuid
+  provider      String
+  service       String
+  entityType    String?  @map("entity_type")
+  entityId      String?  @map("entity_id") @db.Uuid
+  tokens        Int?
+  units         Decimal? @db.Decimal(12, 4)
+  estimatedCost Decimal  @map("estimated_cost") @db.Decimal(10, 6)
+  currency      String   @default("USD")
+  occurredAt    DateTime @default(now()) @map("occurred_at")
+
+  @@index([provider, occurredAt])
+  @@map("cost_events")
+}
+
+model ErrorEvent {
+  errorEventId     String           @id @default(dbgenerated("gen_random_uuid()")) @map("error_event_id") @db.Uuid
+  correlationId    String?          @map("correlation_id") @db.Uuid
+  jobRunId         String?          @map("job_run_id") @db.Uuid
+  entityType       String?          @map("entity_type")
+  entityId         String?          @map("entity_id") @db.Uuid
+  stageId          String?          @map("stage_id") @db.Uuid
+  integration      IntegrationCode?
+  errorCode        String?          @map("error_code")
+  safeErrorMessage String?          @map("safe_error_message")
+  recoverable      Boolean          @default(true)
+  severity         Severity         @default(medium)
+  createdAt        DateTime         @default(now()) @map("created_at")
+
+  jobRun           PipelineJobRun?   @relation(fields: [jobRunId], references: [jobRunId])
+  stage            PipelineStage?    @relation(fields: [stageId], references: [pipelineStageId])
+  deadLetterRecord DeadLetterRecord?
+
+  @@index([severity, createdAt])
+  @@map("error_events")
+}
+
+model DeadLetterRecord {
+  deadLetterId     String               @id @default(dbgenerated("gen_random_uuid()")) @map("dead_letter_id") @db.Uuid
+  errorEventId     String?              @unique @map("error_event_id") @db.Uuid
+  entityType       String               @map("entity_type")
+  entityId         String?              @map("entity_id") @db.Uuid
+  driveFileId      String?              @map("drive_file_id")
+  chunkId          String?              @map("chunk_id") @db.Uuid
+  jobRunId         String?              @map("job_run_id") @db.Uuid
+  correlationId    String?              @map("correlation_id") @db.Uuid
+  pipelineStage    String?              @map("pipeline_stage")
+  integration      IntegrationCode?
+  errorCode        String?              @map("error_code")
+  safeErrorMessage String?              @map("safe_error_message")
+  rawErrorRef      String?              @map("raw_error_ref")
+  attemptCount     Int                  @default(1) @map("attempt_count")
+  firstSeenAt      DateTime             @default(now()) @map("first_seen_at")
+  lastSeenAt       DateTime             @updatedAt @map("last_seen_at")
+  nextAction       DeadLetterNextAction @default(retry) @map("next_action")
+  ownerArea        String?              @map("owner_area")
+  severity         Severity             @default(medium)
+
+  errorEvent ErrorEvent?     @relation(fields: [errorEventId], references: [errorEventId])
+  chunk      SemanticChunk?  @relation(fields: [chunkId], references: [chunkId])
+  jobRun     PipelineJobRun? @relation(fields: [jobRunId], references: [jobRunId])
+
+  @@index([nextAction, severity])
+  @@map("dead_letter_records")
+}
+
+model AlertEvent {
+  alertEventId         String    @id @default(dbgenerated("gen_random_uuid()")) @map("alert_event_id") @db.Uuid
+  severity             Severity
+  component            String
+  message              String
+  entityType           String?   @map("entity_type")
+  entityId             String?   @map("entity_id") @db.Uuid
+  correlationId        String?   @map("correlation_id") @db.Uuid
+  status               String    @default("open")
+  createdAt            DateTime  @default(now()) @map("created_at")
+  acknowledgedByUserId String?   @map("acknowledged_by_user_id") @db.Uuid
+  acknowledgedAt       DateTime? @map("acknowledged_at")
+
+  acknowledgedByUser User? @relation(fields: [acknowledgedByUserId], references: [userId])
+
+  @@index([severity, status])
+  @@map("alert_events")
+}
+
+model IntegrationEndpoint {
+  integrationEndpointId String    @id @default(dbgenerated("gen_random_uuid()")) @map("integration_endpoint_id") @db.Uuid
+  provider              String
+  serviceName           String    @map("service_name")
+  environment           String
+  region                String?
+  baseResource          String?   @map("base_resource")
+  authProfileKey        String?   @map("auth_profile_key")
+  status                String    @default("active")
+  lastHealthCheckAt     DateTime? @map("last_health_check_at")
+
+  @@unique([provider, serviceName, environment])
+  @@map("integration_endpoints")
+}
+
+model SystemConfiguration {
+  configurationId String   @id @default(dbgenerated("gen_random_uuid()")) @map("configuration_id") @db.Uuid
+  tenantId        String?  @map("tenant_id") @db.Uuid
+  key             String
+  valueJson       Json     @map("value_json")
+  scope           String   @default("global")
+  version         Int      @default(1)
+  effectiveFrom   DateTime @default(now()) @map("effective_from")
+  updatedByUserId String?  @map("updated_by_user_id") @db.Uuid
+  status          String   @default("active")
+
+  tenant        Tenant? @relation(fields: [tenantId], references: [tenantId])
+  updatedByUser User?   @relation("UpdatedByUser", fields: [updatedByUserId], references: [userId])
+
+  @@unique([tenantId, key, version])
+  @@map("system_configurations")
+}
+
+// ─────────────────────────────────────────────
+// EVALUATION & LLM
+// ─────────────────────────────────────────────
+
+model EvaluationQuery {
+  evaluationQueryId String   @id @default(dbgenerated("gen_random_uuid()")) @map("evaluation_query_id") @db.Uuid
+  tenantId          String   @map("tenant_id") @db.Uuid
+  queryText         String   @map("query_text")
+  domain            String?
+  difficulty        String?
+  active            Boolean  @default(true)
+  createdAt         DateTime @default(now()) @map("created_at")
+
+  tenant          Tenant                          @relation(fields: [tenantId], references: [tenantId])
+  expectedResults EvaluationQueryExpectedResult[]
+
+  @@map("evaluation_queries")
+}
+
+model EvaluationQueryExpectedResult {
+  evaluationExpectedResultId String  @id @default(dbgenerated("gen_random_uuid()")) @map("evaluation_expected_result_id") @db.Uuid
+  evaluationQueryId          String  @map("evaluation_query_id") @db.Uuid
+  documentId                 String? @map("document_id") @db.Uuid
+  chunkId                    String? @map("chunk_id") @db.Uuid
+  relevanceGrade             Int     @map("relevance_grade")
+  notes                      String?
+
+  evaluationQuery EvaluationQuery @relation(fields: [evaluationQueryId], references: [evaluationQueryId])
+  document        Document?       @relation(fields: [documentId], references: [documentId])
+  chunk           SemanticChunk?  @relation(fields: [chunkId], references: [chunkId])
+
+  @@map("evaluation_query_expected_results")
+}
+
+model EvaluationRun {
+  evaluationRunId  String    @id @default(dbgenerated("gen_random_uuid()")) @map("evaluation_run_id") @db.Uuid
+  scoringProfileId String?   @map("scoring_profile_id") @db.Uuid
+  vectorIndexId    String?   @map("vector_index_id") @db.Uuid
+  startedAt        DateTime? @map("started_at")
+  finishedAt       DateTime? @map("finished_at")
+  status           RunStatus @default(pending)
+  notes            String?
+
+  scoringProfile ScoringProfile?    @relation(fields: [scoringProfileId], references: [scoringProfileId])
+  vectorIndex    VectorIndex?       @relation(fields: [vectorIndexId], references: [vectorIndexId])
+  metrics        EvaluationMetric[]
+
+  @@map("evaluation_runs")
+}
+
+model EvaluationMetric {
+  evaluationMetricId String   @id @default(dbgenerated("gen_random_uuid()")) @map("evaluation_metric_id") @db.Uuid
+  evaluationRunId    String   @map("evaluation_run_id") @db.Uuid
+  metricName         String   @map("metric_name")
+  k                  Int?
+  value              Decimal  @db.Decimal(8, 6)
+  sampleSize         Int?     @map("sample_size")
+  createdAt          DateTime @default(now()) @map("created_at")
+
+  evaluationRun EvaluationRun @relation(fields: [evaluationRunId], references: [evaluationRunId])
+
+  @@map("evaluation_metrics")
+}
+
+model PromptTemplate {
+  promptTemplateId        String   @id @default(dbgenerated("gen_random_uuid()")) @map("prompt_template_id") @db.Uuid
+  name                    String
+  version                 String
+  templateText            String   @map("template_text")
+  inputContractVersionId  String?  @map("input_contract_version_id") @db.Uuid
+  outputContractVersionId String?  @map("output_contract_version_id") @db.Uuid
+  status                  String   @default("active")
+  createdAt               DateTime @default(now()) @map("created_at")
+
+  inputContractVersion  ApiContractVersion?  @relation("InputContract", fields: [inputContractVersionId], references: [contractVersionId])
+  outputContractVersion ApiContractVersion?  @relation("OutputContract", fields: [outputContractVersionId], references: [contractVersionId])
+  llmAnswers            LlmGeneratedAnswer[]
+
+  @@unique([name, version])
+  @@map("prompt_templates")
+}
+
+model LlmGeneratedAnswer {
+  llmAnswerId       String    @id @default(dbgenerated("gen_random_uuid()")) @map("llm_answer_id") @db.Uuid
+  searchQueryId     String    @map("search_query_id") @db.Uuid
+  promptTemplateId  String?   @map("prompt_template_id") @db.Uuid
+  modelName         String    @map("model_name")
+  generatedTextHash String?   @map("generated_text_hash")
+  status            RunStatus @default(pending)
+  latencyMs         Int?      @map("latency_ms")
+  costEstimate      Decimal?  @map("cost_estimate") @db.Decimal(10, 6)
+  createdAt         DateTime  @default(now()) @map("created_at")
+
+  searchQuery    SearchQuery         @relation(fields: [searchQueryId], references: [searchQueryId])
+  promptTemplate PromptTemplate?     @relation(fields: [promptTemplateId], references: [promptTemplateId])
+  citations      LlmAnswerCitation[]
+
+  @@map("llm_generated_answers")
+}
+
+model LlmAnswerCitation {
+  llmAnswerId    String @map("llm_answer_id") @db.Uuid
+  searchResultId String @map("search_result_id") @db.Uuid
+  citationOrder  Int    @map("citation_order")
+
+  llmAnswer    LlmGeneratedAnswer @relation(fields: [llmAnswerId], references: [llmAnswerId])
+  searchResult SearchResult       @relation(fields: [searchResultId], references: [searchResultId])
+
+  @@id([llmAnswerId, searchResultId])
+  @@map("llm_answer_citations")
+}

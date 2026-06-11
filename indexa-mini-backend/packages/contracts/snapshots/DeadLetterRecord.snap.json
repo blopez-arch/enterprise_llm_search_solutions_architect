@@ -1,0 +1,22 @@
+{
+	"attemptCount": "number",
+	"correlationId": "string",
+	"deadLetterId": "string",
+	"documentId": "string",
+	"driveFileId": "string",
+	"entityId": "string",
+	"entityType": "string",
+	"errorCode": "string",
+	"firstSeenAt": "string",
+	"integration": "string",
+	"jobRunId": "string",
+	"lastRetryAction": "string",
+	"lastSeenAt": "string",
+	"nextAction": "string",
+	"ownerArea": "string",
+	"pipelineStage": "string",
+	"rawErrorRef": "string",
+	"safeErrorMessage": "string",
+	"severity": "string",
+	"statusAtFailure": "string"
+}

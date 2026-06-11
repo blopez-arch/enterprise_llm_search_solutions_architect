@@ -1,0 +1,4 @@
+runId,mode,totalQueries,successful,foundInTopK,hitRateAtK,avgPrecisionAtK,avgRecallAtK,avgMrr,avgLatencyMs
+2026-06-07T22-21-04-233Z,lexical,12,12,10,0.8333,0.3,0.7917,0.7917,60.08
+2026-06-07T22-21-04-233Z,semantic,12,12,9,0.75,0.3833,0.75,0.6833,956.67
+2026-06-07T22-21-04-233Z,hybrid,12,12,9,0.75,0.3833,0.75,0.7083,832.17

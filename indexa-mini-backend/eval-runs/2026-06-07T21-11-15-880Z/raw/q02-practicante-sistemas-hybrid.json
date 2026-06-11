@@ -1,0 +1,555 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T21-11-15-880Z",
+		"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid",
+		"queryId": "q02-practicante-sistemas",
+		"mode": "hybrid",
+		"startedAt": "2026-06-07T21:11:24.106Z",
+		"latencyMs": 994,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": [
+		"Miriam_Guadalupe_Jeronimo_Avalos_Practicante Sistemas.pdf",
+		"Luis_Millán_Practicante_TI.pdf"
+	],
+	"request": {
+		"query": "practicante de sistemas",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"mode": "hybrid",
+		"limit": 20,
+		"offset": 0
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid",
+		"query": "practicante de sistemas",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "29d13cde-17cb-4650-bd6b-499eff96b2b8",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "cticante feedback. Retro semanal Mentor Detectar fricciones y ajustar el Semanal 20 min asignado acompañamiento. Ritual Frecuencia Duración estimada Responsable Propósito Corte formal Días 30, 80 y Ambos Evaluar avance, riesgo, 60 min mentores productividad y continuidad. 9. Gobi",
+				"score": 0.53,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7243549823760986,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.53,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "04299e8d-f67e-4c13-a492-aedff99cd88f",
+				"documentId": "db4fbadf-8724-4c12-9ea7-17020761c422",
+				"driveFileId": "1tz_by9c6skosfscirgrrg6ia58sfhjcz",
+				"title": "CV_Dania_Montserrat (2).pdf",
+				"snippet": "ación Web TECNOLOCHICAS Formación intensiva en desarrollo web frontend: HTML5, CSS3 y JavaScript. Proyecto final: sitio web con diseño responsivo y estándares de accesibilidad web. 2020 - Actualidad EXPERIENCIA PROFESIONAL Practicante de Sistemas | DIFRENOSA | Freightliner | Apod",
+				"score": 0.5,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7229951620101929,
+					"semanticScoreNorm": 0.94,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.5,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/CV_Dania_Montserrat (2).pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1tZ_bY9c6sKOsFScIRGRrG6IA58sfhjcz/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "bf02218d-fccf-4038-bfde-55ea8180b666",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "Funcional, con apoyo funcional fuerte de Jorge Mentoría principal de Jorge / Jochis Competencia Enfoque Análisis funcional Funcional Gestión de tiempos y actividades Funcional Metodología de gestión de software Funcional Resolución de problemas Funcional Pensamiento crítico Funci",
+				"score": 0.41,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7172549962997437,
+					"semanticScoreNorm": 0.71,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.41,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "09fcc600-0129-48e0-b770-f070db47e5b2",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "undamentos mínimos, comunicación, disciplina de trabajo y potencial de desarrollo. Corte Día 80 Confirmar productividad controlada, capacidad de entregar tareas reales y respuesta a feedback. Corte Día 130 Evaluar portafolio final, madurez profesional, valor generado y recomendac",
+				"score": 0.39,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7163113355636597,
+					"semanticScoreNorm": 0.67,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.39,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "a26e71c7-0a8f-4676-a09a-1881427b45d9",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "struir o evaluar pantallas simples conectadas a flujos reales. Ayuda a validar adopción, comunicación con usuarios y utilidad real de los entregables. Debe entender componentes, 14 Arquitectura 25 h integraciones y decisiones básicas, sin exigir dominio avanzado. Subtotal por com",
+				"score": 0.37,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7151954770088196,
+					"semanticScoreNorm": 0.63,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.37,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "5f18898d-f0da-4915-9d7c-7ca76c088170",
+				"documentId": "323005ee-fe17-4e70-8a65-e6432f8282d5",
+				"driveFileId": "1e8ju4eg4nqtzdg3vuszoc_d5glmvxzu3",
+				"title": "Cv_Uriel_ITS 1.pdf",
+				"snippet": "currently in a team developing a system that helps a repair shop to manage the inventory it has in a more optimal way since the owner tells us that he has had many data losses or has incorrect data. CERTIFICATIONS • CCNA_Introducción to the networks • Python Fundamentals • Networ",
+				"score": 0.35,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7138053178787231,
+					"semanticScoreNorm": 0.57,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.92,
+					"finalScore": 0.35,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Cv_Uriel_ITS 1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1e8Ju4eG4nqTZDg3VUSzoc_D5GlMVXzu3/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "72476889-7415-4c3f-a2b8-3d3189acb614",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "Jorge Criterio de salida El practicante puede explicar cómo se trabajará, registrar avances, usar herramientas básicas, pedir ayuda con contexto y completar una tarea simple siguiendo instrucciones. Fase 2: Fundamentos aplicados Duración: 20 días hábiles Horas: 80 h Nivel esperad",
+				"score": 0.31,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7114379405975342,
+					"semanticScoreNorm": 0.48,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.91,
+					"finalScore": 0.31,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "a51cf80d-9167-4ca3-ad0d-23ea7df3d179",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "ilidad del sistema. Criterio de salida El practicante puede participar en un sprint real, cerrar tareas de bajo riesgo, entregar evidencia, explicar impacto y recibir validación de mentor o sponsor. Fase 5: Proyecto integrador de negocio Duración: 25 días hábiles Horas: 100 h Niv",
+				"score": 0.28,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7098705172538757,
+					"semanticScoreNorm": 0.41,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.9,
+					"finalScore": 0.28,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "86cc292c-c02e-4eb1-a208-679fdae1441d",
+				"documentId": "323005ee-fe17-4e70-8a65-e6432f8282d5",
+				"driveFileId": "1e8ju4eg4nqtzdg3vuszoc_d5glmvxzu3",
+				"title": "Cv_Uriel_ITS 1.pdf",
+				"snippet": "ones se mostraran en rojo que era un indicador de que la señal era muy inestable, nos permitiera poner Access point en los salones para saber con cuantos Access point la señal se volvería estable, yo trabaje en parte con html, Css y java script. Sistema de inventario • Actualment",
+				"score": 0.27,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7093286514282227,
+					"semanticScoreNorm": 0.39,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.88,
+					"finalScore": 0.27,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Cv_Uriel_ITS 1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1e8Ju4eG4nqTZDg3VUSzoc_D5GlMVXzu3/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "3bd38d14-6234-44dd-b53e-67f0eec5c178",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "tación, definición de terminado y seguimiento de entregables. Registro de problema, análisis causa- raíz, alternativas evaluadas, solución aplicada y resultado medido. Pensamiento crítico Interfaces gráficas El practicante cuestiona Mentor secundario Nivel esperado al cierre Jorg",
+				"score": 0.24,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7078828811645508,
+					"semanticScoreNorm": 0.33,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.87,
+					"finalScore": 0.24,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "5ae621ea-ba71-4383-899c-9fc5c2b9e37c",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": ". Vista completa del flujo por días Fase Días Horas Nivel inicial Nivel Foco principal esperado 1. Incubación operativa 1-10 40 h 2. Fundamentos 11-30 80 h aplicados 3. Práctica guiada 31-60 120 h 2 sólido Onboarding, diagnóstico y hábitos. Bases técnicas y funcionales. Tareas pe",
+				"score": 0.22,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7060049772262573,
+					"semanticScoreNorm": 0.26,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.86,
+					"finalScore": 0.22,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "841f1242-204b-486a-ab61-075468b32310",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "structura, despliegue guiado o checklist de configuración. Nivel esperado al cierre Benjamin Jorge Nivel 2 Benjamin Jorge Nivel 1-2 Historia de usuario, criterios de negocio, de aceptación, Análisis identificar el flujo funcional o Jorge Benjamin Nivel 3 funcional problema raíz y",
+				"score": 0.21,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.705937385559082,
+					"semanticScoreNorm": 0.25,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.85,
+					"finalScore": 0.21,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "2efc1ad5-0ac4-4e81-a14a-654ad6a9d8c6",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "ficial. Requiere explicación constante, ejemplos y acompañamiento cercano. Pollito guiado Puede ejecutar tareas simples con instrucciones claras, ejemplos y supervisión directa. Pollito productivo Junior en formación Junior inicial controlado Puede resolver tareas pequeñas de un ",
+				"score": 0.17,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7034628987312317,
+					"semanticScoreNorm": 0.15,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.84,
+					"finalScore": 0.17,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "8ca9a9c4-6d3d-4ceb-beeb-7553b84a40e1",
+				"documentId": "123d13c2-da61-4781-9471-c10bd7aae692",
+				"driveFileId": "1jgixzaizoisphw1k24dizkflgtuxwaxt",
+				"title": "Curriculum Eduardo Decuir.pdf",
+				"snippet": "go para fomentar un entorno dinámico y orientado al cliente. FORMACIÓN INGENIERÍA EN DESARROLLO DE SOFTWARE (EN CURSO) [FACULTAD DE INGENIERIA MECANICA Y ELECTRICA] - [2028] CERTIFICACIONES Y CURSOS: APTITUDES • • • • • • • Programación en C++ Programación en Python Conocimiento ",
+				"score": 0.17,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7033436894416809,
+					"semanticScoreNorm": 0.15,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.82,
+					"finalScore": 0.17,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Curriculum Eduardo Decuir.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1jgIXzaizoiSphw1k24DiZKfLGTuxwAxt/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "7e4f45da-2554-4525-8588-88424f0f4c72",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "Modelo operativo del programa Granja de Pollitos v1 1. Principio rector del modelo El programa Granja de Pollitos debe operar como un sistema de formación productiva, no como un curso académico. El practicante inicia en nivel 0, sin experiencia práctica suficiente, y avanza progr",
+				"score": 0.15,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7022781372070312,
+					"semanticScoreNorm": 0.1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.81,
+					"finalScore": 0.15,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "5ccb432e-40c6-4346-967c-213e9032b2d6",
+				"documentId": "17f3da57-865f-49c8-92bd-e374445f6a77",
+				"driveFileId": "1j_jng-lceqbshvz-ef1x9ey9_dy_c7e1",
+				"title": "Miriam_Guadalupe_Jeronimo_Avalos_Practicante Sistemas.pdf",
+				"snippet": "PERFIL MIRIAM GUADALUPE JERONIMO AVALOS CONTACTO TELÉFONO: 81 22109396 CORREO ELECTRÓNICO: mjeronimoavalos47@gmail.com HABILIDADES Y TECNOLOGIAS Programación y desarrollo web • HTML CSS JavaScript Python Herramientas • • Microsoft Office Excel (Intermedio) Figma Control de versio",
+				"score": 0.15,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7022349834442139,
+					"semanticScoreNorm": 0.1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.8,
+					"finalScore": 0.15,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Miriam_Guadalupe_Jeronimo_Avalos_Practicante Sistemas.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "PERFIL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1j_jNg-LceQBSHvz-eF1X9eY9_DY_c7E1/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "315a4944-d364-47ae-ace0-a8902de306c9",
+				"documentId": "eb1a228a-03b3-40dd-ba4d-af5d63195546",
+				"driveFileId": "1uxkyi93748obv1ocftwzpocpiffrcif-",
+				"title": "Modelo operativo Granja de Pollitos v1.pdf",
+				"snippet": "tico y 40 h 8% hábitos de trabajo Fundamentos técnicos y 100 h 19% funcionales Preparar al practicante para operar dentro del programa. Construir la base mínima para entender problemas y soluciones. % del Bloque operativo Horas Propósito programa Práctica guiada por 120 h 23% com",
+				"score": 0.14,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7021944522857666,
+					"semanticScoreNorm": 0.1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.79,
+					"finalScore": 0.14,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Modelo operativo Granja de Pollitos v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1uXkyi93748Obv1OcfTwzPOCpiFfRCIF-/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "cb9e768f-904c-4e4c-998c-198abeb722c2",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "Matriz de Competencias Productivas v1 Programa Granja de Pollitos Contexto del programa El programa Granja de Pollitos está diseñado para formar practicantes de ingeniería de software durante un semestre, con una duración aproximada de 130 días hábiles y una dedicación promedio d",
+				"score": 0.14,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7018070220947266,
+					"semanticScoreNorm": 0.09,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.78,
+					"finalScore": 0.14,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "d94a5cd3-fa68-43b6-a471-8929208eae8b",
+				"documentId": "52eb5bfa-8f1d-4e3c-9426-cd8b3c14f9c2",
+				"driveFileId": "1e-iu-o2nie4ozwf9hawqrncryxqd_po2",
+				"title": "Currículum Vitae Cv Yonathan Castillo Resendiz.pdf",
+				"snippet": "servicios son tanto para publico general como especializado en el uso de paginas web, actualmente busco un puesto para desarrollarme como desarrollador Fullstack. PRODUCTOS 50% 80% MICROSOFT POWER • MICROSOFT OFICCE Habilidades Tecnicas Lenguajes de programación: Java, JavaScript",
+				"score": 0.13,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7016153335571289,
+					"semanticScoreNorm": 0.08,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.77,
+					"finalScore": 0.13,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/Currículum Vitae Cv Yonathan Castillo Resendiz.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1e-Iu-O2nie4ozWF9HaWQrNcRyxqd_PO2/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			},
+			{
+				"chunkId": "40cf506f-d56d-4f9f-8c4b-589bb05ca822",
+				"documentId": "4e77ad18-2b78-47c1-a301-ad118441189a",
+				"driveFileId": "1hnycx0lzjdktcwiigpp5grtycfuwc_tg",
+				"title": "Matriz de Competencias Productivas v1.pdf",
+				"snippet": "e negocio y solución técnica. Niveles de dominio Nivel Nombre Definición Pollito inicial Conoce el concepto de forma superficial o no ha tenido experiencia práctica. Requiere explicación constante. Pollito guiado Puede ejecutar tareas simples con instrucciones claras, ejemplos y ",
+				"score": 0.11,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7004189491271973,
+					"semanticScoreNorm": 0.03,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.76,
+					"finalScore": 0.11,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Matriz de Competencias Productivas v1.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1hnyCx0lZJdktcWiIGpp5GrTYcfUWc_tG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T21-11-15-880Z-q02-practicante-sistemas-hybrid"
+			}
+		],
+		"pagination": {
+			"limit": 20,
+			"offset": 0,
+			"returned": 20,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 15,
+			"semanticLatencyMs": 971,
+			"mergeLatencyMs": 6,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 986,
+			"auditLatencyMs": 9
+		}
+	},
+	"metrics": {
+		"expectedRank": 16,
+		"foundInTopK": true,
+		"precisionAtK": 0.05,
+		"recallAtK": 0.5,
+		"mrr": 0.0625
+	}
+}

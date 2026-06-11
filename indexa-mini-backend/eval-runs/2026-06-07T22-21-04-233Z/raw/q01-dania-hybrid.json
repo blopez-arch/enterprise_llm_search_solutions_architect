@@ -1,0 +1,188 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-21-04-233Z",
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q01-dania-hybrid",
+		"queryId": "q01-dania",
+		"mode": "hybrid",
+		"startedAt": "2026-06-07T22:21:08.211Z",
+		"latencyMs": 1148,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["CV_Dania_Montserrat (2).pdf"],
+	"request": {
+		"query": "Dania Montserrat",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "hybrid"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q01-dania-hybrid",
+		"query": "Dania Montserrat",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "aedd4477-da3d-4c6b-bd52-fc01f3a12e5a",
+				"documentId": "db4fbadf-8724-4c12-9ea7-17020761c422",
+				"driveFileId": "1tZ_bY9c6sKOsFScIRGRrG6IA58sfhjcz",
+				"title": "CV_Dania_Montserrat (2).pdf",
+				"snippet": "<b>DANIA</b> <b>MONTSERRAT</b> PÉREZ ORTIZ\nIngeniería en Tecnologías de Software 8vo Semestre\nApodaca, Nuevo León 811 860 9094 dania_2003@live.com.mx linkedin.com/in/daniamontserrat0410 github.com/dakeiyuu\nPERFIL PROFESIONAL",
+				"score": 0.78,
+				"scoreBreakdown": {
+					"lexicalScore": 0.10000000149011612,
+					"lexicalScoreNorm": 1,
+					"semanticScore": 0.7399394512176514,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.78,
+					"sources": ["lexical", "semantic"]
+				},
+				"metadata": {
+					"documentType": "CV_Dania_Montserrat (2).pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/CV_Dania_Montserrat (2).pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "DANIA MONTSERRAT PÉREZ ORTIZ"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1tZ_bY9c6sKOsFScIRGRrG6IA58sfhjcz/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "04299e8d-f67e-4c13-a492-aedff99cd88f",
+				"documentId": "db4fbadf-8724-4c12-9ea7-17020761c422",
+				"driveFileId": "1tz_by9c6skosfscirgrrg6ia58sfhjcz",
+				"title": "CV_Dania_Montserrat (2).pdf",
+				"snippet": "ación Web TECNOLOCHICAS Formación intensiva en desarrollo web frontend: HTML5, CSS3 y JavaScript. Proyecto final: sitio web con diseño responsivo y estándares de accesibilidad web. 2020 - Actualidad EXPERIENCIA PROFESIONAL Practicante de Sistemas | DIFRENOSA | Freightliner | Apod",
+				"score": 0.22,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6600736975669861,
+					"semanticScoreNorm": 0.24,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.22,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/CV_Dania_Montserrat (2).pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1tZ_bY9c6sKOsFScIRGRrG6IA58sfhjcz/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "e2540c4f-1796-403e-98c4-6357f27affe1",
+				"documentId": "48795167-228c-4b7e-9568-1f821c54dafc",
+				"driveFileId": "1nfpslhlettieysybohfzanahel_zkcut",
+				"title": "cv 2025 akrg.png",
+				"snippet": "ra toma de decisiones • Automatizaciones por medio de powerautomate • • Creación de aplicaciones de powerapps Brindar soporte a aplicaciones usadas en el área • Automatización en cuanto a creación de documentos. • Uso de plataforma Jira ITAnalitycs | Abril 2024 - JUNIO 2025 Desar",
+				"score": 0.2,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6546688079833984,
+					"semanticScoreNorm": 0.19,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.2,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/cv 2025 akrg.png",
+					"mimeType": "image/png"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1NfPsLhleTtieYsYbohFZaNAheL_zKCuT/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "a1607580-d6ae-40cc-9c52-0c627c7665f6",
+				"documentId": "8774fb1e-399a-4ac6-a704-260c2cb7d668",
+				"driveFileId": "1sb2ehsljn3zzlsboc7cixrbatm8ojw3o",
+				"title": "OUZO CONSTRUCCION.pdf",
+				"snippet": "S Nombre del Municipio o Demarcación Territorial: QUERETARO Entre Calle: LIBRAMIENTO NORTE DE QUERETARO Actividades Económicas: Página [1] de [3] Hacienda Secretaría de Hacienda y Crédito Público SAT SERVICIO DE ADMINISTRACIÓN TRIBUTARIA Contacto Av. Hidalgo 77, col. Guerrero, C.",
+				"score": 0.14,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6403518915176392,
+					"semanticScoreNorm": 0.05,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.14,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/OUZO CONSTRUCCION.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1sB2ehSLJn3ZzLsBoC7CIXRBatm8ojw3o/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q01-dania-hybrid"
+			},
+			{
+				"chunkId": "dcd257e5-935d-4451-a912-ce6483d31b85",
+				"documentId": "428011b6-bab5-4dc4-baca-88bae383bc26",
+				"driveFileId": "1l31zxwlf6tht2kvelarb50whnmqjljmr",
+				"title": "Constancia inyector.pdf",
+				"snippet": "de corrupción o delito presenta una queja o denuncia a través de: www.sat.gob.mx, denuncias@sat.gob.mx, desde México: (55) 8852 2222, desde el extranjero: + 55 8852 2222, SAT móvil o www.gob.mx/sfp\". Cadena Original Sello: Sello Digital: 2026/02/10 09:42:00|INY920116185|CONSTANCI",
+				"score": 0.13,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.6374713182449341,
+					"semanticScoreNorm": 0.03,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.13,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Constancia inyector.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1l31ZxwLF6tht2kveLarB50WHNMQjlJMR/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q01-dania-hybrid"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 5,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 38,
+			"semanticLatencyMs": 1115,
+			"mergeLatencyMs": 5,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 1129,
+			"auditLatencyMs": 9
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.4,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

@@ -1,0 +1,82 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-21-04-233Z",
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q06-constancia-soluciones-lexical",
+		"queryId": "q06-constancia-soluciones",
+		"mode": "lexical",
+		"startedAt": "2026-06-07T22:21:14.799Z",
+		"latencyMs": 46,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["CONSTANCIA SOLUCIONES.pdf"],
+	"request": {
+		"query": "constancia fiscal soluciones",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "lexical"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q06-constancia-soluciones-lexical",
+		"query": "constancia fiscal soluciones",
+		"mode": "lexical",
+		"results": [
+			{
+				"chunkId": "f06f59d1-bc53-4206-8158-f0561c9694b1",
+				"documentId": "b88f8aaf-542c-4a77-a58f-d66f6a2d025d",
+				"driveFileId": "1KDZ8lcQRZ3wQebyCvSV2tJeOitbVAC-W",
+				"title": "CONSTANCIA SOLUCIONES.pdf",
+				"snippet": "Federal de Contribuyentes\n<b>SOLUCIONES</b> PLASTICAS Y DE\nMOLDEO\nNombre, denominación o razón\nsocial\nidCIF: 14110557963\nVALIDA TU INFORMACIÓN\n<b>FISCAL</b>\n<b>CONSTANCIA</b> DE SITUACIÓN <b>FISCAL</b>\nLugar ... Estatus en el padrón:\nFecha de último cambio de estado:\nSPM070208IM7\n<b>SOLUCIONES</b> PLASTICAS Y DE MOLDEO\nSOCIEDAD DE RESPONSABILIDAD LIMITADA DE CAPITAL VARIABLE\n<b>SOLUCIONES</b>",
+				"score": 0.38,
+				"scoreBreakdown": {
+					"lexicalScore": 0.008750000037252903,
+					"lexicalScoreNorm": 1,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.38,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "CONSTANCIA SOLUCIONES.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CONSTANCIA SOLUCIONES.pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "CÉDULA DE IDENTIFICACIÓN FISCAL"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1KDZ8lcQRZ3wQebyCvSV2tJeOitbVAC-W/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q06-constancia-soluciones-lexical"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 1,
+			"hasMore": false
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 29,
+			"mergeLatencyMs": 3,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 38,
+			"auditLatencyMs": 6
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.2,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

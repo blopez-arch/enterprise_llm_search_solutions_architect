@@ -1,0 +1,13 @@
+{
+	"hits": [],
+	"totalHits": 0,
+	"page": 1,
+	"pageSize": 10,
+	"hasNextPage": false,
+	"searchMode": "hybrid",
+	"fromCache": false,
+	"traceId": "trace_search_empty_001",
+	"correlationId": "corr_search_empty_001_user_xyz",
+	"latencyMs": 180,
+	"timestamp": "2025-11-15T10:05:00.000Z"
+}

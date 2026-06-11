@@ -1,0 +1,79 @@
+{
+	"name": "indexa-mini-backend",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Indexa Mini backend monorepo: NestJS API, workers and internal packages.",
+	"license": "UNLICENSED",
+	"engines": {
+		"node": ">=22.0.0",
+		"pnpm": ">=10.0.0"
+	},
+	"scripts": {
+		"build": "pnpm build:packages && nest build api && nest build ingestion-worker && nest build processing-worker && nest build indexing-worker",
+		"build:packages": "pnpm -r --filter './packages/**' build",
+		"start:api": "nest start api",
+		"start:api:dev": "nest start api --watch",
+		"start:dev": "pnpm start:api:dev",
+		"start:ingestion-worker": "nest start ingestion-worker",
+		"start:processing-worker": "nest start processing-worker",
+		"start:indexing-worker": "nest start indexing-worker",
+		"lint": "eslint \"{apps,packages}/**/*.ts\"",
+		"format": "prettier --write \"{apps,packages,docs,scripts,test}/**/*.{ts,js,json,md,yml,yaml}\"",
+		"graphify": "echo 'Ejecutando graphify...' && npx graphify-tool-command",
+		"test": "pnpm build:packages && node --test test/smoke.test.mjs",
+		"verify": "pnpm build && pnpm lint && pnpm test",
+		"prepare": "husky || true"
+	},
+	"lint-staged": {
+		"**/*.{js,jsx,ts,tsx,json,css,md}": [
+			"prettier --write"
+		]
+	},
+	"dependencies": {
+		"@google-cloud/documentai": "^9.6.1",
+		"@google-cloud/storage": "^7.19.0",
+		"@indexa/ai": "workspace:*",
+		"@indexa/contracts": "workspace:*",
+		"@indexa/database": "workspace:*",
+		"@indexa/domain": "workspace:*",
+		"@indexa/drive": "workspace:*",
+		"@indexa/observability": "workspace:*",
+		"@indexa/security": "workspace:*",
+		"@nestjs/common": "^11.0.0",
+		"@nestjs/config": "^4.0.0",
+		"@nestjs/core": "^11.0.0",
+		"@nestjs/passport": "^11.0.0",
+		"@nestjs/platform-express": "^11.0.0",
+		"@nestjs/swagger": "^11.4.4",
+		"cookie-parser": "^1.4.7",
+		"dotenv": "^17.4.2",
+		"fast-xml-parser": "^5.8.0",
+		"google-auth-library": "^9.0.0",
+		"googleapis": "^144.0.0",
+		"headroom-ai": "^0.1.0",
+		"mammoth": "^1.12.0",
+		"passport": "^0.7.0",
+		"pdf-parse": "^2.4.5",
+		"prisma": "^7.8.0",
+		"reflect-metadata": "^0.2.2",
+		"rxjs": "^7.8.0",
+		"xlsx": "^0.18.5"
+	},
+	"devDependencies": {
+		"@eslint/js": "^9.0.0",
+		"@nestjs/cli": "^11.0.0",
+		"@nestjs/schematics": "^11.0.0",
+		"@nestjs/testing": "^11.0.0",
+		"@types/cookie-parser": "^1.4.0",
+		"@types/node": "^22.0.0",
+		"@types/passport": "^1.0.0",
+		"eslint": "^9.0.0",
+		"husky": "^9.1.7",
+		"lint-staged": "^17.0.7",
+		"prettier": "^3.8.3",
+		"rimraf": "^6.0.0",
+		"tsx": "^4.0.0",
+		"typescript": "^5.8.0",
+		"typescript-eslint": "^8.0.0"
+	}
+}

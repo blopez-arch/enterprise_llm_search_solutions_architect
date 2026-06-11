@@ -1,0 +1,191 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-21-04-233Z",
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q04-telecom-hybrid",
+		"queryId": "q04-telecom",
+		"mode": "hybrid",
+		"startedAt": "2026-06-07T22:21:13.107Z",
+		"latencyMs": 748,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": [
+		"Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf"
+	],
+	"request": {
+		"query": "contrato de telecomunicaciones",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "hybrid"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q04-telecom-hybrid",
+		"query": "contrato de telecomunicaciones",
+		"mode": "hybrid",
+		"results": [
+			{
+				"chunkId": "9ed39df4-c119-4c03-ad10-13eb7629bb08",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "mobilte\n<b>CONTRATO</b> MARCO DE PRESTACIÓN DE SERVICIOS DE <b>TELECOMUNICACIONES</b> CELEBRADO ENTRE MBT\nMÓVIL, S. DE R.L. DE C.V. (“MBT MÓVIL”), REPRESENTADA EN ESTE ACTO ... regirá por los términos y condiciones del presente <b>Contrato</b> Marco de Prestación de\nServicios de <b>Telecomunicaciones</b>, serán los que se señalen a continuación",
+				"score": 0.74,
+				"scoreBreakdown": {
+					"lexicalScore": 0.0336996354162693,
+					"lexicalScoreNorm": 0.86,
+					"semanticScore": 0.7745151519775391,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.74,
+					"sources": ["lexical", "semantic"]
+				},
+				"metadata": {
+					"documentType": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q04-telecom-hybrid"
+			},
+			{
+				"chunkId": "44648435-a09e-4c6e-8913-4c88f2b712ee",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "JURISDICCIÓN\n15.1 Para todo lo relativo a este <b>Contrato</b> Marco de Prestación de Servicios de <b>Telecomunicaciones</b> incluyendo su\ninterpretación, cumplimiento y ejecución, las partes ... anterior, las partes celebran el presente <b>Contrato</b> Marco de Prestación de Servicios de\n<b>Telecomunicaciones</b> y lo firman por duplicado en la ciudad de México",
+				"score": 0.7,
+				"scoreBreakdown": {
+					"lexicalScore": 0.030295567587018013,
+					"lexicalScoreNorm": 0.77,
+					"semanticScore": 0.7572298645973206,
+					"semanticScoreNorm": 0.98,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.7,
+					"sources": ["lexical", "semantic"]
+				},
+				"metadata": {
+					"documentType": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q04-telecom-hybrid"
+			},
+			{
+				"chunkId": "c29e30b7-9221-4a89-9acd-e8bdccae266c",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "á estar debidamente firmado por los apoderados de ambas partes. En caso de que el presente Anexo sea sustituido por otro u otros Anexos, siendo el último Anexo el documento vigente para ambas partes. Los servicios que se describen con fecha posterior a la fecha de firma del Anexo",
+				"score": 0.51,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7598166465759277,
+					"semanticScoreNorm": 0.98,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.91,
+					"finalScore": 0.51,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q04-telecom-hybrid"
+			},
+			{
+				"chunkId": "153a8c6b-d8fd-414c-807d-22523f9c7df9",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "a telefónica para hacer y recibir llamadas de y hacia números de teléfonos geográficos, no geográficos, fijos y móviles locales, larga distancia nacional, internacional, mundial y números especiales. 1.3 MBT MÓVIL proporcionará la asignación de la numeración (en caso de ser reque",
+				"score": 0.51,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7590104341506958,
+					"semanticScoreNorm": 0.98,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.9,
+					"finalScore": 0.51,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q04-telecom-hybrid"
+			},
+			{
+				"chunkId": "c65fe183-28bb-4ca1-8db6-77298adc4d4b",
+				"documentId": "3e5b5c4b-e470-4e1c-b76a-832e1852238a",
+				"driveFileId": "1j3n0pa1mbqzjqyubomu-qyopktdubidk",
+				"title": "Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+				"snippet": "a legislación en materia de telecomunicaciones, MBT MÓVIL podrá rescindir automáticamente el presente contrato sin necesidad de resolución judicial previa y sin responsabilidad alguna para MBT MÓVIL. 10.3 En el supuesto que inmediatamente antecede, el CLIENTE se obliga a reintegr",
+				"score": 0.5,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7494784593582153,
+					"semanticScoreNorm": 0.97,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.88,
+					"finalScore": 0.5,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/Contrato Marco de Prestacion de Servicios de Telecomunicaciones MBT MOVIL- DO SOCIAL- TRONCAL.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1J3n0pa1mBqzJQYubomu-QyOPkTdUbidk/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q04-telecom-hybrid"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 5,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 38,
+			"semanticLatencyMs": 726,
+			"mergeLatencyMs": 4,
+			"authorizationLatencyMs": 1,
+			"totalLatencyMs": 738,
+			"auditLatencyMs": 7
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 1,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

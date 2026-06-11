@@ -1,0 +1,30 @@
+{
+	"name": "@indexa/security",
+	"version": "0.1.0",
+	"private": true,
+	"main": "dist/index.js",
+	"types": "dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"require": "./dist/index.js",
+			"default": "./dist/index.js"
+		}
+	},
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"build": "tsc -p tsconfig.json",
+		"clean": "rimraf dist"
+	},
+	"dependencies": {
+		"@indexa/contracts": "workspace:*",
+		"google-auth-library": "^9.0.0"
+	},
+	"peerDependencies": {
+		"@nestjs/common": "^11.0.0",
+		"@nestjs/core": "^11.0.0",
+		"reflect-metadata": "^0.2.2"
+	}
+}

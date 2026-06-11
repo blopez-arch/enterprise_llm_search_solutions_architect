@@ -1,0 +1,6 @@
+{
+	"status": "string",
+	"timestamp": "string",
+	"uptimeSeconds": "number",
+	"version": "string"
+}

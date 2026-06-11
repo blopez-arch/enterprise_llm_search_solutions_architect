@@ -1,0 +1,21 @@
+{
+	"actor": "string",
+	"attemptNumber": "number",
+	"completedAt": "string",
+	"correlationId": "string",
+	"counters": {
+		"failed": "number",
+		"processed": "number",
+		"retried": "number",
+		"skipped": "number",
+		"total": "number"
+	},
+	"integration": "string",
+	"jobRunId": "string",
+	"jobType": "string",
+	"maxAttempts": "number",
+	"queuedAt": "string",
+	"startedAt": "string",
+	"status": "string",
+	"tenantId": "string"
+}

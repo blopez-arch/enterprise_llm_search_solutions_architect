@@ -1,0 +1,82 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-21-04-233Z",
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q01-dania-lexical",
+		"queryId": "q01-dania",
+		"mode": "lexical",
+		"startedAt": "2026-06-07T22:21:04.434Z",
+		"latencyMs": 196,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["CV_Dania_Montserrat (2).pdf"],
+	"request": {
+		"query": "Dania Montserrat",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "lexical"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-21-04-233Z-q01-dania-lexical",
+		"query": "Dania Montserrat",
+		"mode": "lexical",
+		"results": [
+			{
+				"chunkId": "aedd4477-da3d-4c6b-bd52-fc01f3a12e5a",
+				"documentId": "db4fbadf-8724-4c12-9ea7-17020761c422",
+				"driveFileId": "1tZ_bY9c6sKOsFScIRGRrG6IA58sfhjcz",
+				"title": "CV_Dania_Montserrat (2).pdf",
+				"snippet": "<b>DANIA</b> <b>MONTSERRAT</b> PÉREZ ORTIZ\nIngeniería en Tecnologías de Software 8vo Semestre\nApodaca, Nuevo León 811 860 9094 dania_2003@live.com.mx linkedin.com/in/daniamontserrat0410 github.com/dakeiyuu\nPERFIL PROFESIONAL",
+				"score": 0.38,
+				"scoreBreakdown": {
+					"lexicalScore": 0.10000000149011612,
+					"lexicalScoreNorm": 1,
+					"semanticScoreNorm": 0,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.38,
+					"sources": ["lexical"]
+				},
+				"metadata": {
+					"documentType": "CV_Dania_Montserrat (2).pdf",
+					"sensitivityClassification": "general",
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CVs/CV_Dania_Montserrat (2).pdf",
+					"mimeType": "application/pdf",
+					"sectionTitle": "DANIA MONTSERRAT PÉREZ ORTIZ"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1tZ_bY9c6sKOsFScIRGRrG6IA58sfhjcz/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-21-04-233Z-q01-dania-lexical"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 1,
+			"hasMore": false
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"lexicalLatencyMs": 34,
+			"mergeLatencyMs": 16,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 59,
+			"auditLatencyMs": 9
+		}
+	},
+	"metrics": {
+		"expectedRank": 1,
+		"foundInTopK": true,
+		"precisionAtK": 0.2,
+		"recallAtK": 1,
+		"mrr": 1
+	}
+}

@@ -1,0 +1,38 @@
+{
+	"eventType": "search.analytics.aggregated",
+	"tenantId": "tenant_virttum_main",
+	"periodStart": "2025-11-15T00:00:00.000Z",
+	"periodEnd": "2025-11-15T23:59:59.000Z",
+	"timestamp": "2025-11-16T00:05:00.000Z",
+	"metrics": {
+		"totalQueries": 342,
+		"uniqueUsers": 12,
+		"avgLatencyMs": 215,
+		"p95LatencyMs": 480,
+		"p99LatencyMs": 890,
+		"cacheHitRate": 0.38,
+		"zeroResultRate": 0.07,
+		"topSearchModes": {
+			"hybrid": 280,
+			"semantic": 45,
+			"lexical": 17
+		},
+		"topCategories": {
+			"factura": 156,
+			"declaracion": 89,
+			"contrato": 52,
+			"otro": 45
+		},
+		"errorRate": 0.02,
+		"errorBreakdown": {
+			"SEARCH_TIMEOUT": 4,
+			"EMBEDDING_SERVICE_ERROR": 2,
+			"SEARCH_QUERY_INVALID": 1
+		}
+	},
+	"metadata": {
+		"serviceVersion": "0.1.0",
+		"environment": "production",
+		"region": "us-central1"
+	}
+}

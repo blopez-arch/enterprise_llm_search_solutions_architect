@@ -1,0 +1,179 @@
+{
+	"metadata": {
+		"runId": "2026-06-07T22-00-53-377Z",
+		"traceId": "eval-2026-06-07T22-00-53-377Z-q06-constancia-soluciones-semantic",
+		"queryId": "q06-constancia-soluciones",
+		"mode": "semantic",
+		"startedAt": "2026-06-07T22:01:05.524Z",
+		"latencyMs": 820,
+		"status": 200,
+		"ok": true
+	},
+	"expectedDocuments": ["CONSTANCIA SOLUCIONES.pdf"],
+	"request": {
+		"query": "constancia fiscal soluciones",
+		"filters": {
+			"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2"
+		},
+		"options": {
+			"mode": "semantic"
+		},
+		"pagination": {
+			"limit": 5,
+			"offset": 0
+		}
+	},
+	"response": {
+		"traceId": "eval-2026-06-07T22-00-53-377Z-q06-constancia-soluciones-semantic",
+		"query": "constancia fiscal soluciones",
+		"mode": "semantic",
+		"results": [
+			{
+				"chunkId": "e4c62d2d-4368-4015-8853-9d8839417baa",
+				"documentId": "5604cad4-eb16-4108-95f8-6b8009476008",
+				"driveFileId": "1bmdg2mfdbpckzuceeduzy9z5-_t6t_ni",
+				"title": "CONSTANCIA 2025.pdf",
+				"snippet": "al mensual de ISR. Régimen Simplificado de Confianza. Pago definitivo mensual de IVA. Régimen Simplificado de Confianza. A más tardar el día 17 del mes inmediato posterior al periodo que corresponda. 01/01/2022 Sus datos personales son incorporados y protegidos en los sistemas de",
+				"score": 0.53,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7744516134262085,
+					"semanticScoreNorm": 1,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 1,
+					"finalScore": 0.53,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CONSTANCIA 2025.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1bmdG2mfDbpckZUCeeDuzy9z5-_T6t_Ni/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q06-constancia-soluciones-semantic"
+			},
+			{
+				"chunkId": "3a0886fc-bfaf-4f7a-a8cd-e0278682fc5f",
+				"documentId": "1f8444e4-0e7f-4575-9a6a-b48d4cb16a95",
+				"driveFileId": "1eir_9ft7vhzjeb0s-nk8gnjbln4c4psg",
+				"title": "SERVICIOS MERIDIUS.pdf",
+				"snippet": "de corrupción o delito presenta una queja o denuncia a través de: www.sat.gob.mx, denuncias@sat.gob.mx, desde México: (55) 88522222, desde el extranjero: + 55 8852 2222, SAT móvil o www.gob.mx/sfp\". Cadena Original Sello: Sello Digital: 2025/07/09|SME171108TT3|CONSTANCIA DE SITUA",
+				"score": 0.22,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7648583650588989,
+					"semanticScoreNorm": 0.24,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.98,
+					"finalScore": 0.22,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/SERVICIOS MERIDIUS.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1EIR_9FT7vhZjeB0s-NK8GNJBlN4c4PsG/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q06-constancia-soluciones-semantic"
+			},
+			{
+				"chunkId": "d6cda2e8-b42f-4815-87a2-ff647819a67c",
+				"documentId": "8774fb1e-399a-4ac6-a704-260c2cb7d668",
+				"driveFileId": "1sb2ehsljn3zzlsboc7cixrbatm8ojw3o",
+				"title": "OUZO CONSTRUCCION.pdf",
+				"snippet": "de corrupción o delito presenta una queja o denuncia a través de: www.sat.gob.mx, denuncias@sat.gob.mx, desde México: (55) 8852 2222, desde el extranjero: + 55 8852 2222, SAT móvil o www.gob.mx/sfp\". Cadena Original Sello: Sello Digital: 2025/07/09|OCO171108S39|CONSTANCIA DE SITU",
+				"score": 0.21,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7645301222801208,
+					"semanticScoreNorm": 0.21,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.97,
+					"finalScore": 0.21,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/OUZO CONSTRUCCION.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1sB2ehSLJn3ZzLsBoC7CIXRBatm8ojw3o/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q06-constancia-soluciones-semantic"
+			},
+			{
+				"chunkId": "6183e552-26bb-488d-b2d6-174ed196d8e8",
+				"documentId": "c8a22c29-c106-4bde-a1f1-ed5ad1ce00b6",
+				"driveFileId": "1af2wiv0j_tv-5krolw15jdhwhizluks4",
+				"title": "QUINTANILLA ASOCIADOS CSF OCTUBRE 16 2025.pdf",
+				"snippet": "de corrupción o delito presenta una queja o denuncia a través de: www.sat.gob.mx, denuncias@sat.gob.mx, desde México: (55) 8852 2222, desde el extranjero: + 55 8852 2222, SAT móvil o www.gob.mx/sfp\". Cadena Original Sello: 2025/10/16 13:44:16|QAS070503G37|CONSTANCIA DE SITUACIÓN ",
+				"score": 0.17,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.7634001970291138,
+					"semanticScoreNorm": 0.12,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.95,
+					"finalScore": 0.17,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/QUINTANILLA ASOCIADOS CSF OCTUBRE 16 2025.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1aF2WIV0j_Tv-5KRoLw15jDhWHizLUKs4/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q06-constancia-soluciones-semantic"
+			},
+			{
+				"chunkId": "2f03c4f3-0c3c-4dfe-a6f1-0b40bd5d6d65",
+				"documentId": "b88f8aaf-542c-4a77-a58f-d66f6a2d025d",
+				"driveFileId": "1kdz8lcqrz3wqebycvsv2tjeoitbvac-w",
+				"title": "CONSTANCIA SOLUCIONES.pdf",
+				"snippet": "entos de Protección de Datos Personales y con diversas disposiciones fiscales y legales sobre confidencialidad y protección de datos, a fin de ejercer las facultades conferidas a la autoridad fiscal. Si desea modificar o corregir sus datos personales, puede acudir a cualquier Mód",
+				"score": 0.12,
+				"scoreBreakdown": {
+					"lexicalScoreNorm": 0,
+					"semanticScore": 0.761969804763794,
+					"semanticScoreNorm": 0.01,
+					"metadataScore": 0,
+					"recencyScore": 0.5,
+					"rrfScore": 0.94,
+					"finalScore": 0.12,
+					"sources": ["semantic"]
+				},
+				"metadata": {
+					"sourceDriveId": "a754000f-16ab-4451-b6c9-42e7c70a32c2",
+					"sourcePath": "/CONSTANCIA SOLUCIONES.pdf",
+					"mimeType": "application/pdf"
+				},
+				"driveUrl": "https://drive.google.com/file/d/1KDZ8lcQRZ3wQebyCvSV2tJeOitbVAC-W/view?usp=drivesdk",
+				"traceId": "eval-2026-06-07T22-00-53-377Z-q06-constancia-soluciones-semantic"
+			}
+		],
+		"pagination": {
+			"limit": 5,
+			"offset": 0,
+			"returned": 5,
+			"hasMore": true
+		},
+		"timings": {
+			"requestValidationLatencyMs": 0,
+			"semanticLatencyMs": 801,
+			"mergeLatencyMs": 4,
+			"authorizationLatencyMs": 0,
+			"totalLatencyMs": 812,
+			"auditLatencyMs": 7
+		}
+	},
+	"metrics": {
+		"expectedRank": 5,
+		"foundInTopK": true,
+		"precisionAtK": 0.2,
+		"recallAtK": 1,
+		"mrr": 0.2
+	}
+}
